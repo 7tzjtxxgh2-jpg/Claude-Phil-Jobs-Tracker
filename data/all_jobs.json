@@ -13241,7 +13241,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:42.771956"
+        "_classified_at": "2026-12-01T04:21:54.580580"
       },
       "status": "active",
       "hash": "6b1e4ccdd469e7c0f4411a468b7910f7",
@@ -13287,7 +13287,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:44.775547"
+        "_classified_at": "2026-12-01T04:21:56.585374"
       },
       "status": "active",
       "hash": "a6309e0c750850f2a5810fa35502875d",
@@ -13334,7 +13334,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:46.778976"
+        "_classified_at": "2026-12-01T04:21:58.588835"
       },
       "status": "active",
       "hash": "136097e96ea970878c91803a5394ab87",
@@ -13378,7 +13378,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:48.782656"
+        "_classified_at": "2026-12-01T04:22:00.592403"
       },
       "status": "active",
       "hash": "c53efb25385f33b9aaddf6bbc3b8bc33",
@@ -13424,7 +13424,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:50.786183"
+        "_classified_at": "2026-12-01T04:22:02.595822"
       },
       "status": "active",
       "hash": "c4211b6fddf7ddf821087989ae514550",
@@ -13469,7 +13469,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:52.789728"
+        "_classified_at": "2026-12-01T04:22:04.599235"
       },
       "status": "active",
       "hash": "b96c50b7b132bacf5adba4adca9a4f10",
@@ -13514,7 +13514,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:54.793254"
+        "_classified_at": "2026-12-01T04:22:06.602649"
       },
       "status": "active",
       "hash": "1add70b0485ea554c1494f3bba0bc7b1",
@@ -13557,7 +13557,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:56.796644"
+        "_classified_at": "2026-12-01T04:22:08.605946"
       },
       "status": "active",
       "hash": "412c7b6ababadf8670a78daa965204ba",
@@ -13602,7 +13602,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:26:58.800454"
+        "_classified_at": "2026-12-01T04:22:10.608750"
       },
       "status": "active",
       "hash": "4021e2f19e21f8263b768cc19dd8ba70",
@@ -13646,7 +13646,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:00.804206"
+        "_classified_at": "2026-12-01T04:22:12.612335"
       },
       "status": "active",
       "hash": "613a4e449485aeb4b09b3cc0702b6da8",
@@ -13693,7 +13693,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:02.844418"
+        "_classified_at": "2026-12-01T04:22:14.659000"
       },
       "status": "active",
       "hash": "239254e5edf816a9f88d5d514005a0d2",
@@ -13737,7 +13737,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:04.847900"
+        "_classified_at": "2026-12-01T04:22:16.662782"
       },
       "status": "active",
       "hash": "d9f81c55a64eb1324cbe20c56cf59374",
@@ -13781,7 +13781,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:06.851486"
+        "_classified_at": "2026-12-01T04:22:18.666178"
       },
       "status": "active",
       "hash": "f1a83118e2c5697f6679b2ce354e7f8d",
@@ -13824,7 +13824,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:08.855018"
+        "_classified_at": "2026-12-01T04:22:20.669696"
       },
       "status": "active",
       "hash": "0bff2aa05a6d99cad062133e6c589de1",
@@ -13869,7 +13869,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:10.858485"
+        "_classified_at": "2026-12-01T04:22:22.673129"
       },
       "status": "active",
       "hash": "aebb462e657b9e288cbfe408fc1a9dd5",
@@ -13914,7 +13914,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:12.861899"
+        "_classified_at": "2026-12-01T04:22:24.676542"
       },
       "status": "active",
       "hash": "f1ada790ce8f26ed12d4f2070b44bc81",
@@ -13959,7 +13959,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:14.865538"
+        "_classified_at": "2026-12-01T04:22:26.680103"
       },
       "status": "active",
       "hash": "73618455b2f727ad8fe055241b6b06bd",
@@ -14002,7 +14002,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:16.868937"
+        "_classified_at": "2026-12-01T04:22:28.683510"
       },
       "status": "active",
       "hash": "f656f38a9dbf4d6727896f8e0dc5e73c",
@@ -14049,7 +14049,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:18.871505"
+        "_classified_at": "2026-12-01T04:22:30.686977"
       },
       "status": "active",
       "hash": "dbb8d7ad3541ac927fe3caacd3588800",
@@ -14098,7 +14098,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:20.874919"
+        "_classified_at": "2026-12-01T04:22:32.690389"
       },
       "status": "active",
       "hash": "83cbc5e9ad9b537435036c2cdc4b0074",
@@ -14139,7 +14139,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:22.912198"
+        "_classified_at": "2026-12-01T04:22:34.735101"
       },
       "status": "active",
       "hash": "d82c11ec1571cc49a9e5d67285a26668",
@@ -14180,7 +14180,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:24.915577"
+        "_classified_at": "2026-12-01T04:22:36.738506"
       },
       "status": "active",
       "hash": "4f0adf8dde494dff7c0c6ed4df420520",
@@ -14224,7 +14224,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:26.918978"
+        "_classified_at": "2026-12-01T04:22:38.742019"
       },
       "status": "active",
       "hash": "b91c0e214d2c012f44bfab098fb99a1c",
@@ -14270,7 +14270,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:28.922329"
+        "_classified_at": "2026-12-01T04:22:40.745345"
       },
       "status": "active",
       "hash": "0a16224c296f72af9037875a027f94a6",
@@ -14314,7 +14314,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:30.925974"
+        "_classified_at": "2026-12-01T04:22:42.748948"
       },
       "status": "active",
       "hash": "18a24c035870fcbdbcda39e4ecf71401",
@@ -14363,7 +14363,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:32.929656"
+        "_classified_at": "2026-12-01T04:22:44.752609"
       },
       "status": "active",
       "hash": "097bf611b4bd8f82ad46290f9478a666",
@@ -14407,7 +14407,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:34.933208"
+        "_classified_at": "2026-12-01T04:22:46.756089"
       },
       "status": "active",
       "hash": "a3ad705733dff104469abefd400c670c",
@@ -14451,7 +14451,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:36.936830"
+        "_classified_at": "2026-12-01T04:22:48.759618"
       },
       "status": "active",
       "hash": "6cea18e92877f11b15280b17416ac030",
@@ -14495,7 +14495,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:38.940478"
+        "_classified_at": "2026-12-01T04:22:50.763184"
       },
       "status": "active",
       "hash": "67a5bfdf2c0a67f87eb46b3e9a4a7a38",
@@ -14544,7 +14544,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:40.944507"
+        "_classified_at": "2026-12-01T04:22:52.766821"
       },
       "status": "active",
       "hash": "14b14c86550a0d4c618b4764e11d49db",
@@ -14589,7 +14589,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:42.981979"
+        "_classified_at": "2026-12-01T04:22:54.855742"
       },
       "status": "active",
       "hash": "ea2486be22140cf8214932e344a07215",
@@ -14638,7 +14638,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:44.985448"
+        "_classified_at": "2026-12-01T04:22:56.859567"
       },
       "status": "active",
       "hash": "bd41a065d4640c9dd3c1e06ce9c820dc",
@@ -14676,7 +14676,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:46.989501"
+        "_classified_at": "2026-12-01T04:22:58.865097"
       },
       "status": "active",
       "hash": "fc0a485cf6784acc2104ec94f7dcb07d",
@@ -14722,7 +14722,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:48.992942"
+        "_classified_at": "2026-12-01T04:23:00.868523"
       },
       "status": "active",
       "hash": "93c06a67af6b87aa9f7a83de8586c016",
@@ -14762,7 +14762,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:50.996952"
+        "_classified_at": "2026-12-01T04:23:02.872519"
       },
       "status": "active",
       "hash": "44c7d2e7b23eee739f61b49c659a25f5",
@@ -14807,7 +14807,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:53.000486"
+        "_classified_at": "2026-12-01T04:23:04.875964"
       },
       "status": "active",
       "hash": "523b96f500fcb4459aa8718e387c9b23",
@@ -14852,7 +14852,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:55.003972"
+        "_classified_at": "2026-12-01T04:23:06.879356"
       },
       "status": "active",
       "hash": "9e39b45ba2d70f96218db979dc62b552",
@@ -14897,7 +14897,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:57.007676"
+        "_classified_at": "2026-12-01T04:23:08.882974"
       },
       "status": "active",
       "hash": "a5f8cafb26aa3fd483c73e20ddf07858",
@@ -14942,7 +14942,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:27:59.011258"
+        "_classified_at": "2026-12-01T04:23:10.886447"
       },
       "status": "active",
       "hash": "7de704a5bec448e339f90dae5df9b020",
@@ -14991,7 +14991,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:01.015218"
+        "_classified_at": "2026-12-01T04:23:12.889885"
       },
       "status": "active",
       "hash": "f6bb36049c3b42a62dfa88c46e0f79d2",
@@ -15035,7 +15035,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:03.056960"
+        "_classified_at": "2026-12-01T04:23:14.934473"
       },
       "status": "active",
       "hash": "8e9240a9f16db317677aa70bfeb6f560",
@@ -15082,7 +15082,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:05.060963"
+        "_classified_at": "2026-12-01T04:23:16.937954"
       },
       "status": "active",
       "hash": "8069a0ddc3a9e6fbcce919955738fc73",
@@ -15127,7 +15127,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:07.065119"
+        "_classified_at": "2026-12-01T04:23:18.941152"
       },
       "status": "active",
       "hash": "dbc4d971889417b0f4cb0434de170a51",
@@ -15172,7 +15172,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:09.069054"
+        "_classified_at": "2026-12-01T04:23:20.944583"
       },
       "status": "active",
       "hash": "41fa78d83871255df97eca42c516d7a6",
@@ -15218,7 +15218,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:11.072580"
+        "_classified_at": "2026-12-01T04:23:22.947958"
       },
       "status": "active",
       "hash": "c3a93eac6e6d4ec470b1f7f5dc024e20",
@@ -15262,7 +15262,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:13.076234"
+        "_classified_at": "2026-12-01T04:23:24.951457"
       },
       "status": "active",
       "hash": "64a45edd9346a078f0d17405a9028424",
@@ -15305,7 +15305,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:15.079935"
+        "_classified_at": "2026-12-01T04:23:26.954976"
       },
       "status": "active",
       "hash": "f559078e976df9bade3f5025d1fe8937",
@@ -15348,7 +15348,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:17.083605"
+        "_classified_at": "2026-12-01T04:23:28.958360"
       },
       "status": "active",
       "hash": "9ee01a4fa4d78d75be794baa1ca45906",
@@ -15397,7 +15397,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:19.087122"
+        "_classified_at": "2026-12-01T04:23:30.961722"
       },
       "status": "active",
       "hash": "934a966c733eda15d17c38e6456b4571",
@@ -15437,7 +15437,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:21.090963"
+        "_classified_at": "2026-12-01T04:23:32.965474"
       },
       "status": "active",
       "hash": "4a7a6fd7f3d34d4310e1b705b86364db",
@@ -15483,7 +15483,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:23.130273"
+        "_classified_at": "2026-12-01T04:23:35.010334"
       },
       "status": "active",
       "hash": "a6ff5a63d43e7fb68e9e4b6613abdef2",
@@ -15525,7 +15525,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:25.133873"
+        "_classified_at": "2026-12-01T04:23:37.013774"
       },
       "status": "active",
       "hash": "e05ce76c744d3b3b877a935bb99b8a80",
@@ -15568,7 +15568,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:27.137353"
+        "_classified_at": "2026-12-01T04:23:39.017121"
       },
       "status": "active",
       "hash": "f313349e6ef8ece66bfc2859d7b1df96",
@@ -15613,7 +15613,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:29.140931"
+        "_classified_at": "2026-12-01T04:23:41.020583"
       },
       "status": "active",
       "hash": "44766fb4dd4e4977e75a9321cbc6413e",
@@ -15660,7 +15660,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:31.144610"
+        "_classified_at": "2026-12-01T04:23:43.024146"
       },
       "status": "active",
       "hash": "f3a3d61b07332233ac57e4f232725e18",
@@ -15707,7 +15707,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:33.148046"
+        "_classified_at": "2026-12-01T04:23:45.027511"
       },
       "status": "active",
       "hash": "4c43f887265915a671a25d08b07f1e51",
@@ -15752,7 +15752,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:35.151488"
+        "_classified_at": "2026-12-01T04:23:47.030845"
       },
       "status": "active",
       "hash": "55eefa41a343310dfffc60459c4d1c78",
@@ -15798,7 +15798,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:37.154873"
+        "_classified_at": "2026-12-01T04:23:49.034272"
       },
       "status": "active",
       "hash": "13cd49fe3b1b37f47e6c20a256045cc1",
@@ -15838,7 +15838,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:39.159051"
+        "_classified_at": "2026-12-01T04:23:51.037883"
       },
       "status": "active",
       "hash": "1b159dc50cad7253d6c91bc03c2bf33c",
@@ -15885,7 +15885,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:41.162625"
+        "_classified_at": "2026-12-01T04:23:53.041665"
       },
       "status": "active",
       "hash": "45d95af3e246cc5a1514a05b6c5a172a",
@@ -15924,7 +15924,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:43.202865"
+        "_classified_at": "2026-12-01T04:23:55.078729"
       },
       "status": "active",
       "hash": "ee6929cfd8dd567e41e4efe843b42dcd",
@@ -15971,7 +15971,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:45.206504"
+        "_classified_at": "2026-12-01T04:23:57.082175"
       },
       "status": "active",
       "hash": "75184ae2b04ef83f12bc2173bb8962af",
@@ -16010,7 +16010,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:47.210251"
+        "_classified_at": "2026-12-01T04:23:59.085792"
       },
       "status": "active",
       "hash": "a0e278e882f1eb24248fe91b3411e42a",
@@ -16059,7 +16059,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:49.213961"
+        "_classified_at": "2026-12-01T04:24:01.089363"
       },
       "status": "active",
       "hash": "fc815a0b7bc84dce6b9c6f8ca4c28ad5",
@@ -16104,7 +16104,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:51.217519"
+        "_classified_at": "2026-12-01T04:24:03.092756"
       },
       "status": "active",
       "hash": "136e63893ca71445c0185e464cf12266",
@@ -16145,7 +16145,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:53.221038"
+        "_classified_at": "2026-12-01T04:24:05.096136"
       },
       "status": "active",
       "hash": "5a7a6185f07dab689218c182fcf3b4ae",
@@ -16188,7 +16188,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:55.224576"
+        "_classified_at": "2026-12-01T04:24:07.099595"
       },
       "status": "active",
       "hash": "af8e3c349612f1af5aa0509b16bae3cc",
@@ -16236,7 +16236,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:57.227967"
+        "_classified_at": "2026-12-01T04:24:09.102871"
       },
       "status": "active",
       "hash": "f76864d0b42c3e0713278dd6cd49c502",
@@ -16284,7 +16284,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:28:59.231954"
+        "_classified_at": "2026-12-01T04:24:11.106397"
       },
       "status": "active",
       "hash": "df2a3e9e504593d5b2dc0c84d1c0cf02",
@@ -16328,7 +16328,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:01.234488"
+        "_classified_at": "2026-12-01T04:24:13.110105"
       },
       "status": "active",
       "hash": "92a7881427b4548fca6a406e4a67b3c0",
@@ -16370,7 +16370,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:03.275164"
+        "_classified_at": "2026-12-01T04:24:15.158493"
       },
       "status": "active",
       "hash": "ad846fd1138e66a1cacd0fb4b8644671",
@@ -16415,7 +16415,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:05.278788"
+        "_classified_at": "2026-12-01T04:24:17.161763"
       },
       "status": "active",
       "hash": "0079576419ccacff015989ce74616d69",
@@ -16460,7 +16460,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:07.282121"
+        "_classified_at": "2026-12-01T04:24:19.165062"
       },
       "status": "active",
       "hash": "b3b0b34ebdc9b8ba6bd98224365ed43d",
@@ -16504,7 +16504,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:09.285632"
+        "_classified_at": "2026-12-01T04:24:21.168498"
       },
       "status": "active",
       "hash": "bcf2f66f664752357168c5899a82bccd",
@@ -16553,7 +16553,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:11.289060"
+        "_classified_at": "2026-12-01T04:24:23.171831"
       },
       "status": "active",
       "hash": "8fd67f6517ba75e90f1491c11b758a77",
@@ -16601,7 +16601,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:13.292619"
+        "_classified_at": "2026-12-01T04:24:25.175240"
       },
       "status": "active",
       "hash": "7b594fddae646cc544e30eead3d1852c",
@@ -16643,7 +16643,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:15.296056"
+        "_classified_at": "2026-12-01T04:24:27.178574"
       },
       "status": "active",
       "hash": "e2494a7edccd9fc5418f59234d55eecf",
@@ -16686,7 +16686,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:17.299472"
+        "_classified_at": "2026-12-01T04:24:29.182192"
       },
       "status": "active",
       "hash": "7b5a1e3a8196193526e75cadef97399f",
@@ -16730,7 +16730,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:19.303259"
+        "_classified_at": "2026-12-01T04:24:31.185981"
       },
       "status": "active",
       "hash": "db2a4a429df66585144b89a9d2890c7c",
@@ -16775,7 +16775,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:21.306988"
+        "_classified_at": "2026-12-01T04:24:33.189699"
       },
       "status": "active",
       "hash": "640a443672e27069a68471d5b3b5bd63",
@@ -16818,7 +16818,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:23.390828"
+        "_classified_at": "2026-12-01T04:24:35.252449"
       },
       "status": "active",
       "hash": "c3a83e015935188821aa9ee65e6b322f",
@@ -16865,7 +16865,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:25.394592"
+        "_classified_at": "2026-12-01T04:24:37.256376"
       },
       "status": "active",
       "hash": "91be2a74dce26a87ba9f8ce13564234a",
@@ -16904,7 +16904,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:27.398126"
+        "_classified_at": "2026-12-01T04:24:39.259971"
       },
       "status": "active",
       "hash": "ad0cb903053ea88697227d16d33d7012",
@@ -16954,7 +16954,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:29.401592"
+        "_classified_at": "2026-12-01T04:24:41.263417"
       },
       "status": "active",
       "hash": "5aae6cf6035cf23bdcb50896a46889b1",
@@ -17000,7 +17000,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:31.405022"
+        "_classified_at": "2026-12-01T04:24:43.266853"
       },
       "status": "active",
       "hash": "d4debfe3d5694f7b8a997233f02f3273",
@@ -17047,7 +17047,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:33.408476"
+        "_classified_at": "2026-12-01T04:24:45.270313"
       },
       "status": "active",
       "hash": "8158fa3e4de806e614f7ff02e7b22fde",
@@ -17094,7 +17094,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:35.411933"
+        "_classified_at": "2026-12-01T04:24:47.273796"
       },
       "status": "active",
       "hash": "01065cc12a9d7a950be0386ba0e43157",
@@ -17137,7 +17137,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:37.415671"
+        "_classified_at": "2026-12-01T04:24:49.277060"
       },
       "status": "active",
       "hash": "199a323c2b7b2b65dae06d56d48b8073",
@@ -17177,7 +17177,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:39.419440"
+        "_classified_at": "2026-12-01T04:24:51.281058"
       },
       "status": "active",
       "hash": "3eb5238106ffa4378988e8191304a914",
@@ -17224,7 +17224,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:41.422890"
+        "_classified_at": "2026-12-01T04:24:53.284461"
       },
       "status": "active",
       "hash": "1e4e35498ab5ae64e2c32576328487ba",
@@ -17266,7 +17266,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:43.460114"
+        "_classified_at": "2026-12-01T04:24:55.348084"
       },
       "status": "active",
       "hash": "b114906b1c37b67e17100bd6401d859c",
@@ -17314,7 +17314,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:45.463658"
+        "_classified_at": "2026-12-01T04:24:57.351526"
       },
       "status": "active",
       "hash": "ae482b6bae6b28e5f1631932d6e5c382",
@@ -17359,7 +17359,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:47.467061"
+        "_classified_at": "2026-12-01T04:24:59.354994"
       },
       "status": "active",
       "hash": "c52376a1820e868235b1851b87492a39",
@@ -17399,7 +17399,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:49.470465"
+        "_classified_at": "2026-12-01T04:25:01.358431"
       },
       "status": "active",
       "hash": "4411d3abc8350e49b1cbc3b66c65a22e",
@@ -17443,7 +17443,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:51.474002"
+        "_classified_at": "2026-12-01T04:25:03.362007"
       },
       "status": "active",
       "hash": "2bc05f0615f2d46ba93e12d33f2229c2",
@@ -17481,7 +17481,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:53.477577"
+        "_classified_at": "2026-12-01T04:25:05.365609"
       },
       "status": "active",
       "hash": "f047575e706451ca0ed912cf3d11daba",
@@ -17521,7 +17521,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:55.480996"
+        "_classified_at": "2026-12-01T04:25:07.368989"
       },
       "status": "active",
       "hash": "34dc21dee723e965b9a5e5ee9c8965b1",
@@ -17560,7 +17560,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:57.485299"
+        "_classified_at": "2026-12-01T04:25:09.372351"
       },
       "status": "active",
       "hash": "02af07ab8a2782c8790a015fb912f677",
@@ -17607,7 +17607,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:29:59.488697"
+        "_classified_at": "2026-12-01T04:25:11.376036"
       },
       "status": "active",
       "hash": "524e7d08e755cc664226b3d4b8660cd7",
@@ -17653,7 +17653,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:01.491799"
+        "_classified_at": "2026-12-01T04:25:13.379398"
       },
       "status": "active",
       "hash": "5b18caad9f604f12b0705acba0ed409e",
@@ -17694,7 +17694,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:03.529903"
+        "_classified_at": "2026-12-01T04:25:15.446477"
       },
       "status": "active",
       "hash": "c7c58d016a4ab302e0f0d17f59d08a10",
@@ -17734,7 +17734,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:05.533412"
+        "_classified_at": "2026-12-01T04:25:17.449949"
       },
       "status": "active",
       "hash": "dcdd0d62a00c7ccf110885b9275419cf",
@@ -17777,7 +17777,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:07.536894"
+        "_classified_at": "2026-12-01T04:25:19.453391"
       },
       "status": "active",
       "hash": "d802a3e63c700493242d9d104389c7df",
@@ -17817,7 +17817,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:09.540343"
+        "_classified_at": "2026-12-01T04:25:21.456766"
       },
       "status": "active",
       "hash": "78359822d0b017483ac74c19ca10381d",
@@ -17860,7 +17860,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:11.543420"
+        "_classified_at": "2026-12-01T04:25:23.460115"
       },
       "status": "active",
       "hash": "0c31dda78664045d19fd1c04dc76abab",
@@ -17909,7 +17909,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:13.546725"
+        "_classified_at": "2026-12-01T04:25:25.463416"
       },
       "status": "active",
       "hash": "535464f977a45ab62af2578604d3f9f2",
@@ -17952,7 +17952,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:15.550127"
+        "_classified_at": "2026-12-01T04:25:27.466820"
       },
       "status": "active",
       "hash": "df2782c019d0d66a88af774011e8ab29",
@@ -17996,7 +17996,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:17.554021"
+        "_classified_at": "2026-12-01T04:25:29.470643"
       },
       "status": "active",
       "hash": "dd7d941d5cc3bee67ef879eb8dd796cb",
@@ -18035,7 +18035,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:19.557486"
+        "_classified_at": "2026-12-01T04:25:31.474199"
       },
       "status": "active",
       "hash": "e8792705b5cea2f03388f86885f645a3",
@@ -18078,7 +18078,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:21.560620"
+        "_classified_at": "2026-12-01T04:25:33.477480"
       },
       "status": "active",
       "hash": "980023eafc2c419180916d7eb6d29599",
@@ -18123,7 +18123,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:23.597748"
+        "_classified_at": "2026-12-01T04:25:35.525839"
       },
       "status": "active",
       "hash": "751973642cd1d3b56fa7a37e71ffde50",
@@ -18168,7 +18168,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:25.601148"
+        "_classified_at": "2026-12-01T04:25:37.529175"
       },
       "status": "active",
       "hash": "1c232b7104ba423457cad015f7bb42c8",
@@ -18215,7 +18215,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:27.604637"
+        "_classified_at": "2026-12-01T04:25:39.532600"
       },
       "status": "active",
       "hash": "68b9819e787b9b053e683be7c62e2cff",
@@ -18263,7 +18263,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:29.608128"
+        "_classified_at": "2026-12-01T04:25:41.536011"
       },
       "status": "active",
       "hash": "11e20d38f6b5c8462c96f6b88b12620d",
@@ -18307,7 +18307,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:31.611620"
+        "_classified_at": "2026-12-01T04:25:43.539436"
       },
       "status": "active",
       "hash": "6e908d2f26ba44f68ca184d2696ec807",
@@ -18353,7 +18353,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:33.614975"
+        "_classified_at": "2026-12-01T04:25:45.541741"
       },
       "status": "active",
       "hash": "e77d89a5cfa17ff55d0b928bf21b2d0f",
@@ -18397,7 +18397,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:35.618724"
+        "_classified_at": "2026-12-01T04:25:47.545086"
       },
       "status": "active",
       "hash": "b084aaefa0a2f7ab72363110bcda458e",
@@ -18446,7 +18446,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:37.622158"
+        "_classified_at": "2026-12-01T04:25:49.549299"
       },
       "status": "active",
       "hash": "94a7358e05938307a0e91a10c608d675",
@@ -18493,7 +18493,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:39.624943"
+        "_classified_at": "2026-12-01T04:25:51.552733"
       },
       "status": "active",
       "hash": "61ee0f699345f07a005c3c9de446436d",
@@ -18536,7 +18536,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:41.628455"
+        "_classified_at": "2026-12-01T04:25:53.556204"
       },
       "status": "active",
       "hash": "fc6515df8b8222ae9cdf71b55a021935",
@@ -18582,7 +18582,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:43.664502"
+        "_classified_at": "2026-12-01T04:25:55.593045"
       },
       "status": "active",
       "hash": "0fd4fa8a47ec557c40cbbd0273d5083b",
@@ -18627,7 +18627,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:45.668185"
+        "_classified_at": "2026-12-01T04:25:57.596709"
       },
       "status": "active",
       "hash": "288da4070b563521170fcaa92e24bbfb",
@@ -18672,7 +18672,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:47.671181"
+        "_classified_at": "2026-12-01T04:25:59.600068"
       },
       "status": "active",
       "hash": "2ed6f8773d6adc2285a4d98d10bc228c",
@@ -18721,7 +18721,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:49.674598"
+        "_classified_at": "2026-12-01T04:26:01.603569"
       },
       "status": "active",
       "hash": "594111d37c181b0b4751bce524a94c4b",
@@ -18761,7 +18761,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:51.678063"
+        "_classified_at": "2026-12-01T04:26:03.607026"
       },
       "status": "active",
       "hash": "929ba3c615223cf7248590ae175fcce7",
@@ -18808,7 +18808,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:53.681485"
+        "_classified_at": "2026-12-01T04:26:05.610419"
       },
       "status": "active",
       "hash": "8e9a0e5f19caa707db6dfae2a3551504",
@@ -18855,7 +18855,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:55.685303"
+        "_classified_at": "2026-12-01T04:26:07.613845"
       },
       "status": "active",
       "hash": "fdf645aecfe402b2d8297ab009bbef0b",
@@ -18901,7 +18901,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:57.688772"
+        "_classified_at": "2026-12-01T04:26:09.617612"
       },
       "status": "active",
       "hash": "39aca26227b4762cf59f50e09159ca84",
@@ -18950,7 +18950,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:30:59.692197"
+        "_classified_at": "2026-12-01T04:26:11.620975"
       },
       "status": "active",
       "hash": "840b3c96fad34c1bc64bb26038c3841e",
@@ -18990,7 +18990,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:01.695653"
+        "_classified_at": "2026-12-01T04:26:13.623916"
       },
       "status": "active",
       "hash": "3faebb27540633c9d2065e5131ddf2a5",
@@ -19033,7 +19033,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:03.732427"
+        "_classified_at": "2026-12-01T04:26:15.690732"
       },
       "status": "active",
       "hash": "dd3c407bbd2567d5d793e720ca3f2da2",
@@ -19079,7 +19079,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:05.735702"
+        "_classified_at": "2026-12-01T04:26:17.694037"
       },
       "status": "active",
       "hash": "3381294afe5973d75687e1db220d74de",
@@ -19125,7 +19125,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:07.739168"
+        "_classified_at": "2026-12-01T04:26:19.698041"
       },
       "status": "active",
       "hash": "f2324a6f586df773128ee09267104e8f",
@@ -19170,7 +19170,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:09.742479"
+        "_classified_at": "2026-12-01T04:26:21.701340"
       },
       "status": "active",
       "hash": "ea991922e5d2d407b59be72152863092",
@@ -19209,7 +19209,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:11.745941"
+        "_classified_at": "2026-12-01T04:26:23.704838"
       },
       "status": "active",
       "hash": "f454a7da12c2fbfc12dae505f59f304b",
@@ -19255,7 +19255,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:13.749323"
+        "_classified_at": "2026-12-01T04:26:25.708173"
       },
       "status": "active",
       "hash": "65d6b3b69c9122e98cfb9c6487f8438c",
@@ -19294,7 +19294,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:15.753198"
+        "_classified_at": "2026-12-01T04:26:27.711962"
       },
       "status": "active",
       "hash": "dfaf0f333b6b70de28eaf291774d94db",
@@ -19340,7 +19340,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:17.756546"
+        "_classified_at": "2026-12-01T04:26:29.715271"
       },
       "status": "active",
       "hash": "81361e46e82b342fd6c3fce3d49106a4",
@@ -19386,7 +19386,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:19.759965"
+        "_classified_at": "2026-12-01T04:26:31.718683"
       },
       "status": "active",
       "hash": "cc95aa39a060194468cf78fa7dc1cb99",
@@ -19430,7 +19430,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:21.763373"
+        "_classified_at": "2026-12-01T04:26:33.722068"
       },
       "status": "active",
       "hash": "c8e48afc4b04bd84c86db33b225828a4",
@@ -19473,7 +19473,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:23.800819"
+        "_classified_at": "2026-12-01T04:26:35.769745"
       },
       "status": "active",
       "hash": "bf9b2fc7786695d23d420b323f28c613",
@@ -19516,7 +19516,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:25.804370"
+        "_classified_at": "2026-12-01T04:26:37.773239"
       },
       "status": "active",
       "hash": "c940d2fd9b40144a1f97ac8883514a8c",
@@ -19561,7 +19561,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:27.807786"
+        "_classified_at": "2026-12-01T04:26:39.776584"
       },
       "status": "active",
       "hash": "ea7fe912d5c09bd9597f4b03217e8fff",
@@ -19603,7 +19603,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:29.811157"
+        "_classified_at": "2026-12-01T04:26:41.779954"
       },
       "status": "active",
       "hash": "12ac425957335528f185ebbd3f344307",
@@ -19647,7 +19647,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:31.814565"
+        "_classified_at": "2026-12-01T04:26:43.783332"
       },
       "status": "active",
       "hash": "f7464066678a4b2b73cd89da6c7c161c",
@@ -19692,7 +19692,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:33.817995"
+        "_classified_at": "2026-12-01T04:26:45.786691"
       },
       "status": "active",
       "hash": "93c89a4b9cb44ca5abe30785d226d695",
@@ -19739,7 +19739,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:35.821750"
+        "_classified_at": "2026-12-01T04:26:47.790467"
       },
       "status": "active",
       "hash": "18a5c4f427aa2a3153149069672e626a",
@@ -19787,7 +19787,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:37.825219"
+        "_classified_at": "2026-12-01T04:26:49.793914"
       },
       "status": "active",
       "hash": "2877b49ebb731389a1a583bda03540bd",
@@ -19832,7 +19832,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:39.828795"
+        "_classified_at": "2026-12-01T04:26:51.797455"
       },
       "status": "active",
       "hash": "0028a24e18e166c292689023e6c22e09",
@@ -19875,7 +19875,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:41.832725"
+        "_classified_at": "2026-12-01T04:26:53.800914"
       },
       "status": "active",
       "hash": "3e43837dc774ebfbd1ccc4801237041d",
@@ -19924,7 +19924,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:43.869964"
+        "_classified_at": "2026-12-01T04:26:55.837930"
       },
       "status": "active",
       "hash": "16f541b005e91cd15bf516c1961ea0b0",
@@ -19970,7 +19970,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:45.873478"
+        "_classified_at": "2026-12-01T04:26:57.841402"
       },
       "status": "active",
       "hash": "56c7f7435d8e6860ca392b2b06d5643f",
@@ -20015,7 +20015,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:47.876613"
+        "_classified_at": "2026-12-01T04:26:59.844723"
       },
       "status": "active",
       "hash": "ed1c1607401e06c70d9e92918ddd9934",
@@ -20060,7 +20060,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:49.880121"
+        "_classified_at": "2026-12-01T04:27:01.848197"
       },
       "status": "active",
       "hash": "70a46919ffec2a1fe70c2d18aa6289d3",
@@ -20104,7 +20104,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:51.883599"
+        "_classified_at": "2026-12-01T04:27:03.851905"
       },
       "status": "active",
       "hash": "5887aebfeedcde5c7a690992128111da",
@@ -20147,7 +20147,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:53.887087"
+        "_classified_at": "2026-12-01T04:27:05.855331"
       },
       "status": "active",
       "hash": "6b7f18f1f939115a1bd761ec64bd2c55",
@@ -20197,7 +20197,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:55.890764"
+        "_classified_at": "2026-12-01T04:27:07.859034"
       },
       "status": "active",
       "hash": "57caecc41d16f82e2309eb7abae3886a",
@@ -20246,7 +20246,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:57.894132"
+        "_classified_at": "2026-12-01T04:27:09.862395"
       },
       "status": "active",
       "hash": "ec43638b66e16a5bbede9b710b12b0c7",
@@ -20290,7 +20290,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:31:59.897668"
+        "_classified_at": "2026-12-01T04:27:11.865874"
       },
       "status": "active",
       "hash": "f480c5d247eea82c8adbad3912cb6b5d",
@@ -20337,7 +20337,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:01.900608"
+        "_classified_at": "2026-12-01T04:27:13.869301"
       },
       "status": "active",
       "hash": "349fcffc5b2e4d01b27b529f4e9bae7e",
@@ -20376,7 +20376,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:03.938534"
+        "_classified_at": "2026-12-01T04:27:15.913587"
       },
       "status": "active",
       "hash": "69e76024ac7ba70a088659ac5d80a3af",
@@ -20418,7 +20418,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:05.941921"
+        "_classified_at": "2026-12-01T04:27:17.916896"
       },
       "status": "active",
       "hash": "e0de515d51a339dd45431a0dd2af95ee",
@@ -20468,7 +20468,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:07.945748"
+        "_classified_at": "2026-12-01T04:27:19.920509"
       },
       "status": "active",
       "hash": "e723e2ae3e04e8028e119ee592e81974",
@@ -20511,7 +20511,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:09.949139"
+        "_classified_at": "2026-12-01T04:27:21.923817"
       },
       "status": "active",
       "hash": "5b592a9e37c3474d12c4a05a1ef50598",
@@ -20555,7 +20555,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:11.952597"
+        "_classified_at": "2026-12-01T04:27:23.927125"
       },
       "status": "active",
       "hash": "5f937e78a9f11802066ba28a4f8d959f",
@@ -20602,7 +20602,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:13.956114"
+        "_classified_at": "2026-12-01T04:27:25.930514"
       },
       "status": "active",
       "hash": "0a78d9f8a1d2c2289e4410bcb0657b73",
@@ -20651,7 +20651,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:15.959854"
+        "_classified_at": "2026-12-01T04:27:27.934181"
       },
       "status": "active",
       "hash": "ea83bad32870765c79d8745c5ae7e0c2",
@@ -20698,7 +20698,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:17.963299"
+        "_classified_at": "2026-12-01T04:27:29.937587"
       },
       "status": "active",
       "hash": "9e3a7911950eab6a8924acece3960e02",
@@ -20748,7 +20748,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:19.966764"
+        "_classified_at": "2026-12-01T04:27:31.940840"
       },
       "status": "active",
       "hash": "2bb4997e9e7e9f45820e6df11e801f88",
@@ -20791,7 +20791,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:21.970427"
+        "_classified_at": "2026-12-01T04:27:33.944175"
       },
       "status": "active",
       "hash": "9191b0a3b4c41e6732dbb644bd52d6fc",
@@ -20833,7 +20833,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:24.009328"
+        "_classified_at": "2026-12-01T04:27:35.987456"
       },
       "status": "active",
       "hash": "e8660ee8b41231074f2d9f16adb2ea71",
@@ -20874,7 +20874,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:26.012797"
+        "_classified_at": "2026-12-01T04:27:37.990830"
       },
       "status": "active",
       "hash": "64157a370a2257ee6c20f26f14ba3583",
@@ -20916,7 +20916,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:28.015484"
+        "_classified_at": "2026-12-01T04:27:39.994182"
       },
       "status": "active",
       "hash": "7c8150213491f29a32e41242e2fdf55a",
@@ -20965,7 +20965,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:30.018993"
+        "_classified_at": "2026-12-01T04:27:41.997605"
       },
       "status": "active",
       "hash": "3caea4d9bcdd5cde2b1a1f338a06a086",
@@ -21008,7 +21008,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:32.022474"
+        "_classified_at": "2026-12-01T04:27:44.000974"
       },
       "status": "active",
       "hash": "c1f0986fd7eefc02708427c7b8fada90",
@@ -21057,7 +21057,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:34.026362"
+        "_classified_at": "2026-12-01T04:27:46.004387"
       },
       "status": "active",
       "hash": "3a1d84f752947c47e87f7cfdc42a63b0",
@@ -21101,7 +21101,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:36.029820"
+        "_classified_at": "2026-12-01T04:27:48.008299"
       },
       "status": "active",
       "hash": "f8e6960b1cf865c3002b712383c4cfc2",
@@ -21144,7 +21144,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:38.033261"
+        "_classified_at": "2026-12-01T04:27:50.011683"
       },
       "status": "active",
       "hash": "f10d04b8b4b9b5e662f49e8c031ed0d5",
@@ -21192,7 +21192,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:40.036609"
+        "_classified_at": "2026-12-01T04:27:52.015006"
       },
       "status": "active",
       "hash": "655bb66fc12f7a1da41f5af48f1818f0",
@@ -21235,7 +21235,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:42.040038"
+        "_classified_at": "2026-12-01T04:27:54.018387"
       },
       "status": "active",
       "hash": "ca936d70b26ac2f9c68a65575d7fa7eb",
@@ -21284,7 +21284,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:44.078488"
+        "_classified_at": "2026-12-01T04:27:56.061512"
       },
       "status": "active",
       "hash": "b597976c3ce6012f3a07e9f5c71a3c8c",
@@ -21329,7 +21329,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:46.082013"
+        "_classified_at": "2026-12-01T04:27:58.064745"
       },
       "status": "active",
       "hash": "811e05e694d7c8fa0d584db91ca5fba9",
@@ -21378,7 +21378,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:48.085430"
+        "_classified_at": "2026-12-01T04:28:00.067727"
       },
       "status": "active",
       "hash": "e76346bd12c68c698d4800fd00be9533",
@@ -21419,7 +21419,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:50.089056"
+        "_classified_at": "2026-12-01T04:28:02.071161"
       },
       "status": "active",
       "hash": "48f2797289429fbd4600299e4e7706ed",
@@ -21463,7 +21463,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:52.092502"
+        "_classified_at": "2026-12-01T04:28:04.074463"
       },
       "status": "active",
       "hash": "6e9feef0d48ead6730ce88ecc22b34cc",
@@ -21505,7 +21505,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:54.096629"
+        "_classified_at": "2026-12-01T04:28:06.077734"
       },
       "status": "active",
       "hash": "57d24b024678f5c614db5d48447871d1",
@@ -21554,7 +21554,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:56.100178"
+        "_classified_at": "2026-12-01T04:28:08.081504"
       },
       "status": "active",
       "hash": "19db090dc300e7c94c75231aa830dfee",
@@ -21600,7 +21600,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:32:58.103755"
+        "_classified_at": "2026-12-01T04:28:10.084907"
       },
       "status": "active",
       "hash": "b305a9a1f5bb7d20480d2d586e4ee65d",
@@ -21645,7 +21645,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:00.107435"
+        "_classified_at": "2026-12-01T04:28:12.088186"
       },
       "status": "active",
       "hash": "ac246594da24758e8d58c4c36b913616",
@@ -21689,7 +21689,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:02.110882"
+        "_classified_at": "2026-12-01T04:28:14.091546"
       },
       "status": "active",
       "hash": "f3cfc5cb5f8aadbfd8b7e9328fc0f0d1",
@@ -21731,7 +21731,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:04.149099"
+        "_classified_at": "2026-12-01T04:28:16.138725"
       },
       "status": "active",
       "hash": "15f68be0f9f23b4653ab81fa42161a4a",
@@ -21775,7 +21775,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:06.152610"
+        "_classified_at": "2026-12-01T04:28:18.141721"
       },
       "status": "active",
       "hash": "d715978fcc0396b4d67d7ef9a0edf1f9",
@@ -21814,7 +21814,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:08.156031"
+        "_classified_at": "2026-12-01T04:28:20.144856"
       },
       "status": "active",
       "hash": "5b1bf4359bd2ebb370a47bf756b07e92",
@@ -21861,7 +21861,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:10.159610"
+        "_classified_at": "2026-12-01T04:28:22.148405"
       },
       "status": "active",
       "hash": "7840486d157118e50c7ec204618abb3f",
@@ -21906,7 +21906,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:12.162520"
+        "_classified_at": "2026-12-01T04:28:24.151830"
       },
       "status": "active",
       "hash": "fba2373edb0695aa6e4d1962101d336d",
@@ -21948,7 +21948,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:14.165481"
+        "_classified_at": "2026-12-01T04:28:26.155619"
       },
       "status": "active",
       "hash": "2fb795a41461f9664f41efb0c07e9461",
@@ -21997,7 +21997,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:16.169156"
+        "_classified_at": "2026-12-01T04:28:28.159225"
       },
       "status": "active",
       "hash": "4699df1b3d138637154b348ac946c963",
@@ -22044,7 +22044,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:18.172665"
+        "_classified_at": "2026-12-01T04:28:30.162684"
       },
       "status": "active",
       "hash": "8de1db0c3bd1ffe5fa7383a7bfee2beb",
@@ -22093,7 +22093,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:20.176140"
+        "_classified_at": "2026-12-01T04:28:32.166274"
       },
       "status": "active",
       "hash": "8b2c2c9ec76699e630613862e62a06de",
@@ -22137,7 +22137,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:22.179752"
+        "_classified_at": "2026-12-01T04:28:34.169718"
       },
       "status": "active",
       "hash": "08ecfbbc924a19234f7eb081c20d87ac",
@@ -22184,7 +22184,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:24.217950"
+        "_classified_at": "2026-12-01T04:28:36.211168"
       },
       "status": "active",
       "hash": "80ebbb3510090df5521e42994353a471",
@@ -22226,7 +22226,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:26.220512"
+        "_classified_at": "2026-12-01T04:28:38.214432"
       },
       "status": "active",
       "hash": "654f44bbdf1894d0d1ab934282e9444e",
@@ -22275,7 +22275,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:28.224192"
+        "_classified_at": "2026-12-01T04:28:40.217844"
       },
       "status": "active",
       "hash": "960e22c062e54ee98c07ce83a5e39cff",
@@ -22320,7 +22320,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:30.227594"
+        "_classified_at": "2026-12-01T04:28:42.221139"
       },
       "status": "active",
       "hash": "41c5d1b3d528eb912e486ad35dfaec92",
@@ -22365,7 +22365,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:32.230564"
+        "_classified_at": "2026-12-01T04:28:44.224467"
       },
       "status": "active",
       "hash": "1b51720eac97141c9a443e8400d39722",
@@ -22408,7 +22408,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:34.234473"
+        "_classified_at": "2026-12-01T04:28:46.228183"
       },
       "status": "active",
       "hash": "41de90c717ed710bbfc3e3a37b5f430a",
@@ -22451,7 +22451,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:36.238140"
+        "_classified_at": "2026-12-01T04:28:48.231715"
       },
       "status": "active",
       "hash": "36bb86abc354a875892de1a197002f5f",
@@ -22497,7 +22497,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:38.241600"
+        "_classified_at": "2026-12-01T04:28:50.235074"
       },
       "status": "active",
       "hash": "0c90b01d41de84d8eb1c49bb69e18d09",
@@ -22538,7 +22538,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:40.245251"
+        "_classified_at": "2026-12-01T04:28:52.237829"
       },
       "status": "active",
       "hash": "7b5ad0c52e58076e34f393efe9019ed2",
@@ -22584,7 +22584,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:42.247766"
+        "_classified_at": "2026-12-01T04:28:54.241105"
       },
       "status": "active",
       "hash": "53e05338ce6abee9ef68c74d76a50ec4",
@@ -22628,7 +22628,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:44.287935"
+        "_classified_at": "2026-12-01T04:28:56.282858"
       },
       "status": "active",
       "hash": "63aa6680ffdbedff257a2c5bcb2cc27f",
@@ -22669,7 +22669,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:46.291705"
+        "_classified_at": "2026-12-01T04:28:58.286454"
       },
       "status": "active",
       "hash": "ebd9eb6819ab10ef417c8e52fe96cc94",
@@ -22711,7 +22711,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:48.295234"
+        "_classified_at": "2026-12-01T04:29:00.289847"
       },
       "status": "active",
       "hash": "d5a1930d166cd2bc2ca54b3405e641d0",
@@ -22756,7 +22756,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:50.298777"
+        "_classified_at": "2026-12-01T04:29:02.293218"
       },
       "status": "active",
       "hash": "55b631a083678b1748313493a183a42b",
@@ -22800,7 +22800,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:52.303227"
+        "_classified_at": "2026-12-01T04:29:04.296593"
       },
       "status": "active",
       "hash": "7b93e5f6737b062ac280b16064851446",
@@ -22843,7 +22843,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:54.306527"
+        "_classified_at": "2026-12-01T04:29:06.300449"
       },
       "status": "active",
       "hash": "c4b96e147d004941235298b2e5fb678f",
@@ -22886,7 +22886,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:56.310235"
+        "_classified_at": "2026-12-01T04:29:08.303949"
       },
       "status": "active",
       "hash": "e1a8612f5ff196faef1cb51b5517732f",
@@ -22928,7 +22928,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:33:58.313435"
+        "_classified_at": "2026-12-01T04:29:10.307230"
       },
       "status": "active",
       "hash": "455c8959885c1b38871319571e9ab72c",
@@ -22970,7 +22970,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:00.317040"
+        "_classified_at": "2026-12-01T04:29:12.310789"
       },
       "status": "active",
       "hash": "6a46fc9cf2e83b10c15f61db3e777148",
@@ -23010,7 +23010,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:02.320626"
+        "_classified_at": "2026-12-01T04:29:14.314229"
       },
       "status": "active",
       "hash": "4aa8dd9a08fdc32d53eac21cf46e79c0",
@@ -23049,7 +23049,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:04.361006"
+        "_classified_at": "2026-12-01T04:29:16.359193"
       },
       "status": "active",
       "hash": "c8f5889dc0e48bc380bef39264f7fbb8",
@@ -23097,7 +23097,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:06.364478"
+        "_classified_at": "2026-12-01T04:29:18.361874"
       },
       "status": "active",
       "hash": "20c99c680bff19bd1d0925e3aeb26f86",
@@ -23140,7 +23140,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:08.367986"
+        "_classified_at": "2026-12-01T04:29:20.365306"
       },
       "status": "active",
       "hash": "62dee803f4071bd95a11e66e9b8324a7",
@@ -23183,7 +23183,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:10.371473"
+        "_classified_at": "2026-12-01T04:29:22.368715"
       },
       "status": "active",
       "hash": "099546f43eb9438109dd51bfbdfd2eda",
@@ -23230,7 +23230,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:12.375491"
+        "_classified_at": "2026-12-01T04:29:24.372215"
       },
       "status": "active",
       "hash": "f551334a0e3f64650913cc80a50d4d78",
@@ -23274,7 +23274,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:14.379062"
+        "_classified_at": "2026-12-01T04:29:26.375713"
       },
       "status": "active",
       "hash": "5b79a09c2372d338f24228a80e9c62b9",
@@ -23317,7 +23317,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:16.382720"
+        "_classified_at": "2026-12-01T04:29:28.379197"
       },
       "status": "active",
       "hash": "85e9b5dce4f9484f6731b0d778f8cc2e",
@@ -23359,7 +23359,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:18.386813"
+        "_classified_at": "2026-12-01T04:29:30.382651"
       },
       "status": "active",
       "hash": "07fd2295ead5c4d45892fe3ab22a846a",
@@ -23404,7 +23404,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:20.390240"
+        "_classified_at": "2026-12-01T04:29:32.385896"
       },
       "status": "active",
       "hash": "efe2d4536fbb724f90ef5135b2899251",
@@ -23451,7 +23451,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:22.393682"
+        "_classified_at": "2026-12-01T04:29:34.389200"
       },
       "status": "active",
       "hash": "a4bbee2cb160b062774d395dac7280a2",
@@ -23501,7 +23501,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:24.433340"
+        "_classified_at": "2026-12-01T04:29:36.455490"
       },
       "status": "active",
       "hash": "a12c37423bfe84b93800b97f217cfd38",
@@ -23549,7 +23549,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:26.436647"
+        "_classified_at": "2026-12-01T04:29:38.458855"
       },
       "status": "active",
       "hash": "fd86085221addaf63ba670a35e027acf",
@@ -23591,7 +23591,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:28.440199"
+        "_classified_at": "2026-12-01T04:29:40.462230"
       },
       "status": "active",
       "hash": "146c17f5cc1fc1826576caa0d4fcb5c0",
@@ -23637,7 +23637,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:30.443550"
+        "_classified_at": "2026-12-01T04:29:42.465723"
       },
       "status": "active",
       "hash": "757ef3cdc6e89291664b0033ac007cfa",
@@ -23684,7 +23684,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:32.447517"
+        "_classified_at": "2026-12-01T04:29:44.469977"
       },
       "status": "active",
       "hash": "bb35965b8315f10237b87d2d2d829c0e",
@@ -23724,7 +23724,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:34.450953"
+        "_classified_at": "2026-12-01T04:29:46.473406"
       },
       "status": "active",
       "hash": "52e554cdb04f5149a995245284f2c62e",
@@ -23770,7 +23770,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:36.454306"
+        "_classified_at": "2026-12-01T04:29:48.476707"
       },
       "status": "active",
       "hash": "fd9f2aa91ceacfb305f86f2f76bfd494",
@@ -23815,7 +23815,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:38.457851"
+        "_classified_at": "2026-12-01T04:29:50.480136"
       },
       "status": "active",
       "hash": "9a7c22ed48340ab6cd2a273912d51767",
@@ -23854,7 +23854,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:40.460747"
+        "_classified_at": "2026-12-01T04:29:52.483904"
       },
       "status": "active",
       "hash": "019876c43e8893dbb2d1cbbac77eb59b",
@@ -23899,7 +23899,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:42.464538"
+        "_classified_at": "2026-12-01T04:29:54.487576"
       },
       "status": "active",
       "hash": "3ef7738c1b5241fe5211cbed656f7385",
@@ -23942,7 +23942,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:44.502697"
+        "_classified_at": "2026-12-01T04:29:56.528760"
       },
       "status": "active",
       "hash": "3bc8f7011e08bfe6830c967b497bdf6d",
@@ -23989,7 +23989,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:46.506114"
+        "_classified_at": "2026-12-01T04:29:58.532113"
       },
       "status": "active",
       "hash": "7c6ae3b675e31c8cde2b3bbbd9c3b744",
@@ -24036,7 +24036,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:48.509042"
+        "_classified_at": "2026-12-01T04:30:00.535507"
       },
       "status": "active",
       "hash": "1f545e75bb38bd91a2d1ecdf4fd579a5",
@@ -24078,7 +24078,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:50.512632"
+        "_classified_at": "2026-12-01T04:30:02.539093"
       },
       "status": "active",
       "hash": "62e125fde0037ef78106973d7d91c94e",
@@ -24124,7 +24124,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:52.516627"
+        "_classified_at": "2026-12-01T04:30:04.543048"
       },
       "status": "active",
       "hash": "96c4e55b0a015b4d860c4af4c9f1eea7",
@@ -24169,7 +24169,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:54.520299"
+        "_classified_at": "2026-12-01T04:30:06.546683"
       },
       "status": "active",
       "hash": "4531d349d3269ac4f3e1d34864ba4bd6",
@@ -24211,7 +24211,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:56.523706"
+        "_classified_at": "2026-12-01T04:30:08.549975"
       },
       "status": "active",
       "hash": "6499e19d47d7cbd3302a26fdb40d0b41",
@@ -24258,7 +24258,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:34:58.526250"
+        "_classified_at": "2026-12-01T04:30:10.553326"
       },
       "status": "active",
       "hash": "040fec70955253769acc94f134177c63",
@@ -24304,7 +24304,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:00.529862"
+        "_classified_at": "2026-12-01T04:30:12.556788"
       },
       "status": "active",
       "hash": "c205a106a04f42e1714daaa17b031a12",
@@ -24349,7 +24349,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:02.532636"
+        "_classified_at": "2026-12-01T04:30:14.560816"
       },
       "status": "active",
       "hash": "6421c5810ff5713b4b9b5c25d4e44404",
@@ -24394,7 +24394,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:04.580216"
+        "_classified_at": "2026-12-01T04:30:16.604915"
       },
       "status": "active",
       "hash": "e276f77f5eb4b51b5852dc9a08092d47",
@@ -24440,7 +24440,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:06.583908"
+        "_classified_at": "2026-12-01T04:30:18.608440"
       },
       "status": "active",
       "hash": "08faa15558a741e7cc59f718a5cc6213",
@@ -24480,7 +24480,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:08.587473"
+        "_classified_at": "2026-12-01T04:30:20.611723"
       },
       "status": "active",
       "hash": "41b69f211dd5617d041802a8813d6d66",
@@ -24527,7 +24527,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:10.590966"
+        "_classified_at": "2026-12-01T04:30:22.615231"
       },
       "status": "active",
       "hash": "7bd5137ed5ca385bcf5453dee7f0591f",
@@ -24569,7 +24569,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:12.594543"
+        "_classified_at": "2026-12-01T04:30:24.619272"
       },
       "status": "active",
       "hash": "a18d897b505e98af6fb846125dd80314",
@@ -24616,7 +24616,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:14.597922"
+        "_classified_at": "2026-12-01T04:30:26.622581"
       },
       "status": "active",
       "hash": "be6e7b1db161c6bf9709b00a99e030d4",
@@ -24664,7 +24664,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:16.601363"
+        "_classified_at": "2026-12-01T04:30:28.625909"
       },
       "status": "active",
       "hash": "9ffe7d903de2691357188406c25cadf8",
@@ -24711,7 +24711,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:18.604854"
+        "_classified_at": "2026-12-01T04:30:30.629403"
       },
       "status": "active",
       "hash": "e2ac4719d4a78e94ed5b0f4b477097fc",
@@ -24755,7 +24755,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:20.608147"
+        "_classified_at": "2026-12-01T04:30:32.632893"
       },
       "status": "active",
       "hash": "3e89ac165a1a75a582fa8305bae74fcd",
@@ -24803,7 +24803,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:22.611591"
+        "_classified_at": "2026-12-01T04:30:34.636234"
       },
       "status": "active",
       "hash": "326a8605975106f1672c912bd16b4e7b",
@@ -24845,7 +24845,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:24.649629"
+        "_classified_at": "2026-12-01T04:30:36.725299"
       },
       "status": "active",
       "hash": "ee50567c32d7c2e693df4a6206c71b00",
@@ -24889,7 +24889,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:26.653046"
+        "_classified_at": "2026-12-01T04:30:38.728666"
       },
       "status": "active",
       "hash": "b20eef1fea97cb4e1913531f8b3d0176",
@@ -24937,7 +24937,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:28.656454"
+        "_classified_at": "2026-12-01T04:30:40.732017"
       },
       "status": "active",
       "hash": "ea56b27fc27978cc94666af12740f6f3",
@@ -24976,7 +24976,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:30.660189"
+        "_classified_at": "2026-12-01T04:30:42.735353"
       },
       "status": "active",
       "hash": "27f850ce7e93ab7a6d5a60ce96090094",
@@ -25023,7 +25023,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:32.663890"
+        "_classified_at": "2026-12-01T04:30:44.739306"
       },
       "status": "active",
       "hash": "5fc624523b2074a3440e9312f271d68c",
@@ -25064,7 +25064,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:34.667465"
+        "_classified_at": "2026-12-01T04:30:46.742727"
       },
       "status": "active",
       "hash": "1725734c1fe04061132a68c70fa100ca",
@@ -25112,7 +25112,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:36.670884"
+        "_classified_at": "2026-12-01T04:30:48.746062"
       },
       "status": "active",
       "hash": "379d0d579830498a6f745b67f172ca33",
@@ -25151,7 +25151,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:38.673709"
+        "_classified_at": "2026-12-01T04:30:50.749512"
       },
       "status": "active",
       "hash": "dbe40ccd11b1fb869099e58e00076027",
@@ -25193,7 +25193,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:40.676641"
+        "_classified_at": "2026-12-01T04:30:52.753031"
       },
       "status": "active",
       "hash": "f8c24c1d97f272c8b82b7d1ece3c07b6",
@@ -25236,7 +25236,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:42.680333"
+        "_classified_at": "2026-12-01T04:30:54.756524"
       },
       "status": "active",
       "hash": "e9c09a84884c09721df10dd1abfeae21",
@@ -25279,7 +25279,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:44.721816"
+        "_classified_at": "2026-12-01T04:30:56.810836"
       },
       "status": "active",
       "hash": "42799134f1278558546a42770711ed62",
@@ -25324,7 +25324,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:46.725324"
+        "_classified_at": "2026-12-01T04:30:58.814184"
       },
       "status": "active",
       "hash": "cc4312e64f7f87d3f310d3fc1cd94fc6",
@@ -25368,7 +25368,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:48.728513"
+        "_classified_at": "2026-12-01T04:31:00.816756"
       },
       "status": "active",
       "hash": "3a66aff309d35319563fa0b81887d58b",
@@ -25412,7 +25412,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:50.732563"
+        "_classified_at": "2026-12-01T04:31:02.820285"
       },
       "status": "active",
       "hash": "d9c4e98d13dfa327b5c98d7e00f933a0",
@@ -25459,7 +25459,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:52.736122"
+        "_classified_at": "2026-12-01T04:31:04.824114"
       },
       "status": "active",
       "hash": "a4d01b58c60ad589371b58b6f3a695b7",
@@ -25499,7 +25499,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:54.739322"
+        "_classified_at": "2026-12-01T04:31:06.827539"
       },
       "status": "active",
       "hash": "a835b85d71f258f45c97a98864ad067b",
@@ -25543,7 +25543,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:56.743055"
+        "_classified_at": "2026-12-01T04:31:08.830743"
       },
       "status": "active",
       "hash": "f4655a2b707853f1b118e0dadc52f9ba",
@@ -25589,7 +25589,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:35:58.746549"
+        "_classified_at": "2026-12-01T04:31:10.834378"
       },
       "status": "active",
       "hash": "fd9c99c4dd5bfb124407e7c6a84b5ef0",
@@ -25632,7 +25632,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:00.750082"
+        "_classified_at": "2026-12-01T04:31:12.837832"
       },
       "status": "active",
       "hash": "32bb9f32e97807c36a1b1a881b31d33b",
@@ -25674,7 +25674,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:02.753610"
+        "_classified_at": "2026-12-01T04:31:14.841134"
       },
       "status": "active",
       "hash": "b332a82250148d72658717f3d3d135f7",
@@ -25717,7 +25717,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:04.809296"
+        "_classified_at": "2026-12-01T04:31:16.884937"
       },
       "status": "active",
       "hash": "f99413118c15585b6dffad00b6c3d19e",
@@ -25755,7 +25755,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:06.813014"
+        "_classified_at": "2026-12-01T04:31:18.888416"
       },
       "status": "active",
       "hash": "70d5c573c693c4053f908d9d9314ce87",
@@ -25793,7 +25793,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:08.816893"
+        "_classified_at": "2026-12-01T04:31:20.892098"
       },
       "status": "active",
       "hash": "01412ed2fd903612c7331dfdd46b6ad8",
@@ -25840,7 +25840,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:10.820488"
+        "_classified_at": "2026-12-01T04:31:22.895996"
       },
       "status": "active",
       "hash": "798b4516b6f9b87813b7cc0d703b7d9d",
@@ -25881,7 +25881,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:12.824093"
+        "_classified_at": "2026-12-01T04:31:24.899510"
       },
       "status": "active",
       "hash": "d1d8b9bbeefe2d37fc12e8aa4abf7e86",
@@ -25929,7 +25929,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:14.827872"
+        "_classified_at": "2026-12-01T04:31:26.903149"
       },
       "status": "active",
       "hash": "3a90ee8e42cb24248e56383cd5349856",
@@ -25974,7 +25974,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:16.831295"
+        "_classified_at": "2026-12-01T04:31:28.906482"
       },
       "status": "active",
       "hash": "12c0a9032599cc7067f93df32d3ab1cb",
@@ -26021,7 +26021,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:18.834985"
+        "_classified_at": "2026-12-01T04:31:30.909727"
       },
       "status": "active",
       "hash": "73eefa6445cf4f4e8eb4b7194575e1e4",
@@ -26063,7 +26063,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:20.837607"
+        "_classified_at": "2026-12-01T04:31:32.912760"
       },
       "status": "active",
       "hash": "5f46e3006c4072122784b2adcf7bb10e",
@@ -26110,7 +26110,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:22.841245"
+        "_classified_at": "2026-12-01T04:31:34.916262"
       },
       "status": "active",
       "hash": "39a9398fdcb443d90baa6e132b414b1b",
@@ -26156,7 +26156,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:24.881324"
+        "_classified_at": "2026-12-01T04:31:36.960767"
       },
       "status": "active",
       "hash": "d70aaf1069fec18cb3786a7d96780aa1",
@@ -26199,7 +26199,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:26.884858"
+        "_classified_at": "2026-12-01T04:31:38.964140"
       },
       "status": "active",
       "hash": "523d6984fa5aa355c0f4b63b564ce892",
@@ -26247,7 +26247,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:28.888411"
+        "_classified_at": "2026-12-01T04:31:40.967530"
       },
       "status": "active",
       "hash": "7fd84eb9b9754bb035903d93e86a3327",
@@ -26288,7 +26288,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:30.892227"
+        "_classified_at": "2026-12-01T04:31:42.971307"
       },
       "status": "active",
       "hash": "0d173a5f998a6ce4a461508bd6e72668",
@@ -26337,7 +26337,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:32.895832"
+        "_classified_at": "2026-12-01T04:31:44.974846"
       },
       "status": "active",
       "hash": "f5e2e5bc65bce4f8d1c7c67acc428f8f",
@@ -26382,7 +26382,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:34.899303"
+        "_classified_at": "2026-12-01T04:31:46.978271"
       },
       "status": "active",
       "hash": "60f2af4652da10f8a4918a64350c92ba",
@@ -26428,7 +26428,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:36.902120"
+        "_classified_at": "2026-12-01T04:31:48.981621"
       },
       "status": "active",
       "hash": "f55e789fcf33c8182dc984fd544a4f07",
@@ -26472,7 +26472,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:38.905977"
+        "_classified_at": "2026-12-01T04:31:50.985384"
       },
       "status": "active",
       "hash": "3c2039db61fe90adf34f25f38deb893a",
@@ -26514,7 +26514,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:40.909710"
+        "_classified_at": "2026-12-01T04:31:52.989031"
       },
       "status": "active",
       "hash": "365cbca5056e775d18c3707c87654fc3",
@@ -26559,7 +26559,7 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:42.913446"
+        "_classified_at": "2026-12-01T04:31:54.992774"
       },
       "status": "active",
       "hash": "85ce4663aea037e030d72a4d88f83010",
@@ -26610,11 +26610,487 @@
         "institution_type": "Other",
         "reasoning": "classification_failed",
         "_model": "fallback",
-        "_classified_at": "2026-11-24T01:36:44.951553"
+        "_classified_at": "2026-12-01T04:31:57.029420"
       },
       "status": "active",
       "hash": "3e15bc5fa2dc63605c64a2afbee14366",
       "scraped_date": "2026-11-24T01:24:54.084629"
+    },
+    {
+      "id": "33137",
+      "url": "https://philjobs.org/job/show/33137",
+      "institution": "U.S. Naval Academy",
+      "title": "Resident Fellowship in Ethics",
+      "job_category": "Postdoc or similar / Fixed term",
+      "aos": "Ethics, Political Philosophy",
+      "aos_categories": "History of PhilosophyEthicsSocial and Political Philosophy",
+      "aoc": "Ethics, Political Philosophy",
+      "aoc_categories": "History of PhilosophyEthicsSocial and Political Philosophy",
+      "workload": "Full time",
+      "vacancies": "4",
+      "location": "Annapolis, Maryland, United States",
+      "state": "MD",
+      "country": "United States",
+      "city": "Annapolis",
+      "start_date": "August 2027",
+      "description": "Resident Fellowship in EthicsVice Admiral James B. Stockdale Center for Ethical LeadershipU.S. Naval AcademyThe U.S. Naval Academy\u2019s Stockdale Center invites applications for its annual Resident Fellowship Program for academic year 2027-2028.The Secretary of the Navy and the Superintendent of the Naval Academy established the Center in 1998 to be a thought leader in the field of military ethics and leadership and serve the Naval Academy, the Naval Service and national institutions of influence.Minimum qualifications: dissertation phase of a Ph.D. program in the humanities, social sciences or international law; and U.S. citizenship. Ideal candidates will be Ph.D.s in philosophical ethics, political theory, international law, international relations, public policy or history with peer-reviewed publications and university teaching experience.The Stockdale Center anticipates selecting up to four residential fellows, whose focus will be a weekly seminar devoted to defense-related ethics topics. Fellows will also have the opportunity to teach and conduct additional research projects in cooperation with the Naval Academy\u2019s civilian and military faculty members.Application review will begin February 17, 2027. Click here to be directed to the full advertisement on the United States Naval Academy Human Resources website, which includes application instructions: https://www.usna.edu/HRO/jobinfo/Ethics_Fellows_27.php.The United States Naval Academy is an Equal Opportunity Employer",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "application_url": "https://www.usna.edu/HRO/jobinfo/Ethics_Fellows_27...",
+      "soft_deadline": "February 17, 2027, 12:00am EST",
+      "deadline": "No deadline specified (applications considered on an ongoing basis)",
+      "contact": "",
+      "more_info_url": "https://www.usna.edu/HRO/jobinfo/Ethics_Fellows_27...",
+      "contact_name": "Edward Barrett",
+      "contact_email": "",
+      "posted_date": "Yesterday, 6:16pm UTC",
+      "scheduled_expiry_date": "May 29, 2027, 2:53pm EST",
+      "last_updated": "Yesterday, 6:16pm UTC",
+      "job_market_calendar": "This institution has indicated that the position advertised will not follow theAPA's recommended job market calendar. An explanation, if provided, appears below.n/a",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:31:59.032787"
+      },
+      "status": "active",
+      "hash": "1a4461e3ca15c1b7c5b322f161cdcf0b",
+      "scraped_date": "2026-12-01T04:20:26.732923"
+    },
+    {
+      "id": "33133",
+      "url": "https://philjobs.org/job/show/33133",
+      "institution": "Department of Humanities and Social Science, Wenzhou-Kean University",
+      "title": "2027 Lecturer in Philosophy and Religion",
+      "job_category": "Junior faculty / Fixed term",
+      "aos": "Political Philosophy",
+      "aos_categories": "Social and Political Philosophy",
+      "aoc": "Ethics and Philosophy of Law",
+      "aoc_categories": "EthicsPhilosophy of Law",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Wenzhou, Zhejiang Sheng, China",
+      "state": null,
+      "country": "China",
+      "city": null,
+      "start_date": "FALL 2027",
+      "description": "2027 The Department of Humanities and Social Science Lecturer Position in Philosophy and ReligionAbout Wenzhou-Kean UniversityWenzhou-Kean University (WKU), located in Wenzhou, China, one of three Sino-American universities along with NYU Shanghai and Duke Kunshan University, is approved by the Ministry of Education of China. Launched in 2012, WKU offers a unique model of higher education in partnership with Kean University, a comprehensive, public university in the state of New Jersey that is accredited by the Middle States Commission on Higher Education.WKU sits on approximately 500 beautiful acres and currently enrolls about 5,500 undergraduate and graduate students, and it is now in the midst of a rapid growth that will bring enrollment to 7,000 students within the next three years. All instruction is in English, and all curriculum is provided by Kean University.In addition to its current 18 undergraduate programs, WKU has been approved by the Ministry of Education for offering 14 Master\u2019s and 3 doctorate programs. WKU highly values research-powered teaching and learning, and the average number of faculty publications and the Field-weighted Citation Impact are among the best of leading Chinese academic institutions.Wenzhou is one of the most vibrant and economically advanced developed cities on China\u2019s East Coast, located one hour by plane and three hours by high-speed train from Shanghai.About the Job:The College of Liberal Arts is seeking highly motivated individuals to join the Department of Humanities and Social Science at WKU.All faculty positions are full-time assignments, effective for the start of the 2027 Fall semester. These positions are full-time assignments appointed on a 3-year contract at the first instance and are renewable upon successful reappointment review.A Lecturer at WKU is a full-time employee who teaches 30 credits per year (10-month type) or 39 credits per year (11-month type) and provides students with learning support services during the assigned period. Lecturers normally teach up to 3 different courses, with each section typically consisting of 24 students. Lecturers will be expected to provide high-quality teaching, student advisement, and learning support services, as well as service to the university, college, school, program, and/or the professional community, and perform related work as required.Teaching assignments and related responsibilities may include day, evening and weekend. Interest or experience in using advanced instructional technologies to improve the teaching/learning process is highly desirable. All faculty may be required to teach General Education courses as needed. Opportunities are also available to teach disciplinary support courses.Qualifications:A Ph.D. in Philosophy or related field is required (Area of Specialization: Political Philosophy; Areas of Competency: Ethics and Philosophy of Law); ABD can be considered with completion prior to the effective date of employment. English fluency is required. Candidates should be able to teach a full range of undergraduate philosophy and religion courses, including, but not limited to: PHIL 2502 Formal Logic, and PHIL 2300 Introduction to Ethics, and other upper-level electives, including PHIL 3307 Philosophy of Law, PHIL 3309 Theories of Punishment and ID 3313 Justice and Human Rights. A minimum of two years of teaching experience in a college or university setting is preferred.In addition to teaching and student-engaging research duties, candidates are also expected to contribute to the growth of the programs, including but not limited to curriculum development, program assessment, student recruitment/advisement, senior project supervision, internship opportunities, research experiences for undergraduates (REU), etc.Faculty positions at WKU offer:Annual lecturer salary is commensurate with qualifications and experience with the range from USD $60,000-$68,000 and depending upon the type of appointment (10 month or 11 month). The salary of extraordinary candidates shall be determined on a case-by-case basis. A well-rounded healthcare coverage, housing options and subsidy up to $3,000, home traveling up to $6,000 (2 international round-trip airfares), a reimbursement to cover relocation expenses up to $1,000 and shuttle bus to campus for work. WKU tuition waiver up to 50% for spouse/dependent children of faculty for undergraduate programs. A collegial environment. Three-year initial contract. The opportunity to teach high-quality students. About 50% of graduates have been admitted to graduate schools at the World\u2019s Top 50 Universities, and about 60% of graduates at the World\u2019s Top 100 Universities.Background Screening:Wenzhou-Kean University conducts background screenings on all candidates upon acceptance of a contingent offer and may use a third-party administrator to conduct background screenings.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "instructions": "Applicants are REQUIRED to apply online. To receive full consideration by the search committee, candidates need to submit the following documents via Interfolio (https://apply.interfolio.com/196682).\r\n\r\nReview of applications will begin immediately and continue until positions are filled. Candidates should send a cover letter, resume, statement of teaching philosophy, teaching evaluation, unofficial transcripts and contact information of three professional references, including references/names of potential referees from a current or recent direct supervisor. Please note that your immediate supervisor may be contacted for the purpose of conducting a reference check. Three current letters of recommendation (within the last 3 months) will be required before advancement. Official transcripts for all degrees and three current letters of recommendation are required before appointment.",
+      "application_url": "https://apply.interfolio.com/196682",
+      "deadline": "May 31, 2027, 11:59pm CST",
+      "contact": "",
+      "more_info_url": "https://www.wku.edu.cn/en/academic-position",
+      "contact_name": "WKU HR",
+      "contact_email": "",
+      "posted_date": "Yesterday, 6:15pm UTC",
+      "scheduled_expiry_date": "May 29, 2027, 7:23am CST",
+      "last_updated": "Yesterday, 6:15pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:01.036240"
+      },
+      "status": "active",
+      "hash": "2a962e143137bda7a60420406dcb4fc0",
+      "scraped_date": "2026-12-01T04:20:27.354311"
+    },
+    {
+      "id": "33129",
+      "url": "https://philjobs.org/job/show/33129",
+      "institution": "Medical Humanities Research Institute, Rice University",
+      "title": "Dr. Richard Whittington Postdoctoral Fellow in Medical Humanities",
+      "job_category": "Postdoc or similar / Fixed term",
+      "aos": "Medical Ethics",
+      "aos_categories": "Biomedical Ethics",
+      "aoc": "Biomedical Ethics",
+      "aoc_categories": "Biomedical Ethics",
+      "workload": "Full time",
+      "vacancies": "1",
+      "org_reference_number": "6308",
+      "location": "Houston, Texas, United States",
+      "state": "TX",
+      "country": "United States",
+      "city": "Houston",
+      "start_date": "July 1, 2027",
+      "description": "TheMedical Humanities Research Institute(MHRI) at Rice University seeks to appoint one postdoctoral associate with a PhD in the Humanities for a two-year appointment from 2027-2029 in the field of medical ethics. At MHRI, the postdoctoral associate will join faculty and fellows from diverse \ufb01elds in the humanities, social sciences, engineering, and the arts, and collaborators from numerous institutions in the Texas Medical Center and the broader Houston community. The postdoctoral associate will work within this dynamic environment at Rice to further MHRI\u2019s focus on medical ethics and equitable care and access.The postdoctoral associate will teach two courses per year in the Department of Philosophy and/or Program in Medical Humanities on a topic related to medical ethics. In addition, they will participate in planning the annual Baruch A. Brody lecture in Bioethics, in collaboration with faculty in the Rice department of Philosophy, Baylor College of Medicine, and Houston Methodist Hospital. The remaining time will be dedicated to developing their own research, mentoring undergraduate students on medical ethics research projects, and supporting MHRI research in relevant fields. The postdoctoral associate will attend key MHRI and medical ethics events, participate in collaborative research, present their research at public events, develop collaborative and single-author publications, and mentor student research assistants. The Institute will provide multidisciplinary mentoring and opportunities for professional development.The postdoctoral associate will be selected based on the relevance of their work to the Institute\u2019s objectives and the focus area of medical ethics, potential for outreach with local health and community-based organizations, scholarly record of publications and presentations, readiness to teach undergraduate courses on topics related to medical ethics, and interest in collaboration. Ability to teach \u201cIntroduction to Medical Humanities\u201d and/or \u201cMedical Ethics\u201d is desired.This position is in the Rice University Medical Humanities Research Institute for the period from July 1, 2027-June 30, 2029. This is a full-time, residential postdoctoral position teaching 1 class each semester during the academic year and is benefits eligible.The deadline for online applications is Monday, February 1, 2027.For more information and to apply online, visithttps://emdz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/6308",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "application_url": "https://emdz.fa.us2.oraclecloud.com/hcmUI/Candidat...",
+      "deadline": "February 1, 2027, 11:59pm CST",
+      "contact": "",
+      "more_info_url": "https://emdz.fa.us2.oraclecloud.com/hcmUI/Candidat...",
+      "contact_name": "Dr. Kirsten Ostherr",
+      "contact_email": "",
+      "posted_date": "Yesterday, 6:13pm UTC",
+      "scheduled_expiry_date": "February 1, 2027, 11:59pm CST",
+      "last_updated": "Yesterday, 6:13pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:03.040034"
+      },
+      "status": "active",
+      "hash": "8f5d1c52e7545c7072e15113a7d120e2",
+      "scraped_date": "2026-12-01T04:20:28.030302"
+    },
+    {
+      "id": "33121",
+      "url": "https://philjobs.org/job/show/33121",
+      "institution": "Department of Analytic Philosophy, Slovak Academy of Sciences",
+      "title": "Postdoc in Philosophy of Language, Metaphysics, or Philosophy of Mind",
+      "job_category": "Postdoc or similar / Fixed term",
+      "aos": "Philosophy of Language, Metaphysics, or Philosophy of Mind (broadly construed)",
+      "aos_categories": "MetaphysicsPhilosophy of LanguagePhilosophy of Mind",
+      "aoc": "Open, with a preference for Logic or Philosophy of Neuroscience",
+      "aoc_categories": "LogicPhilosophy of Cognitive Science",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Bratislava, Bratislavsk\u00fd, Slovakia",
+      "state": null,
+      "country": "Slovakia",
+      "city": null,
+      "start_date": "April 1, 2027 (flexible in the case of non-EU applicants requiring immigration procedures)",
+      "description": "The Department of Analytic Philosophy at the Slovak Academy of Sciences invites applications for a 16-month postdoctoral position.Main responsibilitiesThe successful candidate will conduct research within the framework of Paolo Bonardi\u2019s IMPULZ project,Naturalized Cognitive Relationism and Imaginary Objects:https://impulz.sav.sk/fellows/Bonardi_EN.pdf. Candidates working on or interested in one or more of the following topics (presented in more detail in the project description linked above) are particularly encouraged to apply:Millian Russellianism;semantic relationism;propositions, in particular cognitive propositions;modes of presentation, in particular their identity conditions;arbitrary reference;imaginary objects and imagination;past and future objects;neo-Meinongianism;having in mindfrom a philosophical and a neuroscientific perspective.The position does not involve any teaching duties.RequirementsPhD in philosophy.AOS in at least one of the following areas (broadly construed, listed in order of preference): philosophy of language; metaphysics; philosophy of mind.AOC open, with a preference for logic or philosophy of neuroscience.Evidence of research quality, including publications in peer-reviewed academic journals.Very good command of spoken and written English.The successful candidate is expected to be based at the Institute.Starting date flexibilityThe expected starting date is April 1, 2027. However, if a non-EU candidate is selected, the starting date may be postponed to a later date in 2027in case this is indispensable to obtain a visa, or a residence permit, or to complete other immigration procedures.Monthly gross salaryEUR 1,762ContactFurther information about the position can be obtained by contacting[email\u00a0protected].",
+      "how_to_apply": "",
+      "application_type": "Email",
+      "instructions": "Submit your application in a single email to[email\u00a0protected], using \"Job application \u2013 Bonardi IMPULZ project\" as the subject line. The application must include the following seven documents: (1) Academic CV; (2) Research proposal (maximum two pages, including references), describing your envisaged research during the fellowship and explaining how it would contribute to Paolo Bonardi\u2019s IMPULZ project (https://impulz.savba.sk/fellows/Bonardi_EN.pdf); (3) Writing sample: either a published journal article or an unpublished paper in English, preferably no longer than 8,000 words; (4) Contact details for up to two references; (5) PhD degree certificate; (6) List of research grant projects undertaken to date; (7) A document signed by you containing the following statement: \"I hereby declare that I have full legal capacity and consent to the processing of my personal data by the Slovak Academy of Sciences for the purposes of this recruitment procedure, in accordance with applicable data protection legislation\". Please note that shortlisted candidates will be invited for an online interview. The Institute requires the selected candidate to provide a criminal record certificate issued by the competent authorities of the country of citizenship or the current country of residence.",
+      "application_email": "",
+      "deadline": "January 4, 2027, 11:59pm CET",
+      "contact": "",
+      "contact_name": "Paolo Bonardi",
+      "contact_email": "",
+      "posted_date": "Yesterday, 6:05pm UTC",
+      "scheduled_expiry_date": "January 4, 2027, 11:59pm CET",
+      "last_updated": "Yesterday, 10:18pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:05.043413"
+      },
+      "status": "active",
+      "hash": "6bf031c5f3624fce713d35a8789cef8f",
+      "scraped_date": "2026-12-01T04:20:28.703996"
+    },
+    {
+      "id": "33117",
+      "url": "https://philjobs.org/job/show/33117",
+      "institution": "Faculty of Arts and Social Sciences, Hong Kong Baptist University",
+      "title": "Associate Professor/Assistant Professor in Philosophy of Artificial Intelligence or Religion and Artificial Intelligence, and/or Classics",
+      "job_category": "Senior faculty / Tenure-track or similar",
+      "aos": "Open",
+      "aoc": "Open",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Kowloon Tong, Kowloon, Hong Kong",
+      "state": null,
+      "country": "Hong Kong",
+      "city": null,
+      "description": "Hong Kong Baptist UniversityFACULTY OF ARTS AND SOCIAL SCIENCESACADEMY OF CHINESE, HISTORY, RELIGION AND PHILOSOPHYAssociate Professor/Assistant Professor in Philosophy of Artificial Intelligence or Religion and Artificial Intelligence, and/or Classics (26270351)The Academy invites applications from high-calibre candidates for the above position under the discipline of Religion and Philosophy and to teach in its BA programme in Religion, Philosophy & Ethics. The areas of specialisation and competence are Philosophy of AI or Religion and AI, and/or Classics.Responsibilities:- Conducting and publishing impactful research;- Supervising undergraduate honours projects and postgraduate dissertations at the master\u2019s and doctoral levels;- Teaching undergraduate and General Education courses within the Academy\u2019s programmes;- Undertaking administrative duties as appropriate to the level of appointment; and- Performing other duties as assigned by the Academy Director or the respective Programme Directors.Requirements:- A relevant PhD degree with strong publication record and teaching experience at the tertiary level;- Proficiency in English as the medium of instruction;- Strong interpersonal and communication skills; and- Candidates for Associate Professor position should show a clear track record of success in competitive grant applications and evidence of research leadership.The Associate Professor/Assistant Professor role is a tenure-track position with initial appointment on a fixed-term contract of three years commencing in August 2027. Re-appointment thereafter will be subject to mutual agreement and availability of funding.Salary will be commensurate with qualifications and experience.Application Procedure:Applicants are invited to submit their applications at the HKBU e-Recruitment System. Applicants are requested to upload their (a) CV and Teaching Statement and (b) the most recent teaching evaluation results to the HKBU e-Recruitment System. Those who are not invited for interview 4 months after submission of application may consider their applications unsuccessful. All application materials will be disposed of after completion of the recruitment exercise. Details of the University's Personal Information Collection Statement can be found at https://hro.hkbu.edu.hk/en/worklife-at-hkbu/employee-favourable-environment.html#privacy-policy.The University reserves the right not to make an appointment for the post advertised, and the appointment will be made according to the terms and conditions applicable at the time of offer.Review of applications is ongoing until the position is filled.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "application_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com...",
+      "deadline": "May 31, 2027, 11:59pm HKT",
+      "contact": "",
+      "posted_date": "Yesterday, 6:03pm UTC",
+      "scheduled_expiry_date": "May 24, 2027, 10:36am HKT",
+      "last_updated": "Yesterday, 6:03pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:07.046839"
+      },
+      "status": "active",
+      "hash": "12472ffad7100e8d82937353d77a0287",
+      "scraped_date": "2026-12-01T04:20:29.314719"
+    },
+    {
+      "id": "33113",
+      "url": "https://philjobs.org/job/show/33113",
+      "institution": "Faculty of Arts and Social Sciences, Hong Kong Baptist University",
+      "title": "Lecturer in Religion and Philosophy",
+      "job_category": "Junior faculty / Fixed term",
+      "aos": "Open",
+      "aoc": "Open",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Kowloon Tong, Kowloon, Hong Kong",
+      "state": null,
+      "country": "Hong Kong",
+      "city": null,
+      "description": "Hong Kong Baptist UniversityFACULTY OF ARTS AND SOCIAL SCIENCESACADEMY OF CHINESE, HISTORY, RELIGION AND PHILOSOPHYLecturer in Religion and Philosophy (26270350)The Academy invites applications for the new Lecturer position to teach in the University-wide General Education (GE) curriculum and contribute to BA programme in Religion, Philosophy & Ethics. Candidates should have expertise in one or more of the following areas:- Teaching experiences related to GE courses on Values and Meaning of Life, such as Freedom in Modern Society; Happiness: East and West; Ideologies, Worldviews and Modern History; Matters of Life and Death; The Meaning of Love, Sex and Body; Ethical Issues in the Contemporary World;- Religious studies related to Islamic, Daoist, or Buddhist traditions; and- History of world religions and/or history of ideas.Responsibilities:- Teach GE and major undergraduate level courses in the Academy;- Student advising and supervision; and- Perform other duties as assigned by the Academy Director or the respective Programme Director.Requirements:- A PhD in a relevant discipline;- Tertiary-level teaching experience;- Proficiency in English as the medium of instruction; and- Strong interpersonal and communication skills.The initial appointment will be offered on a fixed-term contract of one to two years, commencing in August 2027. Reappointment thereafter will be subject to mutual agreement.Salary will be commensurate with qualifications and experience.Application Procedure:Applicants are invited to submit their applications at the HKBU e-Recruitment System. Applicants are requested to upload their (a) CV and Teaching Statement and (b) the most recent teaching evaluation results to the HKBU e-Recruitment System. Those who are not invited for interview 4 months after submission of application may consider their application unsuccessful. All application materials will be disposed of after completion of the recruitment exercise. Details of the University's Personal Information Collection Statement can be found at https://hro.hkbu.edu.hk/en/worklife-at-hkbu/employee-favourable-environment.html#privacy-policy.The University reserves the right not to make an appointment for the post advertised, and the appointment will be made according to the terms and conditions applicable at the time of offer.Review of applications is ongoing until the position is filled.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "application_url": "https://fa-ewqq-saasfaprod1.fa.ocs.oraclecloud.com...",
+      "deadline": "May 31, 2027, 11:59pm HKT",
+      "contact": "",
+      "posted_date": "Yesterday, 6:01pm UTC",
+      "scheduled_expiry_date": "May 24, 2027, 10:18am HKT",
+      "last_updated": "Yesterday, 6:01pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:09.050247"
+      },
+      "status": "active",
+      "hash": "f9a7f25376f10e98cf7c33c582d2c3b8",
+      "scraped_date": "2026-12-01T04:20:29.976676"
+    },
+    {
+      "id": "33085",
+      "url": "https://philjobs.org/job/show/33085",
+      "institution": "Department of Philosophy, University of Pittsburgh",
+      "title": "Teaching Assistant Professor",
+      "job_category": "Junior faculty / Fixed term",
+      "aos": "History and Philosophy of Science",
+      "aos_categories": "Philosophy of Science",
+      "aoc": "History and Philosophy of Medicine, Bioethics",
+      "aoc_categories": "Biomedical Ethics",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Pittsburgh, Pennsylvania, United States",
+      "state": "PA",
+      "country": "United States",
+      "city": "Pittsburgh",
+      "start_date": "August 15, 2027",
+      "description": "Rank: Teaching Assistant Professor, beginning August 15, 2027AOS: History and Philosophy of ScienceAOC: History and Philosophy of Medicine, BioethicsThe Department of History and Philosophy of Science at the University of Pittsburgh seeks a candidate for a position as a Teaching Assistant Professor specializing in History and Philosophy of Science. This is a full-time post with an initial appointment length of two years. Teaching Assistant Professors are eligible for renewal for subsequent terms and for promotion; for more details, please see:https://www.as.pitt.edu/faculty/governance/criteria-promotion-appointment-evaluation-and-reappointment-appointment-streamRequired Qualifications(1) A PhD in History and Philosophy of Science, Philosophy, or a closely related field completed by the listed start date;(2) interest in integrating history and philosophy of science as well as knowledge of the science or sciences, including medicine, relevant to your teaching;(3) ability to teach undergraduate courses in the history and philosophy of medicine and in bioethics;(4) evidence of exemplary teaching.Responsibilities(1) Undergraduate teaching in support of the HPS major and the Certificate in the Conceptual Foundations of Medicine (three courses per semester, expected to include at most two different courses per semester);(2) Regular departmental duties, to include service on committees and individual work with students as required.ApplicationsYou should submit a cover letter, CV, a teaching statement, evidence of teaching excellence (e.g., standardized student evaluations, peer reviews of teaching performance), and sample syllabi. Three letters of recommendation should also be emailed to[email\u00a0protected].To apply, please visit\u00a0upload materials to Talent Center, and please direct letter writers to send letters to[email\u00a0protected]. Applications received by January 15, 2027, will receive full consideration.\u202fPlease direct any subsequent inquiries to Brian Deutsch,[email\u00a0protected].The University of Pittsburgh is an Equal Opportunity Employer.The University of Pittsburgh is an equal opportunity employer / disability / veteran.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "instructions": "Please send all letters of recommendation to Estelle Burris at[email\u00a0protected].",
+      "application_url": "https://cfopitt.taleo.net/careersection/pitt_facul...",
+      "soft_deadline": "January 15, 2027, 11:59pm EST",
+      "deadline": "No deadline specified (applications considered on an ongoing basis)",
+      "contact": "",
+      "contact_name": "Brian Deutsch",
+      "contact_email": "",
+      "posted_date": "November 24, 2026, 9:56pm UTC",
+      "scheduled_expiry_date": "May 22, 2027, 1:23pm EST",
+      "last_updated": "November 24, 2026, 9:56pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:11.053621"
+      },
+      "status": "active",
+      "hash": "5b92e4945eb3a04990671a4da604ff17",
+      "scraped_date": "2026-12-01T04:20:30.591718"
+    },
+    {
+      "id": "33089",
+      "url": "https://philjobs.org/job/show/33089",
+      "institution": "Faculty of Arts, University of Hong Kong",
+      "title": "Fellowship in the Society of Fellows in the Humanities",
+      "job_category": "Postdoc or similar / Fixed term",
+      "aos": "Open",
+      "aoc": "Open",
+      "workload": "Full time",
+      "vacancies": "1",
+      "org_reference_number": "537376",
+      "location": "Hong Kong, Hong Kong",
+      "state": null,
+      "country": "Hong Kong",
+      "city": null,
+      "start_date": "June-August 2027",
+      "description": "Society of Fellows in the Humanities, Faculty of ArtsThe Society of Fellows in the Humanities aims to attract exceptional early-career postdoctoral scholars from around the world to Asia's global university. Located in one of the world's most dynamic cities and on Mainland China's doorstep, the University of Hong Kong offers unique opportunities to engage in cutting-edge research through its commitment to innovation and interdisciplinarity.The Faculty of Arts is one of HKU\u2019s oldest and largest faculties and is consistently recognized as first in Asia for the Arts and Humanities. Its international outlook is reflected in the incredible diversity of its staff and students and its collaborations with other top universities around the globe.Fellowship in the Society of Fellows in the Humanities(Ref.: 537376)The Society seeks outstanding applicants (appointed at the rank of Research Assistant Professor), with a flexible commencement date between June and August 2027 for a period of three years.The Society aims to establish a vibrant research community where Fellows interact with each other and other members of the Faculty.\u00a0They will be invited to initiate and participate in seminars, talks, and other university activities. A dedicated Society of Fellows communal space has been created to facilitate engagement and collaboration.Fellows will be expected to teach two courses during the term of their appointment and are required to submit a brief annual summary of their activities and accomplishments. The University of Hong Kong is an English-medium university. A host department within the Faculty of Arts will be selected on the basis of a Fellow\u2019s proposed area of research.\u00a0It is not necessary to contact Departments/Schools or Faculty members for a potential supervisor. Fellows will be expected to cite their affiliation with the Society of Fellows in any publications that result from research work undertaken during the term of their appointment and to provide the Faculty with copies of these publications.Each successful applicant will be given a three-year appointment as a Fellow in the Society of Fellows (appointed at the rank of Research Assistant Professor). The Fellowship appointment is not tenure-track and is non-renewable. Successful applicants are expected to take up their appointment between June and August 2027.A globally competitive package including a monthly salary, medical benefits, annual leave, and conference and research support will be offered to successful applicants. At current rates, salaries tax does not exceed 15% of gross income. Fellows are expected to reside in Hong Kong for the duration of their appointment but may carry out research abroad in accordance with university guidelines.The Faculty of ArtsHKU\u2019s Faculty of Arts is internationally regarded for its research across a wide range of subject areas and diversity of its faculty. Its reputation is built on innovation and collaboration, bringing together researchers spanning several disciplines to pioneer new research trends in the Arts and Humanities. There is a strong vision for developing successful interdisciplinary research, and a commitment to ensuring that our research effectively informs our own teaching as well as a wider process of knowledge exchange.For more on HKU\u2019s Faculty of Arts, please visit http://arts.hku.hk/.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "instructions": "Applicants must have a PhD conferred after January 1, 2025, but not later than June 30, 2027. They will not be currently employed in tenure-track positions.\r\n\r\nApplicants should apply online through the University\u2019s careers website (https://jobs.hku.hk) and upload an up-to-date CV, cover letter (not exceeding 300 words), research proposal (not exceeding 1500 words), and writing sample. They should arrange for three letters of recommendation to be sent directly by the referees to the Society at[email\u00a0protected]. Please refer to the Society of Fellows website (https://www.sof.arts.hku.hk) for the requirements for application documents and other details. Application will be reviewed by a panel of scholars from across the spectrum of the arts and the humanities. The application process closes on December 15, 2026. Successful applicants will be notified by the end of February 2027.\r\n\r\nThe University is committed to diversity and inclusivity. The Faculty of Arts expressly encourages qualified persons from all genders to apply.",
+      "application_url": "https://jobs.hku.hk/jobs/fellowship-in-the-society...",
+      "deadline": "December 15, 2026, 11:59pm HKT",
+      "contact": "",
+      "more_info_url": "https://www.sof.arts.hku.hk/call-for-applications",
+      "contact_name": "Georgio Biancorosso",
+      "contact_email": "",
+      "posted_date": "November 24, 2026, 9:55pm UTC",
+      "scheduled_expiry_date": "December 15, 2026, 11:59pm HKT",
+      "last_updated": "November 24, 2026, 9:55pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:13.057048"
+      },
+      "status": "active",
+      "hash": "2a105749194b245dc8fed18134ced7a6",
+      "scraped_date": "2026-12-01T04:20:31.267326"
+    },
+    {
+      "id": "33093",
+      "url": "https://philjobs.org/job/show/33093",
+      "institution": "Department of Philosophy, NYU Shanghai",
+      "title": "Postdoctoral Fellow",
+      "job_category": "Postdoc or similar / Fixed term",
+      "aos": "Any related to the position descriptions below",
+      "aos_categories": "Asian PhilosophyPhilosophy of MindPhilosophy of ReligionPhilosophy of AI and ComputingPhilosophy of BiologyPhilosophy of Cognitive SciencePhilosophy of ScienceApplied EthicsSocial and Political Philosophy",
+      "aoc": "Open",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Shanghai, Shanghai Shi, China",
+      "state": null,
+      "country": "China",
+      "city": null,
+      "start_date": "Fall 2027",
+      "description": "Postdoctoral Fellowships in AI, Philosophy, and Culture Position OverviewNYU Shanghai\u2019s Center for AI and Culture invites applications for one- or two-year postdoctoral fellowships. Each fellowship must have a single faculty sponsor. For this round, the available faculty sponsors are Bogna Konior (Assistant Professor of Media Theory) and Brad Weslake (Associate Professor of Philosophy).The application process involves two stages. In the first stage, candidates must express interest in working with their chosen faculty sponsor. Candidates selected for the second stage will then be invited to submit a full application for the position.The Center for AI and CultureNYU Shanghai\u2019s Center for AI and Culture (AIC) investigates the philosophical and cultural implications of artificial intelligence as it suffuses and transforms the contemporary world. Our research draws on philosophy (from both the \u201canalytic\u201d and \u201ccontinental\u201d traditions), media theory, the history of science and computation broadly conceived, cultural and artistic practice, as well as empirical research and production.Our work treats technological futures as continuous with our deepest intellectual and cultural traditions; we see the questions raised by emerging media as unfolding from inquiries that have occupied artists and intellectuals for centuries. In every aspect of its work, the Center leverages its singular location at a Sino-American university in Shanghai to cultivate cross-cultural research, illuminating the conceptual overlaps, shared philosophical genealogies, and aesthetic intersections between Chinese, European, and global traditions of thought.Position DescriptionsCandidates Sponsored by Bogna KoniorWe seek a scholar-writer interested in the conceptual history of nonhuman intelligence, with grounding in Eastern European or East Asian traditions. Key areas of inquiry may include cross-regional concepts of artifice and automation, spiritual and theological traditions relevant to technology, or regional philosophies of technological change and civilizational futures with universal implications.We are especially interested in work that rethinks artificial intelligence in light of such ideas. More than just a traditional researcher, we are looking for a brilliant essayist and stylist\u2014someone who views writing as an act of cultural creation and is as invested in shaping culture as they are in studying and preserving it.Candidates Sponsored by Brad WeslakeWe seek a philosopher interested in foundational questions concerning the nature and evolution of the mind. Areas of specific interest include the origin of life, the evolution of the mind, animal minds, human evolution, the search for extraterrestrial life, naturalistic theories of intentionality and consciousness, and empirical approaches to the philosophy of mind more generally.We are especially interested in work that does not fit neatly into existing debates over artificial intelligence but bears on them nonetheless. We are also open to work that examines artificial intelligence from the standpoint of the philosophy of technology, law, politics, and economics.Key ResponsibilitiesCollaborate directly on joint research papers, high-impact publications, and major external grant applications within a closely aligned research partnership.Help build and steer the Center\u2019s research clusters, focusing on AI, philosophy, and future iterations of human culture and aesthetics.Contribute actively to the intellectual and cultural life of NYU Shanghai by producing public-facing essays and collaborative cultural projects.QualificationsCandidates Sponsored by Bogna KoniorA PhD in the humanities (philosophy, comparative literature, history, or a related field), specializing in Eastern European or East Asian intellectual, aesthetic, or religious traditions, or their comparative intersections.Exceptional English-language writing skills, demonstrated through a public or scholarly portfolio that balances rigor and elegance, together with a collaborative and creative disposition and a willingness to co-author work and pursue joint grants.Candidates Sponsored by Brad WeslakeA PhD in philosophy or a related discipline. Candidates with a PhD in a related discipline must have at least one publication in a philosophy journal.Application InstructionsCandidates should submit a single email to either Bogna Konior at[email\u00a0protected]or Brad Weslake at[email\u00a0protected], attaching the following materials:A cover letter expressing interest in the position, specifying the proposed duration of the fellowship (one or two years), and outlining a proposed research plan for the fellowship period.CVWriting sampleReview of applications will begin immediately and continue until the positions are filled. To ensure consideration, application materials should be submitted no later than1 January 2027.",
+      "how_to_apply": "",
+      "application_type": "Email",
+      "application_email": "",
+      "deadline": "January 1, 2027, 11:59pm CST",
+      "contact": "",
+      "more_info_url": "https://aic.shanghai.nyu.edu/en/postdoctoral-fello...",
+      "contact_name": "Brad Weslake",
+      "contact_email": "",
+      "posted_date": "November 24, 2026, 9:55pm UTC",
+      "scheduled_expiry_date": "January 1, 2027, 11:59pm CST",
+      "last_updated": "November 24, 2026, 11:37pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:15.060535"
+      },
+      "status": "active",
+      "hash": "251aab366150755ca40df716874ff32e",
+      "scraped_date": "2026-12-01T04:20:31.887758"
+    },
+    {
+      "id": "33097",
+      "url": "https://philjobs.org/job/show/33097",
+      "institution": "Department of Philosophy, University of Vienna",
+      "title": "Tenure track professorship in Epistemology",
+      "job_category": "Junior faculty / Tenure-track or similar",
+      "aos": "Epistemology",
+      "aos_categories": "Epistemology",
+      "aoc": "Open",
+      "workload": "Full time",
+      "vacancies": "1",
+      "location": "Vienna, Vienna, Austria",
+      "state": null,
+      "country": "Austria",
+      "city": null,
+      "start_date": "1st October 2027",
+      "description": "The position:We are seeking to appoint an outstanding scholar with an innovative research profile,\u00a0who will advance the international development of epistemology and engage with current systematic, historical, and interdisciplinary debates. Research profiles that demonstrate strong potential for collaboration with the Cluster of Excellence \u201cKnowledge in Crisis\u201d are particularly welcome. The successful candidate will develop an independent and ambitious research agenda, strengthen and connect existing research areas within the department and beyond, and enhance their international visibility and impact.The Department of Philosophy at the University of Vienna is part of the Faculty of Philosophy and Education and offers a broad research and teaching profile. It has particular strengths in theoretical philosophy, especially metaphysics, philosophy of language, and philosophy of science, as well as in practical philosophy, with research focuses in moral and political philosophy, applied ethics, and social philosophy.Current strengths in the history of philosophy include ancient philosophy, early modern philosophy, Neo-Kantianism, and research on the Vienna Circle. In addition, the Vienna Doctoral School of Philosophy (VDP) provides an international and interdisciplinary environment for the training and networking of doctoral researchers and offers opportunities to contribute to the structured education and development of early-career scholars. The University of Vienna provides an interdisciplinary research environment with extensive opportunities for collaboration across the humanities, social sciences, and related disciplines. The professorship offers the opportunity to collaborate within the FWF Cluster of Excellence Knowledge in Crisis, a research consortium bringing together four Austrian universities and more than 50 researchers, as well as with other interdisciplinary research initiatives at the University of Vienna. The successful candidate will be embedded in an internationally connected research environment and benefit from collaborations within research networks and university-wide research initiatives.https://philosophie.univie.ac.at/https://www.knowledgeincrisis.com/Your academic profile:Doctoral degree/PhDTwo years of international research experience during or after doctoral studiesOutstanding research achievements, excellent publication and funding record, international reputationExperience in designing of and participating in research projects, ability to lead research groups and acquire third-party fundingExcellent teaching and supervision skills at the bachelor's, master's, and doctoral levelProven leadership qualitiesGender and diversity competenceWe expect the successful candidate to acquire, within three years, proficiency in German sufficient for teaching in bachelor\u2019s programmes and for participation in university committees.We offer:the opportunity to obtain a permanent position and eventual promotion to full professor; the initial contract as Assistant Professor is limited to six years, after positive evaluation of a qualification agreement the contract becomes permanent as Associate Professor; Associate Professors can be promoted to Full Professor through an internal competitive procedure.a dynamic research environmenta wide range of research and teaching support servicesattractive working conditions in a city with a high quality of lifean attractive salary according to theCollective Bargaining Agreement for University Staff(level A2) and an organisational retirement plancomprehensive and personalised supportfor newly appointed professors and their families throughout their move and transition to ViennaGet off to a great start in your new job:theWelcome Compasshelps you settle into your new role at the University of Vienna and life in Vienna.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "instructions": "Application documents (in English):\r\n1.\tLetter of motivation\r\n2.\tAcademic curriculum vitae\r\no\teducation and training (PhD Certificate, PDF)\r\no\tpositions held to date\r\no\tcareer breaks (e.g. parental, family or other care periods)\r\no\tawards and honours\r\no\tcommissions of trust\r\no\tprevious and current cooperation partners\r\no\tcomplete list of acquired third-party funding and, if applicable, of inventions/patents\r\no\tlist of most important scientific talks (max. 10)\r\no\tlist of courses taught (presented in a clear, concise format) \r\no\tsupervision activities (Master and PhD)\r\n3.\tList of publications\r\no\tlink to your own publicly accessible ORCID record, with a complete and current publication list\r\no\tthree key publications as electronic full text version (PDF, max. 30 MB)\r\n4.\tResearch statement\r\no\tmost important research achievements (max. 2 pages) and planned future research activities (max. 4 pages)\r\no\tsynopsis of three key publications with relevance to the position advertised\r\no\tpublication strategy\r\n5.\tTeaching and supervision statement\r\no\tteaching and supervision concept, with particular reference to teaching and learning methods, diverse student audiences, class sizes and types of courses (max. 2 pages)\r\no\tteaching evaluations (if available, PDF)\r\n\r\nIf you have any questions, please contact:[email\u00a0protected]Only applications submitted through the link \u201cApply now\u201d below will be considered.\r\nThe University of Vienna has an anti-discriminatory employment policy and attaches great importance to equal opportunities, the advancement of women and diversity. We place particular emphasis on enhancing women\u2019s representation among the academic and general university staff, particularly in leadership roles, and therefore expressly encourage qualified women to apply. Given equal qualifications, preference will be given to female candidates.\r\nUniversity of Vienna. Space for personalities. Since 1365.\r\nData protection\r\nReference no.: 6489",
+      "application_url": "https://jobs.univie.ac.at/job/Tenure-track-profess...",
+      "deadline": "December 31, 2026, 11:59pm CET",
+      "contact": "",
+      "more_info_url": "https://jobs.univie.ac.at/job/Tenure-track-profess...",
+      "contact_name": "Professorship Appointments - University of Vienna",
+      "contact_email": "",
+      "posted_date": "November 24, 2026, 9:53pm UTC",
+      "scheduled_expiry_date": "December 31, 2026, 11:59pm CET",
+      "last_updated": "November 24, 2026, 9:53pm UTC",
+      "job_market_calendar": "This institution has indicated that the position advertised will not follow theAPA's recommended job market calendar. An explanation, if provided, appears below.We use a different system in Vienna",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:17.102734"
+      },
+      "status": "active",
+      "hash": "514e5f200a15c7c9f62336c74ffa6840",
+      "scraped_date": "2026-12-01T04:20:32.566403"
+    },
+    {
+      "id": "33105",
+      "url": "https://philjobs.org/job/show/33105",
+      "institution": "Hofstra University",
+      "title": "Adjunct Instructor of Philosophy",
+      "job_category": "Junior faculty / Fixed term",
+      "aos": "Contemporary Ethical Issues",
+      "aos_categories": "Ethics",
+      "aoc": "Contemporary Ethical Issues",
+      "aoc_categories": "Ethics",
+      "workload": "Part time",
+      "vacancies": "1",
+      "location": "Hempstead, Hempstead, United States",
+      "state": null,
+      "country": "United States",
+      "city": null,
+      "description": "The Hofstra College of Liberal Arts and Sciences is pleased to invite applications for adjunct instructor in the Department of Philosophy to teach a course in applied ethics during the spring 2027 semester in its new Hofstra in L.A. semester program, located on the Emerson College campus in Hollywood, California. The Hofstra LA Semester provides students with access to on-site Hofstra University courses related to the entertainment industry, internships within their areas of interest, exclusive networking opportunities with alumni and other industry leaders, and planned social events and cultural activities throughout the semester. Students will broaden their understanding of career possibilities, develop skills needed to compete in a highly competitive industry, and establish valuable professional relationships.The successful candidate will teach the following course: PHI 090, Contemporary Ethical Issues Course Description: A critical examination of various positions taken on contemporary moral issues and dilemmas. Possible topics include abortion, sexism, euthanasia, sexual preference, the ethics of marriage, racism, privacy, capital punishment, suicide, civil disobedience, punishment, punishment and the mentally ill, and environmental ethics. The class may also suggest problems that it wishes to explore. Schedule: Mondays 9:10am-12:00pmThis is a 45-classroom hour position for classes to be taught in the Spring 2027 semester (January 25, 2027 to May 15, 2027). Work for this position will be taught in English and performed onsite at the Emerson College Los Angeles Center. The pay scale for this position is $156.60 \u2013 $160 per classroom hour. A \u201cclassroom hour\u201d means the time spent in the primary forum of the course or laboratory, regardless of whether the forum is in-person or virtual. Payment for \u201cclassroom hours\u201d encompasses payment for all classroom or laboratory time, preparation, grading, office hours, and other course- or laboratory-related work for that course or laboratory. Special Note: If you are selected for this role, your employment will be through Kelly Services. Qualifications include MA in Philosophy and\u00a0PhD in Philosophy or ABD and Previous college level philosophy teaching experience preferred.",
+      "how_to_apply": "",
+      "application_type": "Online",
+      "instructions": "Please upload the following with your application for consideration:\r\n\r\n    Cover letter\r\n    Curriculum vitae\r\n    Teaching statement including evidence of effectiveness as an educator and approach to creating an inclusive learning environment\r\n    Email address and phone number of three professional references\r\n\r\nAll applications received by November 30, 2026 will receive full consideration. Inquiries should be directed to Amy Baehr, Chair of the Philosophy Department at[email\u00a0protected].",
+      "application_url": "https://hofstra.peopleadmin.com/postings/7861",
+      "soft_deadline": "Today, 9:00am CST(applications under review)",
+      "deadline": "No deadline specified (applications considered on an ongoing basis)",
+      "contact": "",
+      "more_info_url": "https://hofstra.peopleadmin.com/postings/7861",
+      "contact_name": "Amy Baehr",
+      "contact_email": "",
+      "posted_date": "November 24, 2026, 9:52pm UTC",
+      "scheduled_expiry_date": "May 23, 2027, 8:15pm CST",
+      "last_updated": "November 24, 2026, 9:52pm UTC",
+      "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
+      "institution_type": "Other",
+      "classification": {
+        "main_aos": [],
+        "detail_aos": {},
+        "position_type": null,
+        "institution_type": "Other",
+        "reasoning": "classification_failed",
+        "_model": "fallback",
+        "_classified_at": "2026-12-01T04:32:19.106102"
+      },
+      "status": "active",
+      "hash": "7b4897e1a66095ef2f93d8851c932e9d",
+      "scraped_date": "2026-12-01T04:20:33.185927"
     }
   ],
   "weekly_snapshots": [
@@ -27448,6 +27924,24 @@
         "32997",
         "32993",
         "32989"
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "total_jobs": 100,
+      "new_jobs": 11,
+      "new_job_ids": [
+        "33137",
+        "33133",
+        "33129",
+        "33121",
+        "33117",
+        "33113",
+        "33085",
+        "33089",
+        "33093",
+        "33097",
+        "33105"
       ]
     }
   ],
@@ -29747,6 +30241,40 @@
         "Stanford": 1,
         "Northridge": 1
       }
+    },
+    {
+      "date": "2026-11-23",
+      "new_jobs_count": 8,
+      "main_aos_counts": {},
+      "detail_aos_counts": {},
+      "position_type_counts": {
+        "Tenured / Continuing / Permanent": 1,
+        "Visiting / Adjunct / Lecturer (Fixed-Term)": 3,
+        "Postdoc / Fellowship": 3,
+        "Tenure-Track": 1
+      },
+      "position_type_by_aos": {},
+      "job_category_counts": {
+        "Junior faculty / Tenured, continuing or permanent": 1,
+        "Junior faculty / Fixed term": 3,
+        "Postdoc or similar / Fixed term": 3,
+        "Junior faculty / Tenure-track or similar": 1
+      },
+      "institution_type_counts": {
+        "Other": 8
+      },
+      "state_counts": {
+        "IL": 1,
+        "PA": 1
+      },
+      "country_counts": {
+        "Sweden": 1,
+        "United States": 3,
+        "China": 2,
+        "Hong Kong": 1,
+        "Austria": 1
+      },
+      "west_coast_city_counts": {}
     }
   ],
   "taxonomy_version": "2026-07-20-sonnet-v5",
