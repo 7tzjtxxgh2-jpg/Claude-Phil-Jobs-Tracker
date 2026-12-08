@@ -7460,7 +7460,7 @@
       "workload": "Full time",
       "vacancies": "1",
       "location": "Kansas City, Missouri, United States",
-      "state": "KS",
+      "state": "MO",
       "country": "United States",
       "city": "Kansas City",
       "start_date": "August 2026",
@@ -7493,7 +7493,9 @@
       },
       "status": "active",
       "hash": "5d5ef971a832156872b8ae6732280d0a",
-      "scraped_date": "2026-04-06T14:40:36.105738"
+      "scraped_date": "2026-04-06T14:40:36.105738",
+      "state_parsed": "KS",
+      "state_source": "classifier"
     },
     {
       "id": "31249",
@@ -9815,7 +9817,7 @@
       "workload": "Full time",
       "vacancies": "2",
       "location": "Washington, District of Columbia, United States",
-      "state": "WA",
+      "state": "DC",
       "country": "United States",
       "city": "Washington",
       "start_date": "September 2026",
@@ -9849,7 +9851,9 @@
       },
       "status": "active",
       "hash": "16f86429ff6ff5a9ea9b2bd590744243",
-      "scraped_date": "2026-05-18T14:00:00"
+      "scraped_date": "2026-05-18T14:00:00",
+      "state_parsed": "WA",
+      "state_source": "classifier"
     },
     {
       "id": "31465",
@@ -19777,7 +19781,7 @@
       "workload": "Full time",
       "vacancies": "1",
       "location": "Washington, D. C., Washington, D.C., United States",
-      "state": "WA",
+      "state": "DC",
       "country": "United States",
       "city": "Washington",
       "description": "Position DescriptionJohns Hopkins University\u2019sSchool of Government and Policyseeks to recruit multiple tenured and tenure-track faculty in multiple disciplines and fields of study, including (but not limited to) political science, law, sociology, history, philosophy, computer science, and economics.While searching broadly, we have a particular interest in faculty conducting research on the following topics of inquiry:Cities and Communities:State and local policymaking and implementation. Applications are encouraged from candidates in civil engineering, economics, history, law, sociology, political science, public administration, or urban planning, with research interests including local governance, state capacity, urban innovation, housing and real estate, public education and school choice, transportation and land use, or local finance and budgeting.Frontier AI:The implications of highly advanced AI for government and society. Applications are encouraged from candidates from a wide range of disciplines including computer science, economics, philosophy, law, political science cognitive science, and sociology. Research interests might include: AI alignment and governance; the government, societal, and labor market impacts of and adaptation to AI; the use of AI to simulate and design policy interventions; regulatory theory and innovation; institutional design and innovation; and AI evaluation, auditing and verification.Political Philosophy and Theory:Ambitious, foundational, big-picture political philosophy and/or political theory with direct relevance to government and policy, advancing the school's mission of shoring up and renewing the core institutions of liberal democracy. Applications are encouraged from candidates who are problem-focused and syncretistic, drawing on different conceptual, methodological, and empirical approaches and orienting themselves outward from philosophy/theory toward the world, with particular interest in candidates whose work intersects with or complements other parts of the School's research strengths.Public-Sector Innovation and Management:How governments and other public-sector organizations function, why they succeed or fail, and how to change them to more effectively solve public problems. Applications are encouraged from candidates in the social sciences, management, history, organizational behavior, psychology, urban planning, operations research, industrial and systems engineering, management science, public management, or public policy. Research interests might include: institutional reform and organizational change; public innovation and problem solving; public-sector management, budgeting, procurement, contracting, and operations; state capacity and bureaucratic performance; organizational structure, behavior, learning, and culture; the adoption and management of technology in government, including the organizational challenges of effective implementation and how technologies affect public-sector organizations, policy, and governance.Regulation, Bureaucracy, and Public Administration:Why governments so often fail to deliver what policies promise, and what institutional redesigns would enable them to do so. Applications are encouraged from candidates in political science, law, public administration, history, sociology, or other fields whose work is changing the terms of academic and public debate. Research interests might include: the politics of civil service and personnel systems; federalism and the implementation of large public programs; intergovernmental relations; regulation, enforcement, and capture; administrative procedure and policy analysis; or state capacity more broadly.Across all these searches, we seek candidates who can work and learn across disciplines and take seriously the need to improve government effectiveness. We welcome candidates who have worked within public-sector and policymaking institutions and alongside government reformers from across the political spectrum. We are also interested in candidates who wish to investigate the challenges and opportunities of governing and deploying artificial intelligence.About the School of Government and PolicyAnchored at the Hopkins Bloomberg Center in the heart of Washington, D.C., the School of Government and Policy will be a hub of discovery, collaboration, and impact. At a time of political, social, and technological upheaval, this new school will support and inform scholarly and practical efforts to build a more effective government and solve complex policy challenges. The school will scrutinize institutional reforms that have the potential to improve government operations, examine the potential for advancing technologies to transform government workforces and operations, develop novel approaches to multidisciplinary education and experiential learning, and foster vital dialogue and engagement across a wide range of worldviews, backgrounds, and epistemologies.Similar to JHU\u2019s other academic divisions, the School of Government and Policy will be grounded in a commitment to both world-class research and exceptional education. It will prepare the next generation of policy and public sector leaders to advance evidence-based solutions to society\u2019s greatest challenges through innovative approaches that: 1) embed science, data, and technology in curricula; 2) give students the tools required to think strategically and creatively about government and policy innovations; and 3) emphasize the critical need for cross-functional skills and capabilities at all levels of government and in bridging public, non-profit, and industry sectors.We are building a community of scholars, experts, and leaders from a wide range of disciplines who embrace intellectual pluralism\u2014with the intention not merely of representing different perspectives and ways of understanding, but of putting these differences to good use. We welcome applications from scholars who challenge conventional thinking through rigorous inquiry.Over the course of its founding years, the school will grow to encompass 35 full-time faculty members with expertise that spans both theoretical and applied approaches to public policy and government. During this founding period, additional hires will be made with other units across the University, yielding an even larger and more integrated tenured and tenure-track faculty.Assistant Professor:QualificationsApplicants must hold a Ph.D. in an appropriate field or J.D. by the time their appointment begins. Candidates must have demonstrated an ability to conduct outstanding independent research and show promise for excellent teaching, mentoring, and public engagement.Application InstructionsInterested applicants should submit a cover letter, CV, two writing samples, and three letters of recommendation. Applications will be considered on a rolling basis and should be received by October 25, 2026 for full consideration. Interested candidates should submit their applications via Interfolio.Dependent upon discipline, rank, and other factors listed below, the overall expected salary range for this position is $100,000 to $200,000.Associate / Full Professor:QualificationsApplicants must hold a Ph.D. in an appropriate field or J.D. by the time their appointment begins. Candidates must have a demonstrated ability to conduct outstanding independent research and a strong record of excellence in teaching, mentoring, and public engagement.Application InstructionsInterested applicants should submit a cover letter and CV. Applications will be considered on a rolling basis and should be received by October 25, 2026 for full consideration. Interested candidates should submit their applications via Interfolio.Dependent upon discipline, rank, and other factors listed below, the overall expected salary range for these positions is $175,000 to $425,000.",
@@ -19817,7 +19821,9 @@
       },
       "status": "active",
       "hash": "f047575e706451ca0ed912cf3d11daba",
-      "scraped_date": "2026-09-28T20:19:40.713143"
+      "scraped_date": "2026-09-28T20:19:40.713143",
+      "state_parsed": "WA",
+      "state_source": "classifier"
     },
     {
       "id": "32213",
@@ -20371,7 +20377,7 @@
       "workload": "Full time",
       "vacancies": "1",
       "location": "Georgetown, Washington, D.C., United States",
-      "state": "WA",
+      "state": "DC",
       "country": "United States",
       "city": "Georgetown",
       "start_date": "August 2027",
@@ -20411,7 +20417,9 @@
       },
       "status": "active",
       "hash": "df2782c019d0d66a88af774011e8ab29",
-      "scraped_date": "2026-09-28T20:19:55.258690"
+      "scraped_date": "2026-09-28T20:19:55.258690",
+      "state_parsed": "WA",
+      "state_source": "classifier"
     },
     {
       "id": "32209",
@@ -22583,7 +22591,7 @@
       "workload": "Full time",
       "vacancies": "1",
       "location": "Washington, District of Coumbia, United States",
-      "state": "WA",
+      "state": "DC",
       "country": "United States",
       "city": "Washington",
       "start_date": "September, 2027",
@@ -22625,7 +22633,9 @@
       },
       "status": "active",
       "hash": "93c89a4b9cb44ca5abe30785d226d695",
-      "scraped_date": "2026-10-05T21:19:06.612367"
+      "scraped_date": "2026-10-05T21:19:06.612367",
+      "state_parsed": "WA",
+      "state_source": "classifier"
     },
     {
       "id": "32341",
@@ -24523,7 +24533,7 @@
       "workload": "Full time",
       "vacancies": "1",
       "location": "Georgetown DC, Washington, D.C., United States",
-      "state": "WA",
+      "state": "DC",
       "country": "United States",
       "city": "Georgetown DC",
       "start_date": "August 2027",
@@ -24562,7 +24572,9 @@
       },
       "status": "active",
       "hash": "ca936d70b26ac2f9c68a65575d7fa7eb",
-      "scraped_date": "2026-10-12T21:55:49.813149"
+      "scraped_date": "2026-10-12T21:55:49.813149",
+      "state_parsed": "WA",
+      "state_source": "classifier"
     },
     {
       "id": "32513",
@@ -27541,15 +27553,22 @@
       "scheduled_expiry_date": "April 27, 2027, 4:53pm CST",
       "last_updated": "October 29, 2026, 7:19pm UTC",
       "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
-      "institution_type": "Other",
+      "institution_type": "Research University",
       "classification": {
-        "main_aos": [],
+        "main_aos": [
+          "Open"
+        ],
         "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:25:37.847875"
+        "position_type": "Tenure-Track",
+        "institution_type": "Research University",
+        "state_us": "AL",
+        "reasoning": "Not a philosophy position: a tenure-track assistant professorship in forensic science in UAB's Criminal Justice department that requires a PhD in the physical sciences (chemistry preferred). It draws on no philosophical research area, so main AOS is Open. UAB is a research university in Birmingham, AL.",
+        "category_position_type": "Tenure-Track",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T16:09:10"
       },
       "status": "active",
       "hash": "146c17f5cc1fc1826576caa0d4fcb5c0",
@@ -32052,7 +32071,7 @@
       "vacancies": "1",
       "org_reference_number": "30376",
       "location": "Morgantown, West Virginia, United States",
-      "state": "VA",
+      "state": "WV",
       "country": "United States",
       "city": "Morgantown",
       "start_date": "August 2027",
@@ -32089,7 +32108,9 @@
       },
       "status": "active",
       "hash": "49ee82c850f496dab7d97af0e674d845",
-      "scraped_date": "2026-12-08T03:16:17.928093"
+      "scraped_date": "2026-12-08T03:16:17.928093",
+      "state_parsed": "VA",
+      "state_source": "classifier"
     },
     {
       "id": "33165",
@@ -33757,7 +33778,7 @@
         "NE": 1,
         "TX": 2,
         "CA": 1,
-        "KS": 1,
+        "MO": 1,
         "NY": 2,
         "OH": 1,
         "AL": 1
@@ -34167,7 +34188,7 @@
       "state_counts": {
         "MN": 1,
         "NJ": 1,
-        "WA": 1,
+        "DC": 1,
         "NE": 1
       },
       "country_counts": {
@@ -34175,9 +34196,7 @@
         "Denmark": 1,
         "Norway": 1
       },
-      "west_coast_city_counts": {
-        "Washington": 1
-      }
+      "west_coast_city_counts": {}
     },
     {
       "date": "2026-05-18",
@@ -35625,7 +35644,7 @@
         "TX": 3,
         "NY": 1,
         "OK": 1,
-        "WA": 2,
+        "DC": 2,
         "ND": 1,
         "NJ": 1,
         "VA": 1,
@@ -35643,8 +35662,6 @@
         "Berkeley": 1,
         "San Jose": 1,
         "Pasadena": 1,
-        "Washington": 1,
-        "Georgetown": 1,
         "Orange": 1
       }
     },
@@ -35756,7 +35773,7 @@
         "MD": 2,
         "PA": 2,
         "NY": 3,
-        "WA": 1,
+        "DC": 1,
         "IN": 1,
         "OH": 2,
         "IL": 1,
@@ -35774,9 +35791,7 @@
         "China": 1,
         "Belgium": 1
       },
-      "west_coast_city_counts": {
-        "Washington": 1
-      }
+      "west_coast_city_counts": {}
     },
     {
       "date": "2026-10-05",
@@ -35881,7 +35896,8 @@
         "MS": 1,
         "GA": 1,
         "VT": 1,
-        "WA": 2
+        "DC": 1,
+        "WA": 1
       },
       "country_counts": {
         "United States": 26,
@@ -35894,7 +35910,6 @@
         "San Luis Obispo": 1,
         "Los Angeles": 1,
         "Pasadena": 2,
-        "Georgetown DC": 1,
         "Seattle": 1
       }
     },
@@ -36116,7 +36131,7 @@
         "History of Philosophy": 3,
         "Non-Western & Cross-Cultural Philosophy": 2,
         "Social & Political Philosophy": 2,
-        "Open": 3,
+        "Open": 4,
         "Science, Logic, & Mathematics": 10,
         "Ethics": 7,
         "Value Theory / Aesthetics": 1,
@@ -36169,7 +36184,7 @@
         "Open": {
           "Postdoc / Fellowship": 1,
           "Visiting / Adjunct / Lecturer (Fixed-Term)": 1,
-          "Tenure-Track": 1
+          "Tenure-Track": 2
         },
         "Science, Logic, & Mathematics": {
           "Postdoc / Fellowship": 3,
@@ -36199,8 +36214,8 @@
         "Senior faculty / Tenured, continuing or permanent": 2
       },
       "institution_type_counts": {
-        "Research University": 15,
-        "Other": 2,
+        "Research University": 16,
+        "Other": 1,
         "Teaching College": 5
       },
       "state_counts": {

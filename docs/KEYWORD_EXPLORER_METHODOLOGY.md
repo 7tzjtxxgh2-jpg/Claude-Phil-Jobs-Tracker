@@ -3,7 +3,7 @@
 **Last updated:** 2026-12-08
 **Corpus size at this writing:** 596 jobs
 **Vocabulary size eligible for synonym lookup:** 4133 terms
-**Synonym groups in current map:** 0
+**Synonym groups in current map:** 150
 
 ---
 
@@ -39,7 +39,7 @@ than framing.
 5. **Identify corpus-frequent terms** (in >80% of descriptions) for
    the bubble-display stopword list. These remain searchable but are
    filtered from the bubble chart to avoid noise.
-6. **Generate synonym map** via claude-sonnet-4-5 (see Synonym Expansion).
+6. **Generate synonym map** via claude-sonnet-5-5 (see Synonym Expansion).
 7. **Embed** the per-job term index, synonym map, and stopword list
    into the dashboard HTML.
 8. **Search runs client-side** in the browser: stems the query,
@@ -120,7 +120,7 @@ in lockstep.
 ### 4. Synonym Expansion (Claude)
 
 Each Monday, the top 150 most frequent corpus terms are sent to
-`claude-sonnet-4-5` (temperature=0) in batches of 25.
+`claude-sonnet-5-5` (effort low, run through Claude Code) in batches of 25.
 The prompt explicitly asks for FIELD-DEFINING terms only — alternative
 names the academic discipline uses for the same subfield — and not
 broadly related or co-occurring concepts:
@@ -245,7 +245,7 @@ season.
 3. **Verify a search result**: search for any term in the live
    dashboard, then check whether the listed match-count is plausible
    given the corpus size and the topic.
-4. **Re-run locally**: clone the repo, set `ANTHROPIC_API_KEY`, run
+4. **Re-run locally**: clone the repo, log in to Claude Code (`claude`), run
    `python scraper.py`. Everything is reproducible.
 5. **Inspect the code**: relevant methods in `scraper.py` are
    `_strip_eeo_boilerplate`, `_extract_description_terms`,

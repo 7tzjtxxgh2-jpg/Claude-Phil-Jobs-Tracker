@@ -1,1 +1,388 @@
-{}
+{
+  "ability": [],
+  "access": [],
+  "across": [],
+  "active": [],
+  "activities": [],
+  "addition": [],
+  "additional": [],
+  "advance": [
+    "advancing",
+    "advancement"
+  ],
+  "annual": [],
+  "applied": [
+    "application",
+    "applications",
+    "practical"
+  ],
+  "appropriate": [],
+  "arts": [
+    "art",
+    "humanities",
+    "liberal arts",
+    "aesthetics"
+  ],
+  "assistant": [],
+  "associate": [],
+  "background": [],
+  "backgrounds": [],
+  "between": [],
+  "campus": [],
+  "center": [],
+  "chair": [
+    "chairs"
+  ],
+  "closely": [],
+  "collaboration": [
+    "collaborative",
+    "collaborate",
+    "collaborations"
+  ],
+  "colleges": [
+    "college"
+  ],
+  "commitment": [],
+  "committed": [],
+  "competence": [
+    "competency",
+    "competencies"
+  ],
+  "consideration": [],
+  "considered": [],
+  "continue": [],
+  "contribute": [],
+  "core": [],
+  "critical": [
+    "critique",
+    "critical theory"
+  ],
+  "current": [],
+  "curriculum": [
+    "curricula",
+    "curricular"
+  ],
+  "date": [],
+  "dedicated": [],
+  "demonstrate": [],
+  "demonstrated": [],
+  "departmental": [],
+  "develop": [],
+  "development": [
+    "developmental",
+    "developmental psychology",
+    "human development",
+    "moral development"
+  ],
+  "discipline": [
+    "disciplines",
+    "disciplinary"
+  ],
+  "disciplines": [
+    "discipline",
+    "disciplinary"
+  ],
+  "diverse": [
+    "diversity",
+    "pluralism",
+    "multicultural"
+  ],
+  "education": [
+    "educational",
+    "philosophy of education",
+    "pedagogy",
+    "pedagogical"
+  ],
+  "educational": [
+    "education"
+  ],
+  "eligible": [],
+  "employees": [
+    "employee",
+    "employment"
+  ],
+  "engage": [],
+  "engagement": [],
+  "environment": [
+    "environmental",
+    "environmental philosophy",
+    "ecology",
+    "environmental ethics"
+  ],
+  "especially": [],
+  "ethical": [
+    "ethics",
+    "moral philosophy",
+    "morality",
+    "normative ethics"
+  ],
+  "ethics": [
+    "ethical",
+    "moral philosophy",
+    "morality",
+    "moral theory",
+    "normative ethics"
+  ],
+  "evidence": [
+    "evidential",
+    "epistemology of evidence",
+    "evidentialism"
+  ],
+  "excellence": [],
+  "expected": [],
+  "experiences": [
+    "experience",
+    "experiential"
+  ],
+  "expertise": [],
+  "fellows": [
+    "fellow",
+    "fellowship"
+  ],
+  "filled": [],
+  "first": [],
+  "focus": [
+    "focuses",
+    "focused",
+    "focusing"
+  ],
+  "four": [],
+  "funding": [
+    "funded",
+    "fund"
+  ],
+  "general": [],
+  "global": [
+    "globalization",
+    "international",
+    "world"
+  ],
+  "health": [
+    "healthcare",
+    "medical",
+    "bioethics",
+    "philosophy of medicine",
+    "public health"
+  ],
+  "high": [],
+  "higher": [
+    "higher education"
+  ],
+  "history": [
+    "historical",
+    "historiography",
+    "history of philosophy",
+    "historian"
+  ],
+  "https": [],
+  "human": [
+    "humans"
+  ],
+  "humanities": [
+    "humanistic",
+    "the humanities",
+    "liberal arts",
+    "humanistic studies"
+  ],
+  "includes": [],
+  "innovative": [
+    "innovation",
+    "innovate"
+  ],
+  "institute": [
+    "institutes",
+    "institution",
+    "institutional"
+  ],
+  "institutions": [
+    "institution",
+    "institutional",
+    "institute"
+  ],
+  "intellectual": [
+    "intellectual history",
+    "history of ideas"
+  ],
+  "interdisciplinary": [
+    "interdisciplinarity",
+    "multidisciplinary",
+    "cross-disciplinary",
+    "transdisciplinary"
+  ],
+  "interest": [],
+  "interested": [],
+  "interests": [],
+  "introductory": [
+    "intro",
+    "introduction"
+  ],
+  "july": [],
+  "knowledge": [],
+  "leadership": [
+    "leader",
+    "leaders"
+  ],
+  "learning": [
+    "machine learning",
+    "education",
+    "philosophy of education",
+    "pedagogy"
+  ],
+  "least": [],
+  "letters": [],
+  "liberal": [
+    "liberalism",
+    "liberal arts",
+    "political liberalism"
+  ],
+  "life": [
+    "lives",
+    "living",
+    "biological life",
+    "philosophy of biology"
+  ],
+  "limited": [],
+  "located": [],
+  "major": [],
+  "member": [
+    "members",
+    "membership"
+  ],
+  "members": [],
+  "mentoring": [
+    "mentorship",
+    "mentor",
+    "mentors"
+  ],
+  "mission": [],
+  "month": [],
+  "needs": [],
+  "online": [],
+  "open": [],
+  "opportunities": [],
+  "participate": [],
+  "person": [
+    "persons",
+    "personhood"
+  ],
+  "philosophical": [
+    "philosophy",
+    "philosophic",
+    "philosophically",
+    "philosophers"
+  ],
+  "policy": [
+    "policies"
+  ],
+  "political": [
+    "politics",
+    "political philosophy",
+    "political theory",
+    "political science"
+  ],
+  "postdoctoral": [
+    "postdoc",
+    "post-doctoral",
+    "postdoctoral fellow",
+    "postdoctoral fellowship",
+    "post-doc"
+  ],
+  "potential": [],
+  "prior": [],
+  "process": [],
+  "professional": [
+    "profession",
+    "professions",
+    "professional ethics"
+  ],
+  "projects": [
+    "project"
+  ],
+  "protected": [],
+  "public": [
+    "publics"
+  ],
+  "receive": [],
+  "received": [],
+  "recommendation": [],
+  "record": [],
+  "relevant": [],
+  "research": [
+    "researcher",
+    "researchers",
+    "scholarship",
+    "scholarly",
+    "inquiry"
+  ],
+  "role": [
+    "roles"
+  ],
+  "scholars": [
+    "scholar",
+    "scholarship",
+    "researcher"
+  ],
+  "science": [
+    "scientific",
+    "sciences",
+    "natural science"
+  ],
+  "sciences": [
+    "science",
+    "scientific",
+    "natural sciences"
+  ],
+  "seeks": [],
+  "semester": [],
+  "serve": [],
+  "skills": [
+    "skill"
+  ],
+  "social": [
+    "society",
+    "societal",
+    "sociality"
+  ],
+  "society": [
+    "societies",
+    "societal"
+  ],
+  "specialization": [
+    "specialty",
+    "area of specialization",
+    "aos",
+    "specialisation"
+  ],
+  "staff": [],
+  "state": [],
+  "strong": [],
+  "studies": [],
+  "study": [
+    "studies"
+  ],
+  "submitted": [],
+  "success": [],
+  "technology": [
+    "technologies",
+    "technological",
+    "philosophy of technology",
+    "technology studies",
+    "science and technology studies",
+    "sts"
+  ],
+  "term": [],
+  "three": [],
+  "training": [],
+  "vibrant": [],
+  "visit": [
+    "visiting"
+  ],
+  "vitae": [],
+  "wide": [],
+  "world": [
+    "worlds",
+    "global",
+    "world philosophy",
+    "comparative philosophy"
+  ]
+}
