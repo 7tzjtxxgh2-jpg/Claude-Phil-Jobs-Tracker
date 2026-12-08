@@ -43,13 +43,32 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 anthropic
+          pip install requests beautifulsoup4
 
-      - name: Run scraper
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.CLAUDE }}
+      # Classification runs through Claude Code on the Claude subscription
+      # (CLAUDE_CODE_OAUTH_TOKEN, from `claude setup-token`), not the API.
+      # Version pinned so a CLI update can't change behaviour underneath us.
+      - name: Install Claude Code
         run: |
-          python scraper.py
+          curl -fsSL https://claude.ai/install.sh | bash -s 2.1.280
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+
+      - name: Scrape PhilJobs (new jobs saved as pending)
+        run: python scraper.py --phase scrape
+
+      # Usage-limit stops exit 0 (unfinished jobs stay pending for next
+      # week). Auth problems or >10% failures exit non-zero; the data and
+      # dashboard are still built and committed, then the run is marked
+      # failed below so the failure Issue gets opened.
+      - name: Classify pending jobs (Opus, medium effort)
+        id: classify
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: python classify.py --limit 60
+
+      - name: Build trends, dashboards, report and CSV
+        run: python scraper.py --phase build
 
       - name: Commit and push updated data + dashboard
         run: |
@@ -61,6 +80,12 @@ jobs:
           # may have won a race); retry once in case a push lands mid-rebase.
           git pull --rebase origin main
           git push || (git pull --rebase origin main && git push)
+
+      - name: Fail the run if classification failed
+        if: steps.classify.outcome == 'failure'
+        run: |
+          echo "::error::Classification failed — see the 'Classify pending jobs' step. Jobs remain pending."
+          exit 1
 
       - name: Notify on failure
         if: failure()

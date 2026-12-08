@@ -2,7 +2,7 @@
 """
 Classifier regression test for the PhilJobs tracker.
 
-Runs the live classifier (whatever model CLAUDE_MODEL points to) on a small,
+Runs the live classifier (classify.py: Opus via Claude Code) on a small,
 hand-picked set of unambiguous postings stored in tests/regression_gold.json
 and compares the output against expected labels. Exits non-zero if any case
 fails.
@@ -14,14 +14,14 @@ Why this exists:
   This catches breakage BEFORE a prompt change merges.
 
 Why this isn't always run:
-- Each run makes len(cases) Claude API calls. Currently 8 cases ≈ a few
-  cents per run on Sonnet. Cheap, but not free, so wire it to a workflow
-  triggered on prompt-touching PRs rather than every push.
+- Each run makes len(cases) Claude Code calls, which count against the
+  Claude subscription's usage limits (no API billing), so it is wired to a
+  workflow triggered on prompt-touching PRs rather than every push.
 
 Usage:
-  ANTHROPIC_API_KEY=sk-ant-... python tests/test_classifier.py
-  ANTHROPIC_API_KEY=sk-ant-... python tests/test_classifier.py --case pure_ai_ethics
-  ANTHROPIC_API_KEY=sk-ant-... python tests/test_classifier.py --verbose
+  python tests/test_classifier.py            # needs a Claude Code login, or
+  python tests/test_classifier.py --case pure_ai_ethics   # CLAUDE_CODE_OAUTH_TOKEN in CI
+  python tests/test_classifier.py --verbose
 
 Exits 0 if all pass, 1 if any fail. Test output is a colored diff per failure.
 """
@@ -35,7 +35,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from scraper import PhilJobsScraper, CLAUDE_MODEL, TAXONOMY_VERSION  # noqa: E402
+from scraper import PhilJobsScraper, TAXONOMY_VERSION  # noqa: E402
+from classify import CLASSIFIER_MODEL, CLASSIFIER_EFFORT  # noqa: E402
 
 GOLD_FILE = Path(__file__).parent / "regression_gold.json"
 
@@ -97,9 +98,6 @@ def main():
     p.add_argument("--verbose", "-v", action="store_true", help="Print classifier output for every case")
     args = p.parse_args()
 
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print(_red("ERROR: ANTHROPIC_API_KEY not set — regression tests need API access."))
-        sys.exit(2)
 
     if not GOLD_FILE.exists():
         print(_red(f"ERROR: {GOLD_FILE} not found."))
@@ -115,7 +113,7 @@ def main():
             sys.exit(2)
 
     print(_bold(f"Running {len(cases)} regression cases"))
-    print(f"  model = {CLAUDE_MODEL}")
+    print(f"  model = {CLASSIFIER_MODEL} (effort {CLASSIFIER_EFFORT})")
     print(f"  taxonomy_version = {TAXONOMY_VERSION}")
     print()
 

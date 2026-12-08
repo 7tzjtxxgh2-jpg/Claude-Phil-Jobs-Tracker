@@ -2,8 +2,14 @@
 """
 PhilJobs Comprehensive Market Analytics Dashboard
 Tracks new job postings, job types, locations, and institution types.
-Uses the Claude API (model defined by CLAUDE_MODEL — currently Sonnet 4.5)
-for intelligent AOS classification.
+AOS / position-type classification is done by classify.py (Claude Opus via
+Claude Code, on the Claude subscription — no API billing).
+
+Phases (see main()):
+    python scraper.py                 # scrape → classify → build (local use)
+    python scraper.py --phase scrape  # scrape + save new jobs as pending
+    python classify.py                # classify pending jobs
+    python scraper.py --phase build   # trends, dashboards, report, CSV
 """
 
 import os
@@ -243,12 +249,14 @@ DETAIL_AOS = {
 }
 
 # Bump this whenever anything that affects classification changes:
-# DETAIL_AOS, the CLASSIFICATION_PROMPT, or the CLAUDE_MODEL used. The
-# scraper detects a version mismatch and forces re-classification of all
-# stored jobs. Prior classifications get preserved on each job under
-# `classification_v1` (or `classification_v<N>`) so we can audit how labels
-# shifted between revisions.
-TAXONOMY_VERSION = "2026-07-20-sonnet-v5"  # v5: Rule 2a (AOC-only ≠ AOS preference)
+# DETAIL_AOS, the prompt in classify.py, or the classifier model/effort.
+# Every classification is stamped with the version it was made under;
+# classify.py treats any job whose stamp differs as pending and
+# re-classifies it, archiving the old label to
+# data/classification_history.json so label shifts stay auditable.
+# v6: Opus (medium effort) via Claude Code; judgment-based prompt;
+#     the model decides position type, PhilJobs's category is evidence.
+TAXONOMY_VERSION = "2026-12-08-opus-v6"
 
 # Single source of truth for the Claude model used across all API calls
 # (classification, state resolution, synonym map). Changing this should
@@ -330,13 +338,18 @@ def position_type_from_category(job_category):
 
 
 def effective_position_type(job):
-    """Single source of truth for a job's position type: PhilJobs's own
-    category where decisive, otherwise the Claude classification."""
+    """Single source of truth for a job's position type.
+
+    Jobs classified by the Opus classifier (classify.py) use the model's
+    judgment, which already weighs PhilJobs's category as evidence. Older
+    classifications fall back to the deterministic category mapping."""
+    cls = job.get('classification') or {}
+    raw = cls.get('position_type')
+    if cls.get('_classifier') == 'claude-code' and raw in POSITION_TYPES:
+        return raw
     pt = position_type_from_category(job.get('job_category'))
     if pt:
         return pt
-    cls = job.get('classification') or {}
-    raw = cls.get('position_type')
     return raw if raw in POSITION_TYPES else 'Other'
 
 
@@ -700,14 +713,14 @@ class PhilJobsScraper:
             if raw_fields:
                 job['raw_fields'] = raw_fields
 
-            # Position type is now set exclusively by classify_job_with_claude
+            # Position type is now set exclusively by classify.py
             # under classification.position_type. The previous heuristic write
             # to a top-level job['job_type'] field was removed — it was a
             # leftover from before Claude classification existed and created a
             # dual source of truth.
 
-            job['institution_type'] = 'Other'  # refined by Claude
-            job['classification'] = None        # filled by classify_job_with_claude()
+            job['institution_type'] = 'Other'  # refined by classify.py
+            job['classification'] = None        # pending until classify.py runs
 
             if "(EXPIRED)" in job.get('title', ''):
                 job['status'] = 'expired'
@@ -818,34 +831,26 @@ class PhilJobsScraper:
         return moved
 
     def migrate_to_current_taxonomy(self, historical_data) -> int:
-        """If the stored taxonomy_version differs from the current TAXONOMY_VERSION,
-        clear classifications on all jobs so they get re-classified under the new
-        subcategory structure. Prior labels are archived to
-        data/classification_history.json (keyed by job id), so we can audit how
-        labels shifted between revisions without bloating the main data file.
+        """Record the current TAXONOMY_VERSION and report how many jobs carry
+        an older classification.
 
-        Idempotent: safe to call on every scrape. No-op when versions match.
+        Old labels are no longer cleared up front (that blanked the dashboard
+        until every job was re-done). classify.py treats any job whose
+        `_taxonomy_version` stamp differs as pending, re-classifies it, and
+        archives the old label to data/classification_history.json at that
+        point. Idempotent; returns the number of stale jobs.
         """
         stored = historical_data.get('taxonomy_version')
-        if stored == TAXONOMY_VERSION:
-            return 0
-
-        print(f"  Taxonomy version change detected: '{stored}' → '{TAXONOMY_VERSION}'")
-        history = self._load_classification_history()
-        cleared = 0
-        for job in historical_data.get('jobs', []):
-            cls = job.get('classification')
-            if not cls:
-                continue
-            self._archive_classification(history, job.get('id'), cls, stored)
-            job['classification'] = None  # forces re-classification on next pass
-            cleared += 1
-
-        self._save_classification_history(history)
-        historical_data['taxonomy_version'] = TAXONOMY_VERSION
-        self._save_all_jobs(historical_data)
-        print(f"  Cleared classification on {cleared} jobs; prior labels archived to classification_history.json")
-        return cleared
+        stale = sum(
+            1 for job in historical_data.get('jobs', [])
+            if (job.get('classification') or {}).get('_taxonomy_version') != TAXONOMY_VERSION
+        )
+        if stored != TAXONOMY_VERSION:
+            print(f"  Taxonomy version change: '{stored}' → '{TAXONOMY_VERSION}' "
+                  f"({stale} jobs will be re-classified by classify.py)")
+            historical_data['taxonomy_version'] = TAXONOMY_VERSION
+            self._save_all_jobs(historical_data)
+        return stale
 
     def backfill_city_field(self, historical_data) -> int:
         """Re-parse city from location for jobs that have a location string but no city.
@@ -925,128 +930,18 @@ class PhilJobsScraper:
         }
 
     def classify_job_with_claude(self, job) -> dict:
-        """Classify a single job using the configured Claude model. Returns
-        classification dict tagged with `_model` and `_classified_at` for audit."""
-        api_key = os.environ.get('ANTHROPIC_API_KEY')
-        if not api_key:
-            return self._classification_fallback()
+        """Classify a single job with the Opus classifier (classify.py, via
+        Claude Code on the Claude subscription). Kept for tests and ad-hoc
+        use; the pipeline classifies in batches through classify.run()."""
+        import classify
+        return classify.classify_one(job) or self._classification_fallback()
 
-        try:
-            import anthropic
-            client = anthropic.Anthropic(api_key=api_key)
-        except ImportError:
-            print("  Warning: anthropic package not installed — skipping classification")
-            return self._classification_fallback()
-
-        prompt_text = CLASSIFICATION_PROMPT.format(
-            institution=job.get('institution', ''),
-            title=job.get('title', ''),
-            job_category=job.get('job_category', ''),
-            aos_text=job.get('aos', ''),
-            aoc_text=job.get('aoc', ''),
-            location=job.get('location', ''),
-            description=self._strip_eeo_boilerplate(job.get('description', '') or '')
-        )
-
-        for attempt in range(3):
-            try:
-                response = client.messages.create(
-                    model=CLAUDE_MODEL,
-                    max_tokens=1000,
-                    temperature=0,
-                    messages=[{"role": "user", "content": prompt_text}]
-                )
-                text = response.content[0].text
-                # Strip markdown code fences if present
-                text = re.sub(r'^```(?:json)?\s*\n?', '', text.strip())
-                text = re.sub(r'\n?```\s*$', '', text.strip())
-                result = json.loads(text)
-
-                # Validate and clean main_aos
-                valid_main = [m for m in result.get('main_aos', []) if m in MAIN_AOS_CATEGORIES]
-                if not valid_main:
-                    valid_main = ['Open']
-                result['main_aos'] = valid_main
-
-                # Ensure detail_aos is a dict
-                if not isinstance(result.get('detail_aos'), dict):
-                    result['detail_aos'] = {m: [] for m in valid_main}
-
-                # Validate detail values; drop keys whose main category was
-                # itself dropped from main_aos so a subcategory can never be
-                # counted while its parent line reads 0
-                result['detail_aos'] = {
-                    main: [d for d in (details or []) if d in DETAIL_AOS.get(main, [])]
-                    for main, details in result['detail_aos'].items()
-                    if main in valid_main
-                }
-
-                # Validate position_type
-                raw_pt = result.get('position_type')
-                result['position_type'] = raw_pt if raw_pt in POSITION_TYPES else 'Other'
-
-                # Validate state_us
-                raw_state = (result.get('state_us') or '').strip().upper()
-                if len(raw_state) == 2 and raw_state.isalpha():
-                    result['state_us'] = raw_state
-                else:
-                    result['state_us'] = 'INTERNATIONAL'
-
-                # Audit metadata
-                result['_model'] = CLAUDE_MODEL
-                result['_classified_at'] = datetime.now().isoformat()
-
-                time.sleep(0.5)
-                return result
-
-            except Exception as e:
-                print(f"  Classification attempt {attempt + 1} failed: {e}")
-                if attempt < 2:
-                    time.sleep(1)
-
-        return self._classification_fallback()
-
-    def reclassify_all_jobs(self, historical_data) -> int:
-        """Classify all jobs that don't have a classification yet. Saves checkpoints."""
-        jobs = historical_data.get('jobs', [])
-
-        unclassified = [
-            j for j in jobs
-            if not j.get('classification')
-            or j['classification'].get('reasoning') == 'classification_failed'
-        ]
-        total = len(unclassified)
-
-        if total == 0:
-            print("All jobs already classified.")
-            return 0
-
-        print(f"Classifying {total} jobs with Claude API...")
-        classified_count = 0
-
-        for i, job in enumerate(unclassified, 1):
-            label = f"{job.get('institution', '?')} — {job.get('title', '?')[:50]}"
-            print(f"  [{i}/{total}] {label}")
-            classification = self.classify_job_with_claude(job)
-            job['classification'] = classification
-            job['institution_type'] = classification.get('institution_type', 'Other')
-            # Populate state from Claude if scraper couldn't parse it
-            if not job.get('state'):
-                state_us = classification.get('state_us', '')
-                if state_us and state_us != 'INTERNATIONAL':
-                    job['state'] = state_us
-            classified_count += 1
-
-            # Checkpoint save every 10 jobs
-            if classified_count % 10 == 0:
-                self._save_all_jobs(historical_data)
-                print(f"  Checkpoint saved ({classified_count}/{total})")
-
-        # Final save
-        self._save_all_jobs(historical_data)
-
-        print(f"✓ Classified {classified_count} jobs")
-        return classified_count
+    def reclassify_all_jobs(self, historical_data, limit=0) -> int:
+        """Classify every pending job (unclassified, failed, or made under an
+        older taxonomy version) via classify.py. limit=0 means no cap."""
+        import classify
+        status = classify.run(historical_data, limit=limit, scraper=self)
+        return status['classified']
 
     def resolve_missing_states(self, historical_data) -> int:
         """Use Claude to resolve the US state for jobs where state is missing."""
@@ -6463,9 +6358,8 @@ class PhilJobsScraper:
         print(f"✓ CSV exports: {jobs_file}, {self.data_dir}/trends_weekly.csv")
 
 
-def main():
-    scraper = PhilJobsScraper()
-
+def run_scrape_phase(scraper):
+    """Scrape PhilJobs and save new jobs (unclassified, i.e. pending)."""
     print("Starting PhilJobs comprehensive market analytics...")
     print("=" * 70)
 
@@ -6481,63 +6375,43 @@ def main():
     # to re-run; finds nothing to migrate once the move is complete.
     scraper.backfill_classification_history(historical_data)
 
-    # 2b. Detect taxonomy revisions and flag all jobs for re-classification
+    # 2b. Record the taxonomy version; stale jobs are re-done by classify.py
     print("Checking taxonomy version...")
     scraper.migrate_to_current_taxonomy(historical_data)
 
-    # 3. Identify new jobs + save initial record
+    # 3. Identify new jobs + save initial record (classification pending)
     print("Analyzing new jobs and saving...")
     new_jobs, snapshot = scraper.save_data(jobs, historical_data)
     print(f"Identified {len(new_jobs)} NEW jobs this week")
+    return historical_data
 
-    # 4. Classify new jobs with Claude API
-    if new_jobs:
-        print(f"\nClassifying {len(new_jobs)} new jobs with Claude API...")
-        for job in new_jobs:
-            if not job.get('classification'):
-                classification = scraper.classify_job_with_claude(job)
-                job['classification'] = classification
-                job['institution_type'] = classification.get('institution_type', 'Other')
-                if not job.get('state'):
-                    state_us = classification.get('state_us', '')
-                    if state_us and state_us != 'INTERNATIONAL':
-                        job['state'] = state_us
 
-    # 5. Migrate/reclassify any existing jobs without classification, with old labels, or that previously failed
-    unclassified = [j for j in historical_data['jobs']
-                    if not j.get('classification')
-                    or j['classification'].get('reasoning') == 'classification_failed']
-    needs_migration = [j for j in historical_data['jobs']
-                       if j.get('classification') and not j['classification'].get('position_type')
-                       and j['classification'].get('reasoning') != 'classification_failed']
-    if unclassified or needs_migration:
-        print(f"\nMigrating/reclassifying jobs (unclassified: {len(unclassified)}, needs label migration: {len(needs_migration)})...")
-        scraper.reclassify_all_jobs(historical_data)
-    elif new_jobs:
-        # Persist the newly classified jobs
-        scraper._save_all_jobs(historical_data)
+def run_build_phase(scraper, historical_data=None):
+    """Rebuild trends, dashboards, docs, report and CSV from stored data."""
+    if historical_data is None:
+        historical_data = scraper.load_historical_data()
 
-    # 6. Resolve missing states via Claude
-    scraper.resolve_missing_states(historical_data)
+    snapshots = historical_data.get('weekly_snapshots') or []
+    snapshot = snapshots[-1] if snapshots else {
+        'date': datetime.now().strftime("%Y-%m-%d"), 'total_jobs': 0,
+        'new_jobs': 0, 'new_job_ids': []}
+    new_ids = set(snapshot.get('new_job_ids') or [])
+    new_jobs = [j for j in historical_data['jobs'] if j.get('id') in new_ids]
 
-    # 7. Rebuild weekly trends UNCONDITIONALLY, now that every job carries
-    # its final classification and state for this run. (Previously this
-    # only ran when a reclassification or state fix happened, so ordinary
-    # weeks stored trend entries computed from still-unclassified jobs.)
+    # Rebuild weekly trends UNCONDITIONALLY from each job's current
+    # classification and state.
     print("Rebuilding weekly trends from classified data...")
     scraper.rebuild_weekly_trends(historical_data)
 
-    # 8. Generate dashboards
     print("\nGenerating US dashboard...")
     scraper.generate_trend_dashboard(historical_data)
     print("Generating international dashboard...")
     scraper.generate_intl_dashboard(historical_data)
 
-    # 8b. Write audit docs for the Keyword Explorer (synonym list + methodology)
+    # Audit docs for the Keyword Explorer (synonym list + methodology)
     print("\nWriting keyword explorer audit documents...")
     scraper.write_keyword_docs(historical_data)
 
-    # 9. Generate report + CSV
     print("\nGenerating report...")
     latest_trend = historical_data['weekly_trends'][-1] if historical_data.get('weekly_trends') else {}
     scraper.generate_report(new_jobs, snapshot, latest_trend, historical_data)
@@ -6549,9 +6423,30 @@ def main():
     print(f"  - all_jobs.json: {len(historical_data['jobs'])} unique jobs")
     print(f"  - jobs_all.csv: Full job archive (Excel-compatible)")
     print(f"  - trends_weekly.csv: Weekly trend archive")
-    print(f"  - snapshot_{snapshot['date']}.json: This week's data")
     print(f"  - report_{snapshot['date']}.md: Human-readable report")
     print(f"  - docs/index.html: Interactive analytics dashboard (GitHub Pages)")
+
+
+def main():
+    import argparse
+    ap = argparse.ArgumentParser(description="PhilJobs tracker pipeline")
+    ap.add_argument('--phase', choices=['all', 'scrape', 'build'], default='all',
+                    help="'all' (default) runs scrape → classify → build")
+    args = ap.parse_args()
+
+    scraper = PhilJobsScraper()
+    historical_data = None
+    if args.phase in ('all', 'scrape'):
+        historical_data = run_scrape_phase(scraper)
+    if args.phase == 'all':
+        import classify
+        print("\nClassifying pending jobs (Opus via Claude Code)...")
+        try:
+            classify.run(historical_data, scraper=scraper)
+        except classify.AuthError as e:
+            print(f"  Skipping classification — Claude Code not authenticated: {e}")
+    if args.phase in ('all', 'build'):
+        run_build_phase(scraper, historical_data)
 
 
 if __name__ == "__main__":
