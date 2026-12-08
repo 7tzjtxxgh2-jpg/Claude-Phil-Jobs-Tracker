@@ -54,6 +54,7 @@ from scraper import (  # noqa: E402
     TAXONOMY_VERSION,
     PhilJobsScraper,
     position_type_from_category,
+    reconcile_job_location,
     write_json_atomic,
 )
 
@@ -112,6 +113,7 @@ HOW TO DECIDE main_aos
 - An applied field is classified by the kind of philosophy it is, and its subject matter goes in the subcategory. "AI ethics" or "bioethics" is Ethics (with the matching subcategory), not also Science, Logic, & Mathematics. Add the second category only when the ad also wants that area itself, e.g. "philosophy or ethics of AI" wants both philosophy of AI and AI ethics.
 - "Open" means no research preference at all, and is never combined with another category. Any stated preference, even a soft one ("open, with preference for X", "X especially welcome"), means use X. Areas that appear only as teaching needs (the AOC field, "ability to teach X", courses to cover) are not research preferences, so an ad with AOS "Open" and AOC "ethics" is still Open.
 - A cross-cutting area such as feminist philosophy or philosophy of race goes where its subcategory sits, plus any other area the ad independently wants.
+- Some postings are not philosophy jobs at all (e.g. criminal justice, or a staff role). Still return a result: choose the philosophical area(s) the work most draws on, or "Open" if none, and say in the reasoning that it is not a philosophy position. main_aos always has at least one entry.
 
 subcategories: the specific subcategories the ad clearly indicates or strongly implies, using the exact names above. Only include subcategories whose main category you chose. Use an empty list if none fits; general subcategories exist for ads that name only a broad area.
 
@@ -231,19 +233,24 @@ def _child_env():
     return env
 
 
-def call_claude_code(user_prompt):
-    """Run one `claude -p` call; return (parsed_output, model_ids)."""
+def call_claude_code(user_prompt, system_prompt=None, schema=None, model=None, effort=None):
+    """Run one `claude -p` call on the Claude subscription and return
+    (parsed_structured_output, model_ids). Defaults to the classifier's
+    prompt, schema, model and effort; the synonym map and the QC check pass
+    their own. Raises AuthError / UsageLimitReached / RuntimeError."""
+    if not shutil.which('claude'):
+        raise AuthError("Claude Code CLI ('claude') is not installed or not on PATH")
     cmd = [
         'claude', '-p',
-        '--model', CLASSIFIER_MODEL,
-        '--effort', CLASSIFIER_EFFORT,
+        '--model', model or CLASSIFIER_MODEL,
+        '--effort', effort or CLASSIFIER_EFFORT,
         '--tools', '',
         '--strict-mcp-config',
         '--disable-slash-commands',
         '--no-session-persistence',
-        '--system-prompt', SYSTEM_PROMPT,
+        '--system-prompt', system_prompt or SYSTEM_PROMPT,
         '--output-format', 'json',
-        '--json-schema', json.dumps(OUTPUT_SCHEMA),
+        '--json-schema', json.dumps(schema or OUTPUT_SCHEMA),
     ]
     # Run from an empty directory so no project CLAUDE.md or settings leak in.
     with tempfile.TemporaryDirectory() as cwd:
@@ -280,7 +287,7 @@ def call_claude_code(user_prompt):
 
 # ── Validation ───────────────────────────────────────────────────────────
 
-def normalize_result(raw, job, model_ids):
+def normalize_result(raw, job, model_ids, effort=None):
     """Turn one model result into a stored classification, or None if unusable."""
     main = []
     for m in raw.get('main_aos') or []:
@@ -319,7 +326,7 @@ def normalize_result(raw, job, model_ids):
         # cross-check for QC, it no longer overrides the model's judgment.
         'category_position_type': position_type_from_category(job.get('job_category')),
         '_model': model,
-        '_effort': CLASSIFIER_EFFORT,
+        '_effort': effort or CLASSIFIER_EFFORT,
         '_classifier': 'claude-code',
         '_taxonomy_version': TAXONOMY_VERSION,
         '_classified_at': datetime.now().isoformat(timespec='seconds'),
@@ -333,22 +340,21 @@ def apply_classification(job, cls, scraper, history):
                                         old.get('_taxonomy_version') or 'pre-v6')
     job['classification'] = cls
     job['institution_type'] = cls['institution_type']
-    if not job.get('state') and cls['state_us'] != 'INTERNATIONAL':
-        job['state'] = cls['state_us']
+    reconcile_job_location(job)
 
 
-def classify_batch(batch, retries=1):
+def classify_batch(batch, retries=1, effort=None):
     """Classify a batch; returns {job_key: classification}. Raises on limit/auth."""
     last_err = None
     for attempt in range(retries + 1):
         try:
-            data, model_ids = call_claude_code(build_user_prompt(batch))
+            data, model_ids = call_claude_code(build_user_prompt(batch), effort=effort)
             by_key = {_job_key(j): j for j in batch}
             out = {}
             for raw in (data or {}).get('results') or []:
                 key = str(raw.get('job_id', ''))
                 if key in by_key and key not in out:
-                    cls = normalize_result(raw, by_key[key], model_ids)
+                    cls = normalize_result(raw, by_key[key], model_ids, effort)
                     if cls:
                         out[key] = cls
             return out
@@ -401,8 +407,6 @@ def run(historical_data=None, limit=DEFAULT_LIMIT, dry_run=False, scraper=None):
         if not dry_run:
             write_json_atomic(scraper.data_dir / 'classification_status.json', status)
         return status
-    if not shutil.which('claude'):
-        raise AuthError("Claude Code CLI ('claude') is not installed or not on PATH")
 
     history = scraper._load_classification_history()
     for i in range(0, len(todo), BATCH_SIZE):

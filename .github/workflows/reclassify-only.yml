@@ -59,6 +59,9 @@ jobs:
         run: python classify.py --limit "${{ inputs.limit }}"
 
       - name: Rebuild trends and dashboards
+        # Token also lets the Keyword Explorer's synonym map regenerate (Sonnet).
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
         run: python scraper.py --phase build
 
       - name: Commit reclassified data + regenerated dashboards

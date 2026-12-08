@@ -258,22 +258,12 @@ DETAIL_AOS = {
 #     the model decides position type, PhilJobs's category is evidence.
 TAXONOMY_VERSION = "2026-12-08-opus-v6"
 
-# Single source of truth for the Claude model used across all API calls
-# (classification, state resolution, synonym map). Changing this should
-# also bump TAXONOMY_VERSION so existing data gets re-classified under the
-# new model. Each classification stores `_model` for per-job audit.
-#
-# The env-var override lets you A/B-test a new model locally without
-# editing source (e.g. CLAUDE_MODEL=claude-sonnet-4-6 python scraper.py).
-# In CI the env var is unset, so the literal default below wins.
-CLAUDE_MODEL = os.environ.get('CLAUDE_MODEL', 'claude-sonnet-4-5')
-
-# Higher-capability model used only for the periodic QC check (run twice
-# a year via .github/workflows/semiannual-opus-qc.yml). Opus classifies
-# every job in parallel; results are saved to data/qc_opus_<date>.json and
-# summarized in docs/QC_REPORT.md. Does NOT replace the live CLAUDE_MODEL
-# labels — the QC produces an independent reference set for comparison.
-OPUS_MODEL = os.environ.get('OPUS_MODEL', 'claude-opus-4-5')
+# Model for the Keyword Explorer's synonym map (run through Claude Code on
+# the Claude subscription, like classification). Sonnet is plenty for
+# listing related terms and uses less of the plan's usage limit than Opus.
+# Classification model/effort live in classify.py.
+SYNONYM_MODEL = os.environ.get('SYNONYM_MODEL', 'claude-sonnet-5-5')
+SYNONYM_EFFORT = os.environ.get('SYNONYM_EFFORT', 'low')
 
 MAIN_AOS_COLORS = {
     "Ethics": "#ef4444",
@@ -351,6 +341,46 @@ def effective_position_type(job):
     if pt:
         return pt
     return raw if raw in POSITION_TYPES else 'Other'
+
+
+def reconcile_job_location(job):
+    """Use the classifier's location judgment for a job's US state.
+
+    The string parser in extract_location_data() matches state names in
+    dict order, so "Washington, District of Columbia" became WA and West
+    Virginia became VA. Opus reads institution + location together, so for
+    jobs it classified its `state_us` wins. Whether the job is in the US at
+    all is still taken from the location's country segment when present
+    (PhilJobs writes "City, State, Country"). The parser's original value is
+    kept once in `state_parsed`. Idempotent; returns True if anything changed.
+    """
+    cls = job.get('classification') or {}
+    if cls.get('_classifier') != 'claude-code':
+        return False
+    opus_state = (cls.get('state_us') or '').upper()
+    parts = [p.strip() for p in (job.get('location') or '').split(',') if p.strip()]
+    loc_country = parts[-1] if len(parts) >= 2 else None
+    if loc_country:
+        in_us = loc_country in ('United States', 'USA', 'United States of America')
+    else:
+        in_us = opus_state != 'INTERNATIONAL'
+
+    if in_us:
+        if not (len(opus_state) == 2 and opus_state.isalpha()):
+            return False  # classifier gave no usable state; keep the parsed one
+        new_state, new_country = opus_state, 'United States'
+    else:
+        new_state = None
+        new_country = loc_country or job.get('country') or 'Other International'
+
+    if job.get('state') == new_state and job.get('country') == new_country:
+        return False
+    if 'state_parsed' not in job:
+        job['state_parsed'] = job.get('state')
+    job['state'] = new_state
+    job['country'] = new_country
+    job['state_source'] = 'classifier'
+    return True
 
 
 def js_json(obj):
@@ -464,66 +494,6 @@ POSITION_TYPE_COLORS = {
     "Grad Fellowship / RA": "#14b8a6",
     "Other": "#6b7280",
 }
-
-CLASSIFICATION_PROMPT = """You are classifying a philosophy job posting using a two-level area of specialization (AOS) taxonomy.
-
-MAIN AOS CATEGORIES (8 total):
-Ethics, Social & Political Philosophy, Value Theory / Aesthetics, History of Philosophy, Non-Western & Cross-Cultural Philosophy, Metaphysics & Epistemology, Science, Logic, & Mathematics, Open
-
-DETAIL AOS SUBCATEGORIES (by main category):
-Ethics: Meta-Ethics, Normative Ethics, Virtue Ethics, Feminist Ethics, Biomedical Ethics / Bioethics, Neuroethics, AI, Technology, and Information Ethics, Environmental Ethics, Animal Ethics, Food and Agricultural Ethics, Business Ethics, Ethics of Population, Future Generations, and Global Justice, Ethics (General / Applied Ethics, Broadly Construed)
-Social & Political Philosophy: Social and Political Philosophy (General / Political Theory), Philosophy of Law, Philosophy of Race, Philosophy of Gender, Philosophy of Disability, Feminist Philosophy, Philosophy of Sexuality and Queer Theory, PPE (Politics, Philosophy, and Economics), Philosophy of Education, Public Philosophy
-Value Theory / Aesthetics: Aesthetics (General), Philosophy of Art, Philosophy of Music, Philosophy of Film and Media, Philosophy of Literature, Value Theory / Axiology, Value Theory / Aesthetics (General)
-History of Philosophy: Ancient Greek and Roman Philosophy, Medieval and Renaissance Philosophy, Early Modern Philosophy (17th/18th Century), 19th/20th Century Philosophy, American Philosophy, Continental Philosophy, Phenomenology, History of Philosophy (General)
-Non-Western & Cross-Cultural Philosophy: Asian Philosophy, African/Africana Philosophy, Arabic and Islamic Philosophy, Latin American Philosophy, Native American / Indigenous Philosophy, Comparative Philosophy / Cross-Cultural, Non-Western Philosophy (General)
-Metaphysics & Epistemology: Metaphysics, Epistemology, Philosophy of Mind, Philosophy of Language, Philosophy of Action, Philosophy of Religion, Metaphysics & Epistemology (General)
-Science, Logic, & Mathematics: Philosophy of Science (General), Philosophy of Biology, Philosophy of Physics, Philosophy of Cognitive Science, Philosophy of Computing / Philosophy of AI, Logic, Philosophy of Mathematics, Philosophy of Social Science, Decision Theory, Science, Logic, & Mathematics (General)
-
-INSTRUCTIONS:
-Return ONLY a JSON object with these fields:
-- main_aos: array of main category names that apply (at least one; can be multiple — see Rule 1. Use ["Open"] only if there is no stated preference at all — see Rule 2)
-- detail_aos: object mapping each main_aos entry to array of applicable detail subcategories (use [] if none clearly apply)
-- position_type: exactly one of the five values below — read the title, job category, and description carefully
-- institution_type: one of "Research University", "Teaching College", "Other"
-- state_us: 2-letter US state code if the institution is in the United States (e.g. "NY", "CA"), or "INTERNATIONAL" if outside the US
-- reasoning: 1-2 sentence explanation
-
-POSITION TYPE — pick exactly one:
-- "Tenure-Track": explicitly described as tenure-track; includes "Assistant Professor (tenure-track)", any TT position
-- "Postdoc / Fellowship": postdoctoral positions, postdoc fellowships, named fellowships (Mellon, ACLS, etc.), research fellowships — fixed-term but research-focused
-- "Visiting / Adjunct / Lecturer (Fixed-Term)": Visiting Assistant Professor, Visiting Lecturer, Adjunct, Instructor, fixed-term Lecturer, temporary teaching positions — teaching-focused with no path to permanence at that institution
-- "Tenured / Continuing / Permanent": Associate Professor (tenured), Full Professor, Professor, Senior Lecturer (permanent/continuing), any position that is explicitly permanent or continuing non-tenure-track
-- "Other": department chairs with no faculty component, deans, purely administrative positions, non-academic positions, anything that does not fit the above
-
-Rules:
-1. A job can belong to multiple main AOS categories, but ONLY when the posting genuinely spans distinct philosophical areas. Add a second (or third) main category only if the posting explicitly hires for work outside the first category's scope. Examples:
-   - "Ethics of AI and Modern Philosophy" → ["Ethics", "History of Philosophy"] (two genuinely distinct areas)
-   - "Philosophy of Mind, Ethics, and Cognitive Science" → ["Metaphysics & Epistemology", "Ethics", "Science, Logic, & Mathematics"] (three genuinely distinct areas)
-   - "Ethics, civic engagement, and general education" → ["Ethics", "Social & Political Philosophy"]
-1a. APPLIED ETHICS STAYS UNDER ETHICS ONLY — do not double-tag with Science, Logic, & Mathematics (or any other category) just because the applied domain happens to overlap. The applied-ethics sub-fields ("AI, Technology, and Information Ethics", "Biomedical Ethics / Bioethics", "Environmental Ethics", "Business Ethics", "Neuroethics", "Animal Ethics", "Food and Agricultural Ethics") all belong under Ethics ONLY. The detail_aos sub-field captures the applied domain — do not add a second main_aos category for it. Examples:
-   - "AI Ethics" → ["Ethics"] with detail_aos {{"Ethics": ["AI, Technology, and Information Ethics"]}} — NOT also Science, Logic, & Mathematics
-   - "Bioethics" → ["Ethics"] with detail_aos {{"Ethics": ["Biomedical Ethics / Bioethics"]}} — NOT also Science, Logic, & Mathematics
-   - "Environmental Ethics" → ["Ethics"] only
-   Only add Science, Logic, & Mathematics as a second main category if the posting ALSO independently hires for non-ethics work in that area (e.g., the posting says "AI Ethics AND Philosophy of Mind" or "Bioethics AND Philosophy of Biology methodology"). The mere mention that a position "intersects with science" or "engages technology" is NOT enough.
-1b. Similarly, "Philosophy of X" sub-fields (Philosophy of Biology, Philosophy of Physics, Philosophy of AI, etc.) stay under Science, Logic, & Mathematics ONLY unless the posting independently hires for work in another main category.
-2. Use ["Open"] ONLY when the posting genuinely has no stated preference for any specific area. If the AOS field says anything like "Open, with preference for X", "Open but X preferred", "Open to all areas but X", "Open, although X is welcome" — do NOT use "Open". Use the preferred area(s) instead. The presence of any stated AOS preference, even a soft one, disqualifies "Open".
-2a. AOC IS NOT AOS: when the AOS field is "Open" (or equivalent), areas that appear ONLY in the AOC field or only as teaching needs ("ability to teach X", "courses in Y") do NOT count as an AOS preference — keep ["Open"]. AOC states teaching competence, not research specialization. Example:
-   - AOS: "Open"; AOC: "Social-Political Philosophy, History of Philosophy"; description mentions teaching needs in those areas → ["Open"] (the hire's research area is unrestricted)
-   - But if the DESCRIPTION states a research preference ("preference given to candidates working in X", "AOS in X desirable"), that IS an AOS preference → use X, not "Open".
-3. Base AOS classification on the AOS field, title, AOC field, and description together. Do not ignore the description — preferences are often stated there even when the AOS field says "Open". However, do not inflate main_aos with every passing mention in the description; only include a main category if the posting genuinely hires for work in that area.
-4. For detail_aos, only include subcategories clearly mentioned or strongly implied.
-5. For position_type, prioritize explicit wording in the title and job category over inferred meaning.
-6. Return only valid JSON — no markdown, no code fences.
-
-JOB POSTING:
-Institution: {institution}
-Title: {title}
-Job Category: {job_category}
-AOS: {aos_text}
-AOC: {aoc_text}
-Location: {location}
-Description (excerpt): {description}"""
-
 
 class PhilJobsScraper:
     def __init__(self):
@@ -943,69 +913,6 @@ class PhilJobsScraper:
         status = classify.run(historical_data, limit=limit, scraper=self)
         return status['classified']
 
-    def resolve_missing_states(self, historical_data) -> int:
-        """Use Claude to resolve the US state for jobs where state is missing."""
-        api_key = os.environ.get('ANTHROPIC_API_KEY')
-        if not api_key:
-            return 0
-        try:
-            import anthropic
-            client = anthropic.Anthropic(api_key=api_key)
-        except ImportError:
-            return 0
-
-        # Skip jobs already confirmed international (by a prior resolution
-        # pass or by the classifier) — re-asking every week wastes API calls.
-        jobs_needing_state = [
-            j for j in historical_data.get('jobs', [])
-            if not j.get('state')
-            and j.get('state_resolution') != 'international-confirmed'
-            and (j.get('classification') or {}).get('state_us') != 'INTERNATIONAL'
-        ]
-        if not jobs_needing_state:
-            return 0
-
-        print(f"Resolving state for {len(jobs_needing_state)} jobs via Claude...")
-        resolved = 0
-        for job in jobs_needing_state:
-            prompt = (
-                f"What US state is this institution located in?\n"
-                f"Reply with ONLY the 2-letter state code (e.g. \"NY\") "
-                f"or \"INTERNATIONAL\" if not in the United States.\n\n"
-                f"Institution: {job.get('institution', '')}\n"
-                f"Location: {job.get('location', '')}"
-            )
-            for attempt in range(3):
-                try:
-                    response = client.messages.create(
-                        model=CLAUDE_MODEL,
-                        max_tokens=10,
-                        temperature=0,
-                        messages=[{"role": "user", "content": prompt}]
-                    )
-                    answer = response.content[0].text.strip().upper().strip('"\'')
-                    if answer == 'INTERNATIONAL':
-                        job['state'] = None
-                        job['state_resolution'] = 'international-confirmed'
-                        # Log the call so a misidentified US institution
-                        # leaves a trace for QC review instead of silently
-                        # staying off the US dashboard.
-                        print(f"  International (confirmed): {job.get('institution', '?')}")
-                        break
-                    elif len(answer) == 2 and answer.isalpha():
-                        job['state'] = answer
-                        resolved += 1
-                        break
-                except Exception:
-                    if attempt < 2:
-                        time.sleep(1)
-            time.sleep(0.3)
-
-        if resolved:
-            self._save_all_jobs(historical_data)
-            print(f"✓ Resolved state for {resolved} jobs")
-        return resolved
-
     def rebuild_weekly_trends(self, historical_data):
         """Rebuild weekly_trends from classified jobs grouped by POSTING week.
 
@@ -1358,25 +1265,78 @@ class PhilJobsScraper:
         vocab = sorted(
             [t for t, n in term_doc_freq.items()
              if n >= 3 and len(t) >= 4 and t not in set(bubble_stopwords)],
-            key=lambda t: -term_doc_freq[t]
+            # term as tie-breaker: without it equal-frequency terms kept
+            # hash-randomized set order, so the synonym cache never hit.
+            key=lambda t: (-term_doc_freq[t], t)
         )
         return index, vocab, bubble_stopwords
 
+    SYNONYM_SYSTEM_PROMPT = (
+        "You're helping build a search tool for an academic philosophy job board. "
+        "For each keyword you are given, list 4-10 FIELD-DEFINING synonyms: alternative "
+        "names the academic discipline uses for the same subfield, research area, "
+        "or concept.\n\n"
+        "INCLUDE:\n"
+        "- Morphological variants (feminism / feminist / feminists; race / racial / racism)\n"
+        "- Alternative names for the same subfield (gay / queer / LGBTQ; AI / artificial "
+        "intelligence / machine learning; environmental / ecology)\n"
+        "- Standard academic terminology that NAMES this area (queer theory, critical race theory)\n\n"
+        "EXCLUDE:\n"
+        "- Broadly related concepts that aren't field names (e.g. 'patriarchy' or "
+        "'intersectional' for feminism: these are concepts WITHIN feminism, not names FOR it)\n"
+        "- Co-occurring topics (e.g. 'ethics' for race, 'social' for feminism: they often "
+        "appear in the same job posting but aren't synonyms)\n"
+        "- Generic adjectives or institutional jargon\n\n"
+        "Keep all output lowercase. Return one entry per input keyword, with the keyword "
+        "copied exactly; use an empty list if a keyword has no field-defining synonyms."
+    )
+    SYNONYM_SCHEMA = {
+        "type": "object",
+        "properties": {
+            "synonyms": {
+                "type": "array",
+                "items": {
+                    "type": "object",
+                    "properties": {
+                        "term": {"type": "string"},
+                        "related": {"type": "array", "items": {"type": "string"}},
+                    },
+                    "required": ["term", "related"],
+                    "additionalProperties": False,
+                },
+            },
+        },
+        "required": ["synonyms"],
+        "additionalProperties": False,
+    }
+
+    def _load_disk_synonym_map(self, out_file):
+        try:
+            if out_file.exists():
+                with open(out_file) as f:
+                    cached = json.load(f)
+                if isinstance(cached, dict) and cached:
+                    return cached
+        except Exception:
+            pass
+        return None
+
     def generate_synonym_map(self, vocab, max_terms=150):
-        """Use the live Claude model to generate synonyms / related terms for
-        the top `max_terms` corpus vocabulary. Returns dict {term: [synonyms]}.
-        Fails gracefully — if the API or package is unavailable, returns {}
-        and the client-side search still works (just without synonym expansion).
+        """Generate synonyms / related terms for the top `max_terms` corpus
+        vocabulary with SYNONYM_MODEL, run through Claude Code on the Claude
+        subscription (see classify.call_claude_code), so there is no API
+        billing. Returns dict {term: [synonyms]}.
 
-        Three layers of caching:
-        - In-memory (`_synonym_map_cache`): reuse within a single scraper run.
-        - Disk by vocab hash: if the input vocab is unchanged from the last
-          run, reuse `data/synonym_map.json` and skip the API entirely. The
-          hash lives in a sidecar `data/synonym_map.meta.json` so we don't
-          have to change the on-disk synonym_map format.
-        - Disk regenerate: if the vocab hash differs, hit the API.
+        Caching:
+        - In-memory (`_synonym_map_cache`): reuse within a single run.
+        - Disk by vocab hash: if the top terms and model are unchanged since
+          the last run, reuse `data/synonym_map.json` without calling Claude.
+          The hash lives in `data/synonym_map.meta.json`.
+        - Otherwise regenerate. If Claude Code is unavailable (not installed,
+          not logged in, usage limit), fall back to the existing on-disk map,
+          possibly stale, rather than an empty one.
 
-        Synonym mappings are universal — they don't depend on whether the
+        Synonym mappings are universal: they don't depend on whether the
         vocab came from US or Intl jobs.
         """
         if not vocab:
@@ -1387,386 +1347,74 @@ class PhilJobsScraper:
 
         terms_to_expand = vocab[:max_terms]
         vocab_hash = hashlib.md5(
-            (CLAUDE_MODEL + '|' + '\n'.join(terms_to_expand)).encode()
+            (SYNONYM_MODEL + '|' + '\n'.join(terms_to_expand)).encode()
         ).hexdigest()
         out_file = self.data_dir / 'synonym_map.json'
         meta_file = self.data_dir / 'synonym_map.meta.json'
 
-        # Try the disk cache. We only trust it when both files exist AND the
-        # hash matches AND the model matches — a model change can shift the
-        # synonyms produced for the same vocab, so re-generate in that case.
         try:
-            if out_file.exists() and meta_file.exists():
+            if meta_file.exists():
                 with open(meta_file) as f:
                     meta = json.load(f)
-                if meta.get('vocab_hash') == vocab_hash and meta.get('model') == CLAUDE_MODEL:
-                    with open(out_file) as f:
-                        cached = json.load(f)
-                    if isinstance(cached, dict) and cached:
-                        print(f"  Reusing synonym map from disk ({len(cached)} terms, vocab unchanged)")
-                        self._synonym_map_cache = cached
-                        return cached
+                cached = self._load_disk_synonym_map(out_file)
+                if cached and meta.get('vocab_hash') == vocab_hash and meta.get('model') == SYNONYM_MODEL:
+                    print(f"  Reusing synonym map from disk ({len(cached)} terms, vocab unchanged)")
+                    self._synonym_map_cache = cached
+                    return cached
         except Exception as e:
             print(f"  Synonym disk cache unreadable ({e}); regenerating")
 
-        api_key = os.environ.get('ANTHROPIC_API_KEY')
-        if not api_key:
-            # No way to regenerate. If a stale-but-usable disk map exists,
-            # prefer it over an empty map so local dashboard regenerations
-            # still get synonym expansion in the keyword search.
-            if out_file.exists():
-                try:
-                    with open(out_file) as f:
-                        cached = json.load(f)
-                    if isinstance(cached, dict) and cached:
-                        print(f"  No ANTHROPIC_API_KEY — using existing on-disk synonym map ({len(cached)} terms, vocab hash may be stale)")
-                        self._synonym_map_cache = cached
-                        return cached
-                except Exception:
-                    pass
-            print("  No ANTHROPIC_API_KEY — synonym map will be empty")
-            return {}
-        try:
-            import anthropic
-            client = anthropic.Anthropic(api_key=api_key)
-        except ImportError:
-            return {}
+        import classify
         synonym_map = {}
         batch_size = 25
+        try:
+            for i in range(0, len(terms_to_expand), batch_size):
+                batch = terms_to_expand[i:i + batch_size]
+                prompt = "Keywords to expand: " + ", ".join(batch)
+                for attempt in range(2):
+                    try:
+                        data, _ = classify.call_claude_code(
+                            prompt, system_prompt=self.SYNONYM_SYSTEM_PROMPT,
+                            schema=self.SYNONYM_SCHEMA, model=SYNONYM_MODEL,
+                            effort=SYNONYM_EFFORT)
+                        for entry in (data or {}).get('synonyms') or []:
+                            term = str(entry.get('term', '')).lower().strip()
+                            related = [r.lower().strip() for r in entry.get('related') or []
+                                       if isinstance(r, str) and r.strip()]
+                            if term:
+                                synonym_map[term] = related
+                        break
+                    except (classify.AuthError, classify.UsageLimitReached):
+                        raise
+                    except Exception as e:
+                        print(f"  Synonym batch {i // batch_size + 1} attempt {attempt + 1} failed: {e}")
+        except (classify.AuthError, classify.UsageLimitReached) as e:
+            stale = self._load_disk_synonym_map(out_file)
+            print(f"  Synonym map not regenerated ({type(e).__name__}: {str(e)[:120]}); "
+                  + (f"using existing on-disk map ({len(stale)} terms, may be stale)" if stale
+                     else "no on-disk map, so synonym expansion is off this run"))
+            self._synonym_map_cache = stale or {}
+            return self._synonym_map_cache
 
-        prompt_template = (
-            "You're helping build a search tool for an academic philosophy job board. "
-            "For each keyword below, list 4-10 FIELD-DEFINING synonyms — alternative "
-            "names the academic discipline uses for the same subfield, research area, "
-            "or concept.\n\n"
-            "INCLUDE:\n"
-            "- Morphological variants (feminism / feminist / feminists; race / racial / racism)\n"
-            "- Alternative names for the same subfield (gay / queer / LGBTQ; AI / artificial intelligence / machine learning; environmental / ecology)\n"
-            "- Standard academic terminology that NAMES this area (queer theory, critical race theory)\n\n"
-            "EXCLUDE:\n"
-            "- Broadly related concepts that aren't field names (e.g. 'patriarchy' or "
-            "'intersectional' for feminism — these are concepts WITHIN feminism, not "
-            "names FOR it)\n"
-            "- Co-occurring topics (e.g. 'ethics' for race, 'social' for feminism — "
-            "they often appear in the same job posting but aren't synonyms)\n"
-            "- Generic adjectives or institutional jargon\n\n"
-            "Output ONLY valid JSON — no prose, no markdown — as an object mapping "
-            "each input keyword to an array of related terms. Keep all output "
-            "lowercase. Example:\n"
-            '{{"feminism": ["feminist", "feminists", "womens studies"], '
-            '"race": ["racial", "racism", "antiracism", "ethnicity", "critical race theory"], '
-            '"gay": ["queer", "lgbtq", "homosexuality", "sexuality"]}}\n\n'
-            "Keywords to expand: {keywords}"
-        )
+        if len(synonym_map) < len(terms_to_expand) // 2:
+            stale = self._load_disk_synonym_map(out_file)
+            print(f"  Synonym generation mostly failed ({len(synonym_map)}/{len(terms_to_expand)} terms); "
+                  "keeping the previous map and not caching this result")
+            self._synonym_map_cache = stale or synonym_map
+            return self._synonym_map_cache
 
-        for i in range(0, len(terms_to_expand), batch_size):
-            batch = terms_to_expand[i:i + batch_size]
-            prompt = prompt_template.format(keywords=", ".join(batch))
-            for attempt in range(3):
-                try:
-                    response = client.messages.create(
-                        model=CLAUDE_MODEL,
-                        max_tokens=2000,
-                        temperature=0,
-                        messages=[{"role": "user", "content": prompt}]
-                    )
-                    text = response.content[0].text.strip()
-                    text = re.sub(r'^```(?:json)?\s*', '', text)
-                    text = re.sub(r'\s*```\s*$', '', text)
-                    parsed = json.loads(text)
-                    if isinstance(parsed, dict):
-                        for k, v in parsed.items():
-                            if isinstance(v, list):
-                                synonym_map[k.lower().strip()] = [
-                                    s.lower().strip() for s in v
-                                    if isinstance(s, str) and s.strip()
-                                ]
-                    time.sleep(0.4)
-                    break
-                except Exception as e:
-                    print(f"  Synonym batch {i // batch_size + 1} attempt {attempt + 1} failed: {e}")
-                    if attempt < 2:
-                        time.sleep(1)
-
-        # Cache to disk so we can inspect / debug, and in memory for cross-dashboard reuse
-        with open(out_file, 'w') as f:
-            json.dump(synonym_map, f, indent=2, sort_keys=True)
-        with open(meta_file, 'w') as f:
-            json.dump({
-                'vocab_hash': vocab_hash,
-                'model': CLAUDE_MODEL,
-                'n_terms_input': len(terms_to_expand),
-                'n_terms_output': len(synonym_map),
-                'generated_at': datetime.now().isoformat(),
-            }, f, indent=2)
+        write_json_atomic(out_file, dict(sorted(synonym_map.items())))
+        write_json_atomic(meta_file, {
+            'vocab_hash': vocab_hash,
+            'model': SYNONYM_MODEL,
+            'effort': SYNONYM_EFFORT,
+            'n_terms_input': len(terms_to_expand),
+            'n_terms_output': len(synonym_map),
+            'generated_at': datetime.now().isoformat(),
+        })
         print(f"  Synonym map written: {len(synonym_map)} terms → {out_file}")
         self._synonym_map_cache = synonym_map
         return synonym_map
-
-    # ── Periodic Opus QC ─────────────────────────────────────────────────
-
-    def run_opus_qc(self, historical_data, sample_size=None):
-        """Run a quality-control reclassification pass using Opus.
-
-        For each job, Opus generates a parallel classification using the same
-        prompt and taxonomy as the live Sonnet pipeline. Results do NOT
-        replace the current `classification` field — they're saved to
-        data/qc_opus_<date>.json for comparison.
-
-        Then writes docs/QC_REPORT.md with the agreement summary and a list of
-        every job where Sonnet's main_aos differed from Opus's.
-
-        If `sample_size` is set, randomly sample that many jobs instead of
-        classifying every one (cost control for large corpora).
-        """
-        api_key = os.environ.get('ANTHROPIC_API_KEY')
-        if not api_key:
-            print("  No ANTHROPIC_API_KEY — skipping Opus QC")
-            return None
-        try:
-            import anthropic
-            client = anthropic.Anthropic(api_key=api_key)
-        except ImportError:
-            print("  anthropic package not installed — skipping Opus QC")
-            return None
-
-        all_jobs = [j for j in historical_data.get('jobs', []) if j.get('classification')]
-        if sample_size and len(all_jobs) > sample_size:
-            import random
-            random.seed(42)  # reproducible sample within a run
-            target_jobs = random.sample(all_jobs, sample_size)
-            print(f"Opus QC: sampling {sample_size} of {len(all_jobs)} jobs")
-        else:
-            target_jobs = all_jobs
-            print(f"Opus QC: classifying all {len(target_jobs)} jobs")
-
-        opus_results = {}
-        for i, job in enumerate(target_jobs, 1):
-            jid = job.get('id')
-            if not jid:
-                continue
-            prompt_text = CLASSIFICATION_PROMPT.format(
-                institution=job.get('institution', ''),
-                title=job.get('title', ''),
-                job_category=job.get('job_category', ''),
-                aos_text=job.get('aos', ''),
-                aoc_text=job.get('aoc', ''),
-                location=job.get('location', ''),
-                description=self._strip_eeo_boilerplate(job.get('description', '') or ''),
-            )
-            if i % 25 == 0:
-                print(f"  [{i}/{len(target_jobs)}] {job.get('institution', '?')[:50]}")
-            result = None
-            for attempt in range(3):
-                try:
-                    response = client.messages.create(
-                        model=OPUS_MODEL,
-                        max_tokens=1000,
-                        temperature=0,
-                        messages=[{"role": "user", "content": prompt_text}],
-                    )
-                    text = response.content[0].text.strip()
-                    text = re.sub(r'^```(?:json)?\s*\n?', '', text)
-                    text = re.sub(r'\n?```\s*$', '', text)
-                    result = json.loads(text)
-                    # Same validation pass as classify_job_with_claude
-                    valid_main = [m for m in result.get('main_aos', []) if m in MAIN_AOS_CATEGORIES]
-                    if not valid_main:
-                        valid_main = ['Open']
-                    result['main_aos'] = valid_main
-                    if not isinstance(result.get('detail_aos'), dict):
-                        result['detail_aos'] = {m: [] for m in valid_main}
-                    result['detail_aos'] = {
-                        main: [d for d in (details or []) if d in DETAIL_AOS.get(main, [])]
-                        for main, details in result['detail_aos'].items()
-                        if main in valid_main
-                    }
-                    raw_pt = result.get('position_type')
-                    result['position_type'] = raw_pt if raw_pt in POSITION_TYPES else 'Other'
-                    result['_model'] = OPUS_MODEL
-                    result['_classified_at'] = datetime.now().isoformat()
-                    time.sleep(0.5)
-                    break
-                except Exception as e:
-                    print(f"  Opus QC attempt {attempt + 1} on job {jid} failed: {e}")
-                    if attempt < 2:
-                        time.sleep(2)
-            if result is not None:
-                opus_results[jid] = result
-
-        # Save raw Opus output
-        date_str = datetime.now().strftime('%Y-%m-%d')
-        raw_file = self.data_dir / f'qc_opus_{date_str}.json'
-        with open(raw_file, 'w') as f:
-            json.dump({
-                'date': date_str,
-                'reference_model': CLAUDE_MODEL,
-                'qc_model': OPUS_MODEL,
-                'sample_size': sample_size,
-                'jobs_evaluated': len(opus_results),
-                'classifications': opus_results,
-            }, f, indent=2, sort_keys=True)
-        print(f"\nOpus QC raw output → {raw_file}")
-
-        # Generate the human-readable report
-        self._write_qc_report(historical_data, opus_results, date_str)
-        return opus_results
-
-    def _write_qc_report(self, historical_data, opus_results, date_str):
-        """Write a markdown QC report comparing Sonnet vs Opus classifications."""
-        docs_dir = Path('docs')
-        docs_dir.mkdir(exist_ok=True)
-
-        jobs_by_id = {j.get('id'): j for j in historical_data.get('jobs', []) if j.get('id')}
-
-        # Tally agreement metrics
-        n = 0
-        main_match = 0
-        pos_match = 0
-        inst_match = 0
-        per_cat_total = defaultdict(int)
-        per_cat_match = defaultdict(int)
-        disagreements = []
-
-        for jid, opus_cls in opus_results.items():
-            job = jobs_by_id.get(jid)
-            if not job:
-                continue
-            sonnet_cls = job.get('classification') or {}
-            n += 1
-            sonnet_main = set(sonnet_cls.get('main_aos', []))
-            opus_main = set(opus_cls.get('main_aos', []))
-            exact_main = sonnet_main == opus_main
-            if exact_main:
-                main_match += 1
-            sonnet_pt = sonnet_cls.get('position_type', 'Other')
-            opus_pt = opus_cls.get('position_type', 'Other')
-            if sonnet_pt == opus_pt:
-                pos_match += 1
-            sonnet_it = sonnet_cls.get('institution_type', 'Other')
-            opus_it = opus_cls.get('institution_type', 'Other')
-            if sonnet_it == opus_it:
-                inst_match += 1
-            for cat in sonnet_main | opus_main:
-                per_cat_total[cat] += 1
-                if cat in sonnet_main and cat in opus_main:
-                    per_cat_match[cat] += 1
-            if not exact_main or sonnet_pt != opus_pt:
-                disagreements.append({
-                    'id': jid,
-                    'institution': job.get('institution', ''),
-                    'title': job.get('title', ''),
-                    'sonnet_main_aos': sorted(sonnet_main),
-                    'opus_main_aos': sorted(opus_main),
-                    'sonnet_position': sonnet_pt,
-                    'opus_position': opus_pt,
-                    'sonnet_reasoning': sonnet_cls.get('reasoning', ''),
-                    'opus_reasoning': opus_cls.get('reasoning', ''),
-                })
-
-        pct = lambda num, denom: f"{(num / denom * 100):.1f}%" if denom else "n/a"
-
-        lines = [
-            '# Semi-Annual Opus QC Report',
-            '',
-            f'**Generated:** {date_str}',
-            f'**Reference model (live dashboard):** `{CLAUDE_MODEL}`',
-            f'**QC model:** `{OPUS_MODEL}`',
-            f'**Jobs evaluated:** {n}',
-            '',
-            '---',
-            '',
-            '## Purpose',
-            '',
-            'Twice a year (January 15 and July 15), the more capable Opus model',
-            'independently re-classifies the corpus using the same prompt and',
-            'taxonomy as the live Sonnet pipeline.',
-            'This report compares Opus against the live Sonnet labels to:',
-            '',
-            '1. Quantify how often the two models agree (a sanity check on Sonnet quality)',
-            '2. Surface specific jobs where they disagree (for spot-review)',
-            '3. Create a defensible audit trail: "we periodically verify with the',
-            '   most capable available model"',
-            '',
-            'Sonnet labels remain authoritative on the dashboard. This QC does not',
-            'change any live classifications. Raw Opus output is saved to',
-            f'`data/qc_opus_{date_str}.json` for full reproducibility.',
-            '',
-            '---',
-            '',
-            '## Agreement Summary',
-            '',
-            '| Field | Agreement rate |',
-            '|---|---|',
-            f'| `main_aos` (exact set match) | **{pct(main_match, n)}** ({main_match}/{n}) |',
-            f'| `position_type` | {pct(pos_match, n)} ({pos_match}/{n}) |',
-            f'| `institution_type` | {pct(inst_match, n)} ({inst_match}/{n}) |',
-            '',
-            '## Per-Main-Category Agreement',
-            '',
-            '"Match" means both models tagged the job with this category.',
-            '',
-            '| Category | Match / Total | Rate |',
-            '|---|---|---|',
-        ]
-        for cat in MAIN_AOS_CATEGORIES:
-            total = per_cat_total.get(cat, 0)
-            match = per_cat_match.get(cat, 0)
-            if total > 0:
-                lines.append(f'| {cat} | {match} / {total} | {pct(match, total)} |')
-
-        lines.extend([
-            '',
-            f'## Disagreements ({len(disagreements)} jobs)',
-            '',
-            "Jobs where Sonnet's `main_aos` or `position_type` differs from Opus's.",
-            'Inspect each manually if needed — Opus output is stored in',
-            f'`data/qc_opus_{date_str}.json`.',
-            '',
-        ])
-
-        for d in disagreements[:50]:  # cap at 50 for readability; full data in raw file
-            lines.extend([
-                f"### {d['institution'][:80]} — {d['title'][:80]}",
-                f"- **Sonnet main_aos:** {', '.join(d['sonnet_main_aos']) or '(none)'}",
-                f"- **Opus main_aos:** {', '.join(d['opus_main_aos']) or '(none)'}",
-                f"- **Sonnet position_type:** {d['sonnet_position']}",
-                f"- **Opus position_type:** {d['opus_position']}",
-                f"- **Sonnet reasoning:** {d['sonnet_reasoning'][:200]}",
-                f"- **Opus reasoning:** {d['opus_reasoning'][:200]}",
-                '',
-            ])
-        if len(disagreements) > 50:
-            lines.append(f"*({len(disagreements) - 50} additional disagreements omitted from this report; see raw JSON for the full list.)*")
-            lines.append('')
-
-        lines.extend([
-            '---',
-            '',
-            '## How to Read This Report',
-            '',
-            '- **High agreement rates** (>90% on main_aos) suggest Sonnet is reliable',
-            '  for this corpus — no methodological concern.',
-            '- **Lower agreement** on specific categories may indicate either',
-            '  taxonomy ambiguity, prompt issues, or genuinely-hard-to-classify jobs.',
-            '  Spot-check the disagreement list to identify the cause.',
-            '- **If Opus consistently disagrees in one direction** (e.g., almost',
-            '  always adds an additional main_aos), consider revising the prompt to',
-            '  match Opus\'s more conservative or more liberal labeling style.',
-            '',
-            '## Change History',
-            '',
-            'New report files are written each QC run with the date in the filename',
-            f'(`docs/QC_REPORT.md` always reflects the most recent; raw outputs at',
-            f'`data/qc_opus_*.json` preserve every historical run).',
-            '',
-        ])
-
-        out_file = docs_dir / 'QC_REPORT.md'
-        out_file.write_text('\n'.join(lines))
-        print(f"QC report written → {out_file}")
-
-    # ── Keyword Explorer audit documents ──────────────────────────────────
 
     def write_keyword_docs(self, historical_data):
         """Write two human-readable audit documents alongside the dashboard:
@@ -1819,7 +1467,7 @@ class PhilJobsScraper:
             'matching against job description text. Example: searching `feminism`',
             'will also find jobs mentioning `feminist`, `patriarchy`, `gender`, etc.',
             '',
-            f'This map is regenerated automatically every Monday by {CLAUDE_MODEL}',
+            f'This map is generated by {SYNONYM_MODEL} (via Claude Code),',
             'based on the most frequent terms in the corpus of philosophy job',
             'descriptions collected so far. As the corpus grows over time, more',
             'terms will appear here and existing groups may shift.',
@@ -1907,7 +1555,7 @@ class PhilJobsScraper:
             '5. **Identify corpus-frequent terms** (in >80% of descriptions) for',
             '   the bubble-display stopword list. These remain searchable but are',
             '   filtered from the bubble chart to avoid noise.',
-            f'6. **Generate synonym map** via {CLAUDE_MODEL} (see Synonym Expansion).',
+            f'6. **Generate synonym map** via {SYNONYM_MODEL} (see Synonym Expansion).',
             '7. **Embed** the per-job term index, synonym map, and stopword list',
             '   into the dashboard HTML.',
             '8. **Search runs client-side** in the browser: stems the query,',
@@ -1988,7 +1636,7 @@ class PhilJobsScraper:
             '### 4. Synonym Expansion (Claude)',
             '',
             f'Each Monday, the top 150 most frequent corpus terms are sent to',
-            f'`{CLAUDE_MODEL}` (temperature=0) in batches of 25.',
+            f'`{SYNONYM_MODEL}` (effort {SYNONYM_EFFORT}, run through Claude Code) in batches of 25.',
             'The prompt explicitly asks for FIELD-DEFINING terms only — alternative',
             'names the academic discipline uses for the same subfield — and not',
             'broadly related or co-occurring concepts:',
@@ -2113,7 +1761,7 @@ class PhilJobsScraper:
             '3. **Verify a search result**: search for any term in the live',
             '   dashboard, then check whether the listed match-count is plausible',
             '   given the corpus size and the topic.',
-            '4. **Re-run locally**: clone the repo, set `ANTHROPIC_API_KEY`, run',
+            '4. **Re-run locally**: clone the repo, log in to Claude Code (`claude`), run',
             '   `python scraper.py`. Everything is reproducible.',
             '5. **Inspect the code**: relevant methods in `scraper.py` are',
             '   `_strip_eeo_boilerplate`, `_extract_description_terms`,',
@@ -6397,6 +6045,13 @@ def run_build_phase(scraper, historical_data=None):
         'new_jobs': 0, 'new_job_ids': []}
     new_ids = set(snapshot.get('new_job_ids') or [])
     new_jobs = [j for j in historical_data['jobs'] if j.get('id') in new_ids]
+
+    # Apply the classifier's location judgment (fixes parser mis-files such
+    # as Washington, DC → WA). Idempotent; only touches Opus-classified jobs.
+    moved = sum(reconcile_job_location(j) for j in historical_data['jobs'])
+    if moved:
+        print(f"Location: {moved} jobs moved to the classifier's state/country")
+        scraper._save_all_jobs(historical_data)
 
     # Rebuild weekly trends UNCONDITIONALLY from each job's current
     # classification and state.

@@ -74,17 +74,17 @@ The scraper runs automatically via **GitHub Actions** every **Monday at 14:00 UT
 
 On each run, GitHub Actions:
 1. Checks out the repository
-2. Installs Python dependencies (`requests`, `beautifulsoup4`, `anthropic`)
-3. Runs `scraper.py`
-4. Commits any changes to `data/` and `docs/` with message `Weekly scrape: YYYY-MM-DD`
-5. Pushes to `main` branch (GitHub Pages auto-updates)
+2. Installs Python dependencies (`requests`, `beautifulsoup4`) and a pinned Claude Code CLI
+3. Runs `scraper.py --phase scrape` (new jobs are saved as *pending*)
+4. Runs `classify.py --limit 60` (Opus classifies pending jobs through Claude Code)
+5. Runs `scraper.py --phase build` (trends, dashboards, report, CSV), then commits `data/` and `docs/` with message `Weekly scrape: YYYY-MM-DD` and pushes to `main` (GitHub Pages auto-updates)
 6. On failure: automatically opens a GitHub Issue titled `⚠️ Weekly scrape FAILED — YYYY-MM-DD` with a link to the failed run log
 
 **Manual trigger:** Go to repository → Actions tab → "Weekly PhilJobs Scraper" → "Run workflow"
 
 **Concurrency:** All workflows that commit to `main` (weekly scrape, monthly QC, semiannual Opus QC, reclassify) share a single `repo-writer` concurrency group, so overlapping runs queue instead of racing each other's pushes; each also rebases onto `origin/main` before pushing.
 
-**Required secret:** The repository must have `CLAUDE` set as a GitHub Actions secret containing a valid Anthropic API key. Without it, new jobs will receive fallback classifications and will be reclassified on the next successful run.
+**Required secret:** `CLAUDE_CODE_OAUTH_TOKEN`, a Claude subscription token made with `claude setup-token` (valid for one year; it must be renewed before it expires). All Claude work (classification, the Keyword Explorer synonym map, the Opus QC) runs through Claude Code on that subscription, so there is **no API billing** and no Anthropic API key in the repo. If the token is missing or a usage limit is hit, new jobs simply stay pending and are classified on the next successful run.
 
 ---
 
@@ -161,20 +161,25 @@ One known limitation: an ad posted and removed entirely *between* two Monday scr
 
 ## AI Classification Methodology
 
-### Why Claude API?
+### Why an LLM classifier?
 
-Raw PhilJobs data includes free-text AOS descriptions (e.g., "Ethics, broadly construed; Philosophy of Mind") that are too varied for simple keyword matching. The Claude API is used to normalize these into a controlled taxonomy, classify position types from job titles and descriptions, and identify institution types — tasks that benefit from linguistic understanding.
+Raw PhilJobs data includes free-text AOS descriptions (e.g., "Ethics, broadly construed; Philosophy of Mind") that are too varied for keyword matching. Claude Opus reads each posting the way a hiring committee member would and maps it onto the fixed taxonomy, using judgment rather than keyword rules (see the prompt in `classify.py`). The taxonomy itself stays fixed so trends remain comparable across years.
 
-### Model and settings
+### Model and settings (since 2026-12-08, taxonomy v6)
 
-- **Model:** `claude-sonnet-4-5` *(switched from `claude-haiku-4-5-20251001` on 2026-05-16 for better edge-case accuracy on multi-AOS and interdisciplinary postings; each classification stores `_model` and `_classified_at` for per-job audit)*
-- **Temperature:** `0` (near-deterministic — the API does not strictly guarantee identical outputs, but temperature 0 minimizes variation; the regression suite and semiannual Opus QC catch any drift)
-- **Max tokens:** `1000`
-- **Retries:** 3 attempts per job on API failure, with 1-second backoff
+- **Model:** `claude-opus-5-5` (pinned id, not the moving `opus` alias), **effort:** `medium`
+- **How it runs:** `claude -p` (Claude Code) on the Claude subscription, with a JSON schema so answers can only use the canonical category names. Every `ANTHROPIC_*` API variable is stripped from its environment, so it cannot fall back to API billing.
+- **Batching:** 8 postings per call; the data file is saved after every batch.
+- **Determinism:** current models do not accept `temperature=0`, so repeatability is measured instead of assumed: the Opus QC (`opus_qc.py`) re-classifies a random sample and reports how often labels reproduce.
+- **Position type:** decided by Opus, which treats PhilJobs's own job category as strong evidence; the category's deterministic mapping is stored as `category_position_type` and every override is listed in the QC report.
+- **Location:** Opus also returns the US state (`DC` for Washington, D.C.); for classified jobs it replaces the string parser's guess, which is kept in `state_parsed`.
+- Each classification records `_model`, `_effort`, `_taxonomy_version` and `_classified_at`.
+
+**History:** Haiku 4.5 (to 2026-05-16), then Sonnet 4.5 via the API (to 2026-08-17). From 2026-08-24 to 2026-12-08 every new job failed classification (an SDK update rejected `temperature`), which led to the move to Opus via Claude Code.
 
 ### What gets classified
 
-**Only new jobs are classified** on each weekly run. Jobs already in `all_jobs.json` with a valid `classification` object are never re-sent to the API. This keeps API costs low and preserves consistency of historical data.
+A job is **pending** when it has no classification, a failed one, or one made under an older taxonomy version. Each run classifies pending jobs newest first, up to a limit (60 weekly; the "Reclassify Existing Jobs" workflow takes a custom limit). If a usage limit is reached, the run stops cleanly and the rest wait for the next run.
 
 ### Classification output
 
@@ -196,31 +201,7 @@ Each job receives a `classification` object with these fields:
 
 ### Validation
 
-After receiving Claude's response, the scraper validates and sanitizes every field:
-- `main_aos` entries not in the canonical 8-category list are dropped; if none remain, falls back to `["Open"]`
-- `detail_aos` subcategories not in the defined list for that main category are dropped
-- `position_type` must be one of the 5 canonical values; old legacy labels (e.g., `"Tenure-track"`, `"Postdoc"`) are automatically migrated
-- `state_us` must be a 2-letter alpha code; anything else becomes `"INTERNATIONAL"`
-
-### Fallback behavior
-
-If the API key is missing, the `anthropic` package is not installed, or all 3 retry attempts fail, the job receives a fallback classification:
-
-```json
-{
-  "main_aos": ["Open"],
-  "detail_aos": {"Open": []},
-  "position_type": "Other",
-  "institution_type": "Other",
-  "reasoning": "classification_failed"
-}
-```
-
-Jobs with `reasoning: "classification_failed"` are detected on subsequent runs and reclassified automatically once the API is available.
-
-### Checkpoint saves
-
-During bulk reclassification, the data file is saved to disk every 10 jobs as a checkpoint. This prevents data loss if a long reclassification run is interrupted.
+`classify.py` validates every result: unknown categories are dropped, "Open" is never combined with another category, subcategories are mapped to their parent and kept only if that parent was chosen, and `state_us` must be a two-letter code or `INTERNATIONAL`. A job whose result is missing or invalid stays pending; it is **never** given a placeholder label. If more than 10% of a run's jobs fail, the workflow is marked failed and opens a GitHub Issue. Run status is written to `data/classification_status.json`.
 
 ---
 
@@ -247,7 +228,7 @@ The taxonomy has two levels: 8 **main categories** and fine-grained **subcategor
 
 ### Subcategories
 
-**Taxonomy version:** `2026-07-20-sonnet-v5` — v4 (2026-05-16/18) added Virtue Ethics, Feminist Ethics, Philosophy of Disability, Public Philosophy, and Phenomenology, and removed a redundant "Social & Political Philosophy (General)" duplicate; v5 (2026-07-20) added prompt Rule 2a (AOC-only teaching needs do not override an explicit "Open" AOS). When this version changes, the scraper archives the prior classification of every job to `data/classification_history.json` and re-classifies under the new taxonomy/prompt.
+**Taxonomy version:** `2026-12-08-opus-v6` — v6 (2026-12-08) moved classification to Opus via Claude Code with a judgment-based prompt (categories unchanged); v4 (2026-05-16/18) added Virtue Ethics, Feminist Ethics, Philosophy of Disability, Public Philosophy, and Phenomenology, and removed a redundant "Social & Political Philosophy (General)" duplicate; v5 (2026-07-20) added prompt Rule 2a (AOC-only teaching needs do not override an explicit "Open" AOS). When this version changes, every job becomes pending; `classify.py` re-classifies it and archives the prior label to `data/classification_history.json`.
 
 <details>
 <summary>Ethics (13 subcategories)</summary>
@@ -538,10 +519,9 @@ One file per run. Contains all currently active jobs on PhilJobs at that moment 
 
 1. Fork or clone the repository
 2. Enable GitHub Pages: Settings → Pages → Source: `Deploy from a branch` → Branch: `main`, Folder: `/docs`
-3. Add the Anthropic API key as a repository secret:
-   - Settings → Secrets and variables → Actions → New repository secret
-   - Name: `CLAUDE`
-   - Value: your Anthropic API key
+3. Add a Claude subscription token as a repository secret (Pro or Max plan):
+   - Run `claude setup-token` locally and copy the token it prints
+   - `gh secret set CLAUDE_CODE_OAUTH_TOKEN` (or Settings → Secrets and variables → Actions → New repository secret)
 4. Enable Actions write permissions: Settings → Actions → General → Workflow permissions → Read and write
 
 ### Dependencies
@@ -549,7 +529,7 @@ One file per run. Contains all currently active jobs on PhilJobs at that moment 
 Python packages (installed automatically by GitHub Actions):
 - `requests` — HTTP requests to PhilJobs
 - `beautifulsoup4` — HTML parsing
-- `anthropic` — Claude API client
+- Claude Code CLI (installed by the workflows; pinned version) — runs classification, the synonym map and the QC on the Claude subscription
 
 JavaScript (loaded from CDN, no installation needed):
 - [Tailwind CSS](https://tailwindcss.com) — utility-first CSS framework
@@ -565,24 +545,25 @@ To run locally (useful for testing or forcing a reclassification):
 
 ```bash
 # Install dependencies
-pip install requests beautifulsoup4 anthropic
+pip install requests beautifulsoup4
 
-# Set your API key
-export ANTHROPIC_API_KEY=your_key_here
-# OR on Windows:
-# set ANTHROPIC_API_KEY=your_key_here
+# Log in to Claude Code once (uses your Claude subscription, not the API)
+claude
 
-# Run the scraper
+# Full run: scrape → classify → build
 python scraper.py
+
+# Or step by step
+python scraper.py --phase scrape
+python classify.py --limit 20      # --dry-run shows the queue without calling Claude
+python scraper.py --phase build
 ```
 
 The scraper will:
-1. Scrape PhilJobs for all active jobs
-2. Identify new ones (not in `data/all_jobs.json`)
-3. Classify new jobs via Claude API
-4. Resolve any missing US states via Claude API
-5. Rebuild weekly trends if any jobs needed reclassification
-6. Generate `docs/index.html` and `docs/international.html`
+1. Scrape PhilJobs for all active jobs and save new ones as pending
+2. Classify pending jobs with Opus via Claude Code (also sets the US state)
+3. Rebuild weekly trends and the Keyword Explorer synonym map (Sonnet, cached)
+4. Generate `docs/index.html` and `docs/international.html`
 
 Open either HTML file directly in a browser to preview the dashboard.
 
@@ -610,7 +591,7 @@ Open either HTML file directly in a browser to preview the dashboard.
 
 **Why count new jobs, not active jobs?** The total active listing count fluctuates with expirations and removals. New postings per week (bucketed by posting date) is a cleaner signal of actual market activity.
 
-**Why Claude Sonnet and not the cheaper Haiku?** The project initially used `claude-haiku-4-5-20251001`. After ~200 jobs of data accumulated, the dashboard switched to `claude-sonnet-4-5` (3× more expensive per token, but still under $1/week total — see methodology change log) because Sonnet is markedly better at edge-case classification: subtle multi-AOS jobs, interdisciplinary postings, and novel position framings. Temperature=0 across both models ensures deterministic classification. Every job's classification records which model produced it under `_model` for audit.
+**Why Opus through Claude Code?** The project began on Haiku 4.5 and moved to Sonnet 4.5 via the API for better edge-case accuracy. In December 2026 classification moved to Opus at medium effort, run through Claude Code on the owner's Claude subscription: Opus handles multi-area and interdisciplinary postings with judgment rather than rigid rules, and the subscription replaces per-token API billing. Every classification records which model and effort produced it.
 
 **Why separate US and International dashboards?** The US and international markets have different structures (e.g., UK REF cycles, European fellowship structures vs. US tenure track), different geographic visualizations, and potentially different user interests. Keeping them separate allows each to be developed independently.
 
@@ -620,6 +601,6 @@ Open either HTML file directly in a browser to preview the dashboard.
 
 **Repository:** `https://github.com/[your-username]/Claude-Phil-Jobs-Tracker`
 **Primary maintainer:** Owner (PhD student in Philosophy, Marquette University)
-**Last README update:** March 2026
+**Last README update:** December 2026
 
 For scrape failures, check the automatically-opened GitHub Issue in the Issues tab for a link to the failed run log.
