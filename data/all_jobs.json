@@ -27165,15 +27165,33 @@
       "scheduled_expiry_date": "January 15, 2027, 11:59pm IST",
       "last_updated": "Yesterday, 4:46pm UTC",
       "job_market_calendar": "This institution has indicated that the position advertised will not follow theAPA's recommended job market calendar. An explanation, if provided, appears below.No explanation available",
-      "institution_type": "Other",
+      "institution_type": "Research University",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:20.470158"
+        "main_aos": [
+          "Science, Logic, & Mathematics",
+          "History of Philosophy"
+        ],
+        "detail_aos": {
+          "Science, Logic, & Mathematics": [
+            "Philosophy of Science (General)",
+            "Philosophy of Physics",
+            "Philosophy of Biology",
+            "Philosophy of Social Science"
+          ],
+          "History of Philosophy": [
+            "History of Philosophy (General)"
+          ]
+        },
+        "position_type": "Tenure-Track",
+        "institution_type": "Research University",
+        "state_us": "INTERNATIONAL",
+        "reasoning": "The department covers history and philosophy of the physical, biological, human and social sciences, along with the broader history of ideas. It is a tenure-track post at Tel Aviv University, Israel.",
+        "category_position_type": "Tenure-Track",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "a8608bf6c3bd2811624078f1e32a4447",
@@ -27205,15 +27223,27 @@
       "scheduled_expiry_date": "February 1, 2027, 11:59pm +08:00",
       "last_updated": "Yesterday, 4:45pm UTC",
       "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
-      "institution_type": "Other",
+      "institution_type": "Research University",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:22.473335"
+        "main_aos": [
+          "Science, Logic, & Mathematics"
+        ],
+        "detail_aos": {
+          "Science, Logic, & Mathematics": [
+            "Logic",
+            "Science, Logic, & Mathematics (General)"
+          ]
+        },
+        "position_type": "Tenure-Track",
+        "institution_type": "Research University",
+        "state_us": "INTERNATIONAL",
+        "reasoning": "The AOS is formal philosophy. It is a lectureship listed as tenure-track or similar at the University of Sydney, Australia.",
+        "category_position_type": "Tenure-Track",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "1c009f16f2815685be7824a01ace7350",
@@ -27243,15 +27273,28 @@
       "scheduled_expiry_date": "January 31, 2027, 11:59pm PST",
       "last_updated": "December 4, 2026, 7:23pm UTC",
       "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
-      "institution_type": "Other",
+      "institution_type": "Research University",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:24.476999"
+        "main_aos": [
+          "Social & Political Philosophy"
+        ],
+        "detail_aos": {
+          "Social & Political Philosophy": [
+            "Social and Political Philosophy (General / Political Theory)",
+            "Philosophy of Law",
+            "Philosophy of Race"
+          ]
+        },
+        "position_type": "Tenured / Continuing / Permanent",
+        "institution_type": "Research University",
+        "state_us": "CA",
+        "reasoning": "The AOS field says Open, but the description asks for research on diversity and democracy, the rule of law, racial and ethnic identity, and normative frameworks for democratic societies. It is a tenured lateral hire at Berkeley Law.",
+        "category_position_type": "Tenured / Continuing / Permanent",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "1e3efda407ac3298fc58bf92e22919a9",
@@ -27291,13 +27334,24 @@
       "job_market_calendar": "This institution has indicated that the position advertised will not follow theAPA's recommended job market calendar. An explanation, if provided, appears below.Unknown",
       "institution_type": "Other",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
+        "main_aos": [
+          "Ethics"
+        ],
+        "detail_aos": {
+          "Ethics": [
+            "Biomedical Ethics / Bioethics"
+          ]
+        },
+        "position_type": "Postdoc / Fellowship",
         "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:26.480447"
+        "state_us": "OH",
+        "reasoning": "This is a two-year clinical ethics fellowship in bioethics, based in a hospital system in Cleveland. The category says graduate fellowship, but the ad requires a completed Master's or terminal degree, so it is treated as a post-degree fellowship.",
+        "category_position_type": "Grad Fellowship / RA",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "c1d51344306860ede1fca0e6fbae369d",
@@ -27330,15 +27384,28 @@
       "scheduled_expiry_date": "January 4, 2027, 11:59pm EST",
       "last_updated": "December 1, 2026, 10:06pm UTC",
       "job_market_calendar": "This institution has indicated that the position advertised will not follow theAPA's recommended job market calendar. An explanation, if provided, appears below.No explanation available",
-      "institution_type": "Other",
+      "institution_type": "Research University",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:28.483513"
+        "main_aos": [
+          "Ethics"
+        ],
+        "detail_aos": {
+          "Ethics": [
+            "Environmental Ethics",
+            "Biomedical Ethics / Bioethics",
+            "Ethics (General / Applied Ethics, Broadly Construed)"
+          ]
+        },
+        "position_type": "Tenured / Continuing / Permanent",
+        "institution_type": "Research University",
+        "state_us": "INTERNATIONAL",
+        "reasoning": "The AOS is ethics, preferably environmental ethics or bioethics. The job category is a permanent post, and the university is UQTR in Quebec, Canada.",
+        "category_position_type": "Tenured / Continuing / Permanent",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "d79c868179307f1cf78d0a12c56e2bf9",
@@ -27373,15 +27440,31 @@
       "scheduled_expiry_date": "January 15, 2027, 11:59pm CET",
       "last_updated": "December 1, 2026, 10:06pm UTC",
       "job_market_calendar": "This institution has indicated that the position advertised will not follow theAPA's recommended job market calendar. An explanation, if provided, appears below.No explanation available",
-      "institution_type": "Other",
+      "institution_type": "Research University",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:30.486882"
+        "main_aos": [
+          "Science, Logic, & Mathematics",
+          "Metaphysics & Epistemology"
+        ],
+        "detail_aos": {
+          "Science, Logic, & Mathematics": [
+            "Philosophy of Science (General)",
+            "Philosophy of Social Science"
+          ],
+          "Metaphysics & Epistemology": [
+            "Epistemology"
+          ]
+        },
+        "position_type": "Tenure-Track",
+        "institution_type": "Research University",
+        "state_us": "INTERNATIONAL",
+        "reasoning": "The AOS is philosophy of science, philosophy of social science and computational philosophy of science, plus social epistemology. It is a tenure-track assistant professorship at a research-focused business school in Frankfurt, Germany.",
+        "category_position_type": "Tenure-Track",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "5d4c7bf4ebab441c07f4fa26c4f0c4c3",
@@ -27420,15 +27503,22 @@
       "raw_fields": {
         "Contact phone": "8259015673"
       },
-      "institution_type": "Other",
+      "institution_type": "Teaching College",
       "classification": {
-        "main_aos": [],
+        "main_aos": [
+          "Open"
+        ],
         "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:32.490292"
+        "position_type": "Tenure-Track",
+        "institution_type": "Teaching College",
+        "state_us": "INTERNATIONAL",
+        "reasoning": "The AOS is explicitly open, and the Christian-philosophy and Reformational-tradition items describe institutional fit rather than a research area. It is a tenure-track post at a Christian liberal arts university in Alberta, Canada.",
+        "category_position_type": "Tenure-Track",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "5e26566dffe850373e9a5121703034a1",
@@ -27464,15 +27554,26 @@
       "scheduled_expiry_date": "February 1, 2027, 11:59pm EST",
       "last_updated": "December 1, 2026, 10:04pm UTC",
       "job_market_calendar": "This institution has confirmed that the position advertised will follow theAPA's recommended job market calendar.",
-      "institution_type": "Other",
+      "institution_type": "Teaching College",
       "classification": {
-        "main_aos": [],
-        "detail_aos": {},
-        "position_type": null,
-        "institution_type": "Other",
-        "reasoning": "classification_failed",
-        "_model": "fallback",
-        "_classified_at": "2026-12-08T03:28:34.534849"
+        "main_aos": [
+          "Ethics"
+        ],
+        "detail_aos": {
+          "Ethics": [
+            "AI, Technology, and Information Ethics"
+          ]
+        },
+        "position_type": "Postdoc / Fellowship",
+        "institution_type": "Teaching College",
+        "state_us": "IN",
+        "reasoning": "The AOS is ethics of technology and AI. The post is a fixed-term endowed visiting scholarship with research time, which matches the 'Postdoc or similar' category. DePauw is a liberal arts university in Indiana.",
+        "category_position_type": "Postdoc / Fellowship",
+        "_model": "claude-opus-5-5",
+        "_effort": "medium",
+        "_classifier": "claude-code",
+        "_taxonomy_version": "2026-12-08-opus-v6",
+        "_classified_at": "2026-12-08T15:43:55"
       },
       "status": "active",
       "hash": "1dc76d2e2f98fd1275226368f76f59d3",
@@ -30681,16 +30782,49 @@
     {
       "date": "2026-11-30",
       "new_jobs_count": 12,
-      "main_aos_counts": {},
-      "detail_aos_counts": {},
+      "main_aos_counts": {
+        "Social & Political Philosophy": 1,
+        "Ethics": 3,
+        "Science, Logic, & Mathematics": 1,
+        "Metaphysics & Epistemology": 1,
+        "Open": 1
+      },
+      "detail_aos_counts": {
+        "Social & Political Philosophy::Social and Political Philosophy (General / Political Theory)": 1,
+        "Social & Political Philosophy::Philosophy of Law": 1,
+        "Social & Political Philosophy::Philosophy of Race": 1,
+        "Ethics::Biomedical Ethics / Bioethics": 2,
+        "Ethics::Environmental Ethics": 1,
+        "Ethics::Ethics (General / Applied Ethics, Broadly Construed)": 1,
+        "Science, Logic, & Mathematics::Philosophy of Science (General)": 1,
+        "Science, Logic, & Mathematics::Philosophy of Social Science": 1,
+        "Metaphysics & Epistemology::Epistemology": 1,
+        "Ethics::AI, Technology, and Information Ethics": 1
+      },
       "position_type_counts": {
-        "Postdoc / Fellowship": 4,
+        "Postdoc / Fellowship": 5,
         "Visiting / Adjunct / Lecturer (Fixed-Term)": 2,
         "Tenure-Track": 3,
-        "Tenured / Continuing / Permanent": 2,
-        "Grad Fellowship / RA": 1
+        "Tenured / Continuing / Permanent": 2
       },
-      "position_type_by_aos": {},
+      "position_type_by_aos": {
+        "Social & Political Philosophy": {
+          "Tenured / Continuing / Permanent": 1
+        },
+        "Ethics": {
+          "Postdoc / Fellowship": 2,
+          "Tenured / Continuing / Permanent": 1
+        },
+        "Science, Logic, & Mathematics": {
+          "Tenure-Track": 1
+        },
+        "Metaphysics & Epistemology": {
+          "Tenure-Track": 1
+        },
+        "Open": {
+          "Tenure-Track": 1
+        }
+      },
       "job_category_counts": {
         "Postdoc or similar / Fixed term": 4,
         "Junior faculty / Fixed term": 2,
@@ -30700,7 +30834,9 @@
         "Faculty (open rank) / Tenure-track or similar": 2
       },
       "institution_type_counts": {
-        "Other": 12
+        "Other": 7,
+        "Research University": 3,
+        "Teaching College": 2
       },
       "state_counts": {
         "MD": 1,
